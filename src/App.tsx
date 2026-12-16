@@ -329,7 +329,8 @@ export default function App() {
         </aside>
 
         {/* Main Content Viewport */}
-        <main className="flex-1 min-w-0 p-4 lg:p-6 pb-20 lg:pb-8 max-w-[1640px] mx-auto w-full">
+        <main className="flex-1 min-w-0 p-4 lg:p-6 pb-20 lg:pb-8 max-w-[1640px] mx-auto w-full flex flex-col">
+          <div className="flex-1">
           {activeView === 'overview' && (
             <OverviewView
               snapshot={snapshot}
@@ -437,6 +438,26 @@ export default function App() {
               onAcknowledgeAlert={acknowledgeAlert}
               onClearHistory={clearAlertHistory}
             />
+          )}
+          </div>
+
+          {readOnly && (
+            <footer
+              data-testid="public-footer"
+              className="mt-10 pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-center text-xs text-slate-500 dark:text-slate-400"
+            >
+              <span>
+                Follow me on X:{' '}
+                <a
+                  href="https://x.com/fuzzypeanutz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-cyan-600 dark:text-cyan-400 hover:text-cyan-500 dark:hover:text-cyan-300 hover:underline transition-colors"
+                >
+                  @fuzzypeanutz
+                </a>
+              </span>
+            </footer>
           )}
         </main>
       </div>

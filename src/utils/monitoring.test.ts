@@ -2,6 +2,7 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   clampMapPan,
+  computePinchTransform,
   computeWheelZoom,
   DEFAULT_ALERT_PREFERENCES,
   extractUSStateCode,
@@ -160,6 +161,65 @@ describe('Map wheel zoom and expanded perimeter panning', () => {
     });
     assert.equal(zoomedOut.zoom, MAP_MIN_ZOOM);
     assert.deepEqual(zoomedOut.pan, { x: 0, y: 0 });
+  });
+
+  it('supports immediate two-finger pinch-to-zoom and two-finger pan from 1x to max zoom', () => {
+    // Immediate pinch-out from default 1x anchored on California (x=140, y=280)
+    const pinchedIn = computePinchTransform({
+      startZoom: 1,
+      startPan: { x: 0, y: 0 },
+      startDistance: 100,
+      currentDistance: 200,
+      startMidpointSvg: { x: 140, y: 280 },
+      currentMidpointSvg: { x: 140, y: 280 },
+      mapWidth: 960,
+      mapHeight: 560,
+    });
+    assert.equal(pinchedIn.zoom, 2);
+    assert.equal(pinchedIn.pan.x, 340);
+    assert.equal(pinchedIn.pan.y, 0);
+
+    // Pure two-finger pan while zoomed in (constant distance, moving midpoint)
+    const twoFingerPanned = computePinchTransform({
+      startZoom: 2,
+      startPan: { x: 100, y: -40 },
+      startDistance: 150,
+      currentDistance: 150,
+      startMidpointSvg: { x: 480, y: 280 },
+      currentMidpointSvg: { x: 540, y: 230 },
+      mapWidth: 960,
+      mapHeight: 560,
+    });
+    assert.equal(twoFingerPanned.zoom, 2);
+    assert.equal(twoFingerPanned.pan.x, 160);
+    assert.equal(twoFingerPanned.pan.y, -90);
+
+    // Pinch back out to 1x resets pan cleanly to origin
+    const snappedTo1x = computePinchTransform({
+      startZoom: 2,
+      startPan: { x: 340, y: 50 },
+      startDistance: 200,
+      currentDistance: 80,
+      startMidpointSvg: { x: 300, y: 280 },
+      currentMidpointSvg: { x: 300, y: 280 },
+      mapWidth: 960,
+      mapHeight: 560,
+    });
+    assert.equal(snappedTo1x.zoom, 1);
+    assert.deepEqual(snappedTo1x.pan, { x: 0, y: 0 });
+
+    // Clamps cleanly at MAP_MAX_ZOOM
+    const maxClamped = computePinchTransform({
+      startZoom: 3,
+      startPan: { x: 0, y: 0 },
+      startDistance: 50,
+      currentDistance: 500,
+      startMidpointSvg: { x: 480, y: 280 },
+      currentMidpointSvg: { x: 480, y: 280 },
+      mapWidth: 960,
+      mapHeight: 560,
+    });
+    assert.equal(maxClamped.zoom, MAP_MAX_ZOOM);
   });
 });
 

@@ -27,6 +27,7 @@ import {
   MAP_MAX_ZOOM,
   MAP_MIN_ZOOM,
   clampMapPan,
+  computePinchTransform,
   computeWheelZoom,
 } from '../utils/monitoring';
 
@@ -86,6 +87,23 @@ function getMeetMetrics(rect: DOMRect) {
   return { scale, offsetX, offsetY };
 }
 
+function getTouchPairMetrics(t1: Touch, t2: Touch, rect: DOMRect) {
+  const dx = t2.clientX - t1.clientX;
+  const dy = t2.clientY - t1.clientY;
+  const distance = Math.hypot(dx, dy);
+  const midClientX = (t1.clientX + t2.clientX) / 2;
+  const midClientY = (t1.clientY + t2.clientY) / 2;
+  const { scale, offsetX, offsetY } = getMeetMetrics(rect);
+  return {
+    distance,
+    scale,
+    midpointSvg: {
+      x: (midClientX - rect.left - offsetX) / scale,
+      y: (midClientY - rect.top - offsetY) / scale,
+    },
+  };
+}
+
 export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
   incidents,
   powerGrids,
@@ -102,6 +120,7 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
+  const [isPinching, setIsPinching] = useState(false);
   const [hoveredIncident, setHoveredIncident] = useState<USIncident | null>(null);
   const [hoveredStateCode, setHoveredStateCode] = useState<string | null>(null);
   const [showGridOverlay, setShowGridOverlay] = useState(true);
@@ -113,7 +132,25 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
   zoomRef.current = zoom;
   panRef.current = pan;
 
+  const suppressClickUntilRef = useRef(0);
+
   const dragStartRef = useRef<{
+    clientX: number;
+    clientY: number;
+    panX: number;
+    panY: number;
+    scale: number;
+    moved: boolean;
+  } | null>(null);
+
+  const pinchStateRef = useRef<{
+    startZoom: number;
+    startPan: { x: number; y: number };
+    startDistance: number;
+    startMidpointSvg: { x: number; y: number };
+  } | null>(null);
+
+  const touchPanRef = useRef<{
     clientX: number;
     clientY: number;
     panX: number;
@@ -183,44 +220,218 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
       setPan(result.pan);
     };
 
+    const handleTouchStart = (e: TouchEvent) => {
+      if (!svgRef.current) return;
+
+      if (e.touches.length >= 2) {
+        e.preventDefault();
+        e.stopPropagation();
+        touchPanRef.current = null;
+        const rect = svgRef.current.getBoundingClientRect();
+        const pair = getTouchPairMetrics(e.touches[0], e.touches[1], rect);
+        pinchStateRef.current = {
+          startZoom: zoomRef.current,
+          startPan: { ...panRef.current },
+          startDistance: pair.distance,
+          startMidpointSvg: pair.midpointSvg,
+        };
+        suppressClickUntilRef.current = Date.now() + 400;
+        setIsPinching(true);
+        setIsDragging(true);
+        return;
+      }
+
+      if (e.touches.length === 1) {
+        // At 1x zoom, let single-finger vertical page scrolling pass through untouched
+        if (zoomRef.current <= 1.001) return;
+        const targetEl = e.target as HTMLElement | null;
+        if (targetEl?.closest('button')) return;
+
+        const rect = svgRef.current.getBoundingClientRect();
+        const { scale } = getMeetMetrics(rect);
+        touchPanRef.current = {
+          clientX: e.touches[0].clientX,
+          clientY: e.touches[0].clientY,
+          panX: panRef.current.x,
+          panY: panRef.current.y,
+          scale,
+          moved: false,
+        };
+        setIsDragging(true);
+      }
+    };
+
+    const handleTouchMove = (e: TouchEvent) => {
+      if (!svgRef.current) return;
+
+      if (e.touches.length >= 2) {
+        e.preventDefault();
+        e.stopPropagation();
+        const rect = svgRef.current.getBoundingClientRect();
+        const pair = getTouchPairMetrics(e.touches[0], e.touches[1], rect);
+
+        if (!pinchStateRef.current) {
+          touchPanRef.current = null;
+          pinchStateRef.current = {
+            startZoom: zoomRef.current,
+            startPan: { ...panRef.current },
+            startDistance: pair.distance,
+            startMidpointSvg: pair.midpointSvg,
+          };
+          setIsPinching(true);
+          setIsDragging(true);
+        }
+
+        const result = computePinchTransform({
+          startZoom: pinchStateRef.current.startZoom,
+          startPan: pinchStateRef.current.startPan,
+          startDistance: pinchStateRef.current.startDistance,
+          currentDistance: pair.distance,
+          startMidpointSvg: pinchStateRef.current.startMidpointSvg,
+          currentMidpointSvg: pair.midpointSvg,
+          mapWidth: MAP_WIDTH,
+          mapHeight: MAP_HEIGHT,
+        });
+
+        zoomRef.current = result.zoom;
+        panRef.current = result.pan;
+        setZoom(result.zoom);
+        setPan(result.pan);
+        suppressClickUntilRef.current = Date.now() + 400;
+        return;
+      }
+
+      if (e.touches.length === 1 && touchPanRef.current && zoomRef.current > 1.001) {
+        e.preventDefault();
+        const rawDx = e.touches[0].clientX - touchPanRef.current.clientX;
+        const rawDy = e.touches[0].clientY - touchPanRef.current.clientY;
+        if (Math.abs(rawDx) > 3 || Math.abs(rawDy) > 3) {
+          touchPanRef.current.moved = true;
+          suppressClickUntilRef.current = Date.now() + 300;
+        }
+        const dxSvg = rawDx / touchPanRef.current.scale;
+        const dySvg = rawDy / touchPanRef.current.scale;
+        const clamped = clampMapPan(
+          {
+            x: touchPanRef.current.panX + dxSvg,
+            y: touchPanRef.current.panY + dySvg,
+          },
+          zoomRef.current,
+          MAP_WIDTH,
+          MAP_HEIGHT
+        );
+        panRef.current = clamped;
+        setPan(clamped);
+      }
+    };
+
+    const handleTouchEnd = (e: TouchEvent) => {
+      if (e.touches.length >= 2 && svgRef.current) {
+        const rect = svgRef.current.getBoundingClientRect();
+        const pair = getTouchPairMetrics(e.touches[0], e.touches[1], rect);
+        pinchStateRef.current = {
+          startZoom: zoomRef.current,
+          startPan: { ...panRef.current },
+          startDistance: pair.distance,
+          startMidpointSvg: pair.midpointSvg,
+        };
+        return;
+      }
+
+      if (pinchStateRef.current) {
+        pinchStateRef.current = null;
+        setIsPinching(false);
+        suppressClickUntilRef.current = Date.now() + 300;
+
+        if (e.touches.length === 1 && zoomRef.current > 1.001 && svgRef.current) {
+          const rect = svgRef.current.getBoundingClientRect();
+          const { scale } = getMeetMetrics(rect);
+          touchPanRef.current = {
+            clientX: e.touches[0].clientX,
+            clientY: e.touches[0].clientY,
+            panX: panRef.current.x,
+            panY: panRef.current.y,
+            scale,
+            moved: true,
+          };
+          setIsDragging(true);
+          return;
+        }
+      }
+
+      if (e.touches.length === 0) {
+        touchPanRef.current = null;
+        pinchStateRef.current = null;
+        setIsPinching(false);
+        setIsDragging(false);
+      }
+    };
+
+    const handleSafariGesture = (e: Event) => {
+      e.preventDefault();
+    };
+
     el.addEventListener('wheel', handleWheel, { passive: false });
+    el.addEventListener('touchstart', handleTouchStart, { passive: false });
+    el.addEventListener('touchmove', handleTouchMove, { passive: false });
+    el.addEventListener('touchend', handleTouchEnd, { passive: true });
+    el.addEventListener('touchcancel', handleTouchEnd, { passive: true });
+    el.addEventListener('gesturestart', handleSafariGesture, { passive: false });
+    el.addEventListener('gesturechange', handleSafariGesture, { passive: false });
+    el.addEventListener('gestureend', handleSafariGesture, { passive: false });
     return () => {
       el.removeEventListener('wheel', handleWheel);
+      el.removeEventListener('touchstart', handleTouchStart);
+      el.removeEventListener('touchmove', handleTouchMove);
+      el.removeEventListener('touchend', handleTouchEnd);
+      el.removeEventListener('touchcancel', handleTouchEnd);
+      el.removeEventListener('gesturestart', handleSafariGesture);
+      el.removeEventListener('gesturechange', handleSafariGesture);
+      el.removeEventListener('gestureend', handleSafariGesture);
     };
   }, []);
 
   const handleZoomStep = useCallback((direction: 'in' | 'out') => {
-    setZoom((prevZoom) => {
-      const nextZoom = Number(
-        Math.max(
-          MAP_MIN_ZOOM,
-          Math.min(MAP_MAX_ZOOM, direction === 'in' ? prevZoom * 1.35 : prevZoom / 1.35)
-        ).toFixed(2)
-      );
-      setPan((prevPan) =>
-        nextZoom <= 1.001
-          ? { x: 0, y: 0 }
-          : clampMapPan(
-              {
-                x: (prevPan.x / prevZoom) * nextZoom,
-                y: (prevPan.y / prevZoom) * nextZoom,
-              },
-              nextZoom,
-              MAP_WIDTH,
-              MAP_HEIGHT
-            )
-      );
-      return nextZoom;
-    });
+    const prevZoom = zoomRef.current;
+    const prevPan = panRef.current;
+    const nextZoom = Number(
+      Math.max(
+        MAP_MIN_ZOOM,
+        Math.min(MAP_MAX_ZOOM, direction === 'in' ? prevZoom * 1.35 : prevZoom / 1.35)
+      ).toFixed(2)
+    );
+    const nextPan =
+      nextZoom <= 1.001
+        ? { x: 0, y: 0 }
+        : clampMapPan(
+            {
+              x: (prevPan.x / prevZoom) * nextZoom,
+              y: (prevPan.y / prevZoom) * nextZoom,
+            },
+            nextZoom,
+            MAP_WIDTH,
+            MAP_HEIGHT
+          );
+    zoomRef.current = nextZoom;
+    panRef.current = nextPan;
+    setZoom(nextZoom);
+    setPan(nextPan);
   }, []);
 
   const handleResetView = useCallback(() => {
+    pinchStateRef.current = null;
+    touchPanRef.current = null;
+    setIsPinching(false);
+    setIsDragging(false);
+    zoomRef.current = 1;
+    panRef.current = { x: 0, y: 0 };
     setZoom(1);
     setPan({ x: 0, y: 0 });
     onSelectState(null);
   }, [onSelectState]);
 
   const handlePointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (e.pointerType === 'touch') return;
     if (zoomRef.current <= 1.001) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const { scale } = getMeetMetrics(rect);
@@ -237,6 +448,7 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
   };
 
   const handlePointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (e.pointerType === 'touch') return;
     if (!dragStartRef.current) return;
     const rawDx = e.clientX - dragStartRef.current.clientX;
     const rawDy = e.clientY - dragStartRef.current.clientY;
@@ -258,7 +470,8 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
     setPan(clamped);
   };
 
-  const handlePointerUp = () => {
+  const handlePointerUp = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (e.pointerType === 'touch') return;
     setIsDragging(false);
     setTimeout(() => {
       dragStartRef.current = null;
@@ -359,7 +572,9 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
       <div
         ref={viewportRef}
         data-testid="us-map-viewport"
-        className="relative w-full aspect-[16/9.3] min-h-[340px] max-h-[540px] bg-slate-100/70 dark:bg-[#070B14] select-none overflow-hidden touch-none"
+        className={`relative w-full aspect-[16/9.3] min-h-[340px] max-h-[540px] bg-slate-100/70 dark:bg-[#070B14] select-none overflow-hidden ${
+          zoom > 1.001 || isPinching ? 'touch-none' : 'touch-pan-y'
+        }`}
       >
         <div
           className="pointer-events-none absolute inset-0 opacity-35 dark:opacity-25"
@@ -444,7 +659,7 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
                   onMouseEnter={() => setHoveredStateCode(code)}
                   onMouseLeave={() => setHoveredStateCode(null)}
                   onClick={() => {
-                    if (dragStartRef.current?.moved) return;
+                    if (dragStartRef.current?.moved || Date.now() < suppressClickUntilRef.current) return;
                     if (!stInfo) return;
                     onSelectState(selectedState === stInfo.code ? null : stInfo.code);
                   }}
@@ -566,7 +781,7 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
                   onMouseLeave={() => setHoveredIncident((prev) => (prev?.id === inc.id ? null : prev))}
                   onClick={(e) => {
                     e.stopPropagation();
-                    if (dragStartRef.current?.moved) return;
+                    if (dragStartRef.current?.moved || Date.now() < suppressClickUntilRef.current) return;
                     onSelectIncident(inc);
                   }}
                 >
@@ -637,7 +852,7 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
 
         <div className="hidden sm:flex items-center gap-3 absolute bottom-3 right-3 px-3 py-1.5 rounded-lg bg-white/90 dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800/80 text-[11px] text-slate-600 dark:text-slate-300 backdrop-blur">
           <span className="text-slate-400 dark:text-slate-500 border-r border-slate-200 dark:border-slate-700 pr-2.5">
-            Scroll to zoom · Drag to pan
+            Scroll or pinch to zoom · Drag to pan
           </span>
           <span className="inline-flex items-center gap-1.5">
             <span className="w-2 h-2 rounded-full bg-sky-400" /> Weather

@@ -229,3 +229,54 @@ export function computeWheelZoom(params: {
     pan: clampMapPan(rawPan, nextZoom, mapWidth, mapHeight),
   };
 }
+
+export function computePinchTransform(params: {
+  startZoom: number;
+  startPan: { x: number; y: number };
+  startDistance: number;
+  currentDistance: number;
+  startMidpointSvg: { x: number; y: number };
+  currentMidpointSvg: { x: number; y: number };
+  mapWidth: number;
+  mapHeight: number;
+}): { zoom: number; pan: { x: number; y: number } } {
+  const {
+    startZoom,
+    startPan,
+    startDistance,
+    currentDistance,
+    startMidpointSvg,
+    currentMidpointSvg,
+    mapWidth,
+    mapHeight,
+  } = params;
+
+  const safeStartZoom = Math.max(MAP_MIN_ZOOM, Math.min(MAP_MAX_ZOOM, startZoom));
+  const safeStartDist = Math.max(1, startDistance);
+  const safeCurrentDist = Math.max(1, currentDistance);
+  const scaleRatio = safeCurrentDist / safeStartDist;
+
+  const nextZoom = Number(
+    Math.max(MAP_MIN_ZOOM, Math.min(MAP_MAX_ZOOM, safeStartZoom * scaleRatio)).toFixed(3)
+  );
+
+  if (nextZoom <= 1.001) {
+    return { zoom: 1, pan: { x: 0, y: 0 } };
+  }
+
+  const cx = mapWidth / 2;
+  const cy = mapHeight / 2;
+  const worldOffsetX = (startMidpointSvg.x - cx - startPan.x) / safeStartZoom;
+  const worldOffsetY = (startMidpointSvg.y - cy - startPan.y) / safeStartZoom;
+
+  const rawPan = {
+    x: currentMidpointSvg.x - cx - worldOffsetX * nextZoom,
+    y: currentMidpointSvg.y - cy - worldOffsetY * nextZoom,
+  };
+
+  return {
+    zoom: nextZoom,
+    pan: clampMapPan(rawPan, nextZoom, mapWidth, mapHeight),
+  };
+}
+
