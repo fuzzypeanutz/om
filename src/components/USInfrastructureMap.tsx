@@ -47,6 +47,7 @@ interface USInfrastructureMapProps {
 
 const MAP_WIDTH = 960;
 const MAP_HEIGHT = 560;
+const DRAG_THRESHOLD_PX = 7;
 
 const LAYER_GROUPS: { id: string; label: string; categories: IncidentCategory[]; icon: React.ReactNode }[] = [
   { id: 'weather', label: 'Weather', categories: ['weather'], icon: <CloudLightning className="w-3.5 h-3.5" /> },
@@ -135,12 +136,14 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
   const suppressClickUntilRef = useRef(0);
 
   const dragStartRef = useRef<{
+    pointerId: number;
     clientX: number;
     clientY: number;
     panX: number;
     panY: number;
     scale: number;
     moved: boolean;
+    captured: boolean;
   } | null>(null);
 
   const pinchStateRef = useRef<{
@@ -242,7 +245,7 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
       }
 
       if (e.touches.length === 1) {
-        // At 1x zoom, let single-finger vertical page scrolling pass through untouched
+        // Never call preventDefault() on single-finger touchstart so taps and 1x page scrolling work cleanly
         if (zoomRef.current <= 1.001) return;
         const targetEl = e.target as HTMLElement | null;
         if (targetEl?.closest('button')) return;
@@ -257,7 +260,6 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
           scale,
           moved: false,
         };
-        setIsDragging(true);
       }
     };
 
@@ -302,13 +304,17 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
       }
 
       if (e.touches.length === 1 && touchPanRef.current && zoomRef.current > 1.001) {
-        e.preventDefault();
         const rawDx = e.touches[0].clientX - touchPanRef.current.clientX;
         const rawDy = e.touches[0].clientY - touchPanRef.current.clientY;
-        if (Math.abs(rawDx) > 3 || Math.abs(rawDy) > 3) {
+        if (!touchPanRef.current.moved) {
+          if (Math.hypot(rawDx, rawDy) < DRAG_THRESHOLD_PX) {
+            return;
+          }
           touchPanRef.current.moved = true;
           suppressClickUntilRef.current = Date.now() + 300;
+          setIsDragging(true);
         }
+        e.preventDefault();
         const dxSvg = rawDx / touchPanRef.current.scale;
         const dySvg = rawDy / touchPanRef.current.scale;
         const clamped = clampMapPan(
@@ -360,6 +366,9 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
       }
 
       if (e.touches.length === 0) {
+        if (touchPanRef.current?.moved) {
+          suppressClickUntilRef.current = Date.now() + 300;
+        }
         touchPanRef.current = null;
         pinchStateRef.current = null;
         setIsPinching(false);
@@ -432,35 +441,49 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
 
   const handlePointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if (e.pointerType === 'touch') return;
+    if (e.button !== 0) return;
     if (zoomRef.current <= 1.001) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const { scale } = getMeetMetrics(rect);
-    e.currentTarget.setPointerCapture(e.pointerId);
-    setIsDragging(true);
+    // Defer setPointerCapture until movement exceeds DRAG_THRESHOLD_PX so clicks on blips & states fire normally
     dragStartRef.current = {
+      pointerId: e.pointerId,
       clientX: e.clientX,
       clientY: e.clientY,
       panX: panRef.current.x,
       panY: panRef.current.y,
       scale,
       moved: false,
+      captured: false,
     };
   };
 
   const handlePointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
     if (e.pointerType === 'touch') return;
-    if (!dragStartRef.current) return;
-    const rawDx = e.clientX - dragStartRef.current.clientX;
-    const rawDy = e.clientY - dragStartRef.current.clientY;
-    if (Math.abs(rawDx) > 3 || Math.abs(rawDy) > 3) {
-      dragStartRef.current.moved = true;
+    const drag = dragStartRef.current;
+    if (!drag || drag.pointerId !== e.pointerId) return;
+    const rawDx = e.clientX - drag.clientX;
+    const rawDy = e.clientY - drag.clientY;
+    if (!drag.moved) {
+      if (Math.hypot(rawDx, rawDy) < DRAG_THRESHOLD_PX) {
+        return;
+      }
+      drag.moved = true;
+      drag.captured = true;
+      suppressClickUntilRef.current = Date.now() + 250;
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId);
+      } catch {
+        // ignore if pointer capture is unavailable
+      }
+      setIsDragging(true);
     }
-    const dxSvg = rawDx / dragStartRef.current.scale;
-    const dySvg = rawDy / dragStartRef.current.scale;
+    const dxSvg = rawDx / drag.scale;
+    const dySvg = rawDy / drag.scale;
     const clamped = clampMapPan(
       {
-        x: dragStartRef.current.panX + dxSvg,
-        y: dragStartRef.current.panY + dySvg,
+        x: drag.panX + dxSvg,
+        y: drag.panY + dySvg,
       },
       zoomRef.current,
       MAP_WIDTH,
@@ -472,10 +495,22 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
 
   const handlePointerUp = (e: React.PointerEvent<SVGSVGElement>) => {
     if (e.pointerType === 'touch') return;
+    const drag = dragStartRef.current;
+    if (drag?.captured) {
+      try {
+        if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+          e.currentTarget.releasePointerCapture(e.pointerId);
+        }
+      } catch {
+        // ignore release errors
+      }
+    }
+    const didMove = Boolean(drag?.moved);
+    if (didMove) {
+      suppressClickUntilRef.current = Date.now() + 250;
+    }
     setIsDragging(false);
-    setTimeout(() => {
-      dragStartRef.current = null;
-    }, 0);
+    dragStartRef.current = null;
   };
 
   const toggleGroup = (cats: IncidentCategory[]) => {
@@ -775,6 +810,8 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
               return (
                 <g
                   key={inc.id}
+                  data-testid="map-incident-blip"
+                  data-incident-id={inc.id}
                   transform={`translate(${coords[0]}, ${coords[1]}) scale(${markerScale})`}
                   className="cursor-pointer"
                   onMouseEnter={() => setHoveredIncident(inc)}
@@ -785,6 +822,7 @@ export const USInfrastructureMap: React.FC<USInfrastructureMapProps> = ({
                     onSelectIncident(inc);
                   }}
                 >
+                  <circle r={Math.max(baseRadius + 6, 12)} fill="transparent" />
                   {(isCritical || isSelected) && (
                     <circle
                       r={baseRadius + 7}

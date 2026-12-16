@@ -23,7 +23,6 @@ import { InfrastructureView } from './components/InfrastructureView';
 import { NewsroomDeskView } from './components/NewsroomDeskView';
 import { OutageMonitorView } from './components/OutageMonitorView';
 import { OverviewView } from './components/OverviewView';
-import { PWAInstallButton } from './components/PWAInstallButton';
 import { UsIspsView } from './components/UsIspsView';
 import { useIspOutages } from './hooks/useIspOutages';
 import { useLiveMonitoring } from './hooks/useLiveMonitoring';
@@ -236,8 +235,6 @@ export default function App() {
               className="pl-8 pr-3 py-1.5 w-48 md:w-64 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/80 text-xs text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:border-cyan-500"
             />
           </div>
-
-          <PWAInstallButton />
 
           <button
             type="button"
