@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-17T10:11:13.174Z",
+  "timestamp": "2026-12-17T10:56:34.943Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
     "nws": true,
     "faa": true,
-    "eonet": true,
+    "eonet": false,
     "usgsWater": true,
     "usgsQuakes": true,
     "ioda": true,
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-17T10:11:13.206Z",
-      "startedAt": "2026-12-17T10:11:13.206Z",
+      "updatedAt": "2026-12-17T10:56:35.029Z",
+      "startedAt": "2026-12-17T10:56:35.029Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-17T10:11:13.206Z",
-      "startedAt": "2026-12-17T10:11:13.206Z",
+      "updatedAt": "2026-12-17T10:56:35.029Z",
+      "startedAt": "2026-12-17T10:56:35.029Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -66,14 +66,14 @@
       }
     },
     {
-      "id": "nws-7023fa11ddb3eeb7dd0cd2ba0021",
+      "id": "nws-7023fa11ddb3eeb7dd0cd2ba0011",
       "title": "Winter Storm Warning — AK",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "AK",
       "stateName": "Alaska",
-      "location": "Haines Borough and Klukwan",
+      "location": "Municipality of Skagway",
       "lat": 61.370716,
       "lng": -152.404419,
       "summary": "Winter Storm Warning issued December 17 at 1:01AM AKST until December 17 at 6:00PM AKST by NWS Juneau AK",
@@ -90,14 +90,14 @@
       }
     },
     {
-      "id": "nws-7023fa11ddb3eeb7dd0cd2ba0011",
+      "id": "nws-7023fa11ddb3eeb7dd0cd2ba0021",
       "title": "Winter Storm Warning — AK",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "AK",
       "stateName": "Alaska",
-      "location": "Municipality of Skagway",
+      "location": "Haines Borough and Klukwan",
       "lat": 61.370716,
       "lng": -152.404419,
       "summary": "Winter Storm Warning issued December 17 at 1:01AM AKST until December 17 at 6:00PM AKST by NWS Juneau AK",
@@ -258,30 +258,6 @@
       }
     },
     {
-      "id": "nws-083620569c2ef9c271e0f91e0012",
-      "title": "Winter Storm Warning — ME",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "ME",
-      "stateName": "Maine",
-      "location": "Central Piscataquis",
-      "lat": 44.693947,
-      "lng": -69.381927,
-      "summary": "Winter Storm Warning issued December 16 at 9:47PM EST until December 17 at 7:00AM EST by NWS Caribou ME",
-      "details": "* WHAT...Heavy snow. Additional snow accumulations between 3 and 5\ninches, total snowfall 6 to 8 inches. Winds gusting as high as 45\nmph.\n\n* WHERE...Central Piscataquis County.\n\n* WHEN...Until 7 AM EST Thursday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Thursday morning commute. Gusty winds\ncould cause scattered damage to trees and power lines from snow\nloaded trees. Roads, and especially bridges and overpasses, will\nlikely become slick and hazardous.\n\n* ADDITIONAL DETAILS...The combination of falling snow an",
-      "source": "NWS Caribou ME",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-16T21:47:00-05:00",
-      "startedAt": "2026-12-16T21:47:00-05:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-982a5b7d13d9df11b3f37c0f0011",
       "title": "Flood Warning — FL",
       "category": "weather",
@@ -377,336 +353,6 @@
       }
     },
     {
-      "id": "eonet-EONET_27140",
-      "title": "Wildfire Marsh 2, Yuma, Arizona",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AZ",
-      "stateName": "Arizona",
-      "location": "Arizona (32.87°N, 114.46°W)",
-      "lat": 32.871133,
-      "lng": -114.455283,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Arizona.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27140).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
-      "updatedAt": "2026-12-11T07:03:00Z",
-      "startedAt": "2026-12-11T07:03:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "32.87, -114.46"
-      }
-    },
-    {
-      "id": "eonet-EONET_27141",
-      "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.42°N, 117.21°W)",
-      "lat": 48.41652,
-      "lng": -117.206955,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27141).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001073",
-      "updatedAt": "2026-12-10T11:47:00Z",
-      "startedAt": "2026-12-10T11:47:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.42, -117.21"
-      }
-    },
-    {
-      "id": "eonet-EONET_27005",
-      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.81°N, 117.53°W)",
-      "lat": 48.808126,
-      "lng": -117.531232,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27005).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077",
-      "updatedAt": "2026-12-08T12:38:00Z",
-      "startedAt": "2026-12-08T12:38:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.81, -117.53"
-      }
-    },
-    {
-      "id": "eonet-EONET_27142",
-      "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CO",
-      "stateName": "Colorado",
-      "location": "Colorado (37.51°N, 106.60°W)",
-      "lat": 37.509806,
-      "lng": -106.603477,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27142).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001966",
-      "updatedAt": "2026-12-08T11:07:00Z",
-      "startedAt": "2026-12-08T11:07:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "37.51, -106.60"
-      }
-    },
-    {
-      "id": "eonet-EONET_27006",
-      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (29.15°N, 95.26°W)",
-      "lat": 29.15425,
-      "lng": -95.2637,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27006).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444",
-      "updatedAt": "2026-12-07T09:39:00Z",
-      "startedAt": "2026-12-07T09:39:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.15, -95.26"
-      }
-    },
-    {
-      "id": "eonet-EONET_27008",
-      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.45°N, 117.21°W)",
-      "lat": 48.44989,
-      "lng": -117.212877,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27008).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072",
-      "updatedAt": "2026-12-03T12:56:00Z",
-      "startedAt": "2026-12-03T12:56:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.45, -117.21"
-      }
-    },
-    {
-      "id": "eonet-EONET_27009",
-      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "KY",
-      "stateName": "Kentucky",
-      "location": "Kentucky (37.09°N, 83.51°W)",
-      "lat": 37.0913,
-      "lng": -83.505467,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Kentucky.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27009).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340",
-      "updatedAt": "2026-12-02T16:21:00Z",
-      "startedAt": "2026-12-02T16:21:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "37.09, -83.51"
-      }
-    },
-    {
-      "id": "eonet-EONET_26866",
-      "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AL",
-      "stateName": "Alabama",
-      "location": "Alabama (31.03°N, 86.75°W)",
-      "lat": 31.0263,
-      "lng": -86.753737,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Alabama.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26866).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000541",
-      "updatedAt": "2026-12-02T08:15:00Z",
-      "startedAt": "2026-12-02T08:15:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "31.03, -86.75"
-      }
-    },
-    {
-      "id": "eonet-EONET_26865",
-      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "OR",
-      "stateName": "Oregon",
-      "location": "Oregon (42.94°N, 118.71°W)",
-      "lat": 42.936235,
-      "lng": -118.710841,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Oregon.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26865).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761",
-      "updatedAt": "2026-12-01T10:16:00Z",
-      "startedAt": "2026-12-01T10:16:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "42.94, -118.71"
-      }
-    },
-    {
-      "id": "eonet-EONET_26867",
-      "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (29.16°N, 95.25°W)",
-      "lat": 29.156017,
-      "lng": -95.249783,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26867).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438",
-      "updatedAt": "2026-12-01T08:58:00Z",
-      "startedAt": "2026-12-01T08:58:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.16, -95.25"
-      }
-    },
-    {
-      "id": "eonet-EONET_26791",
-      "title": "Wildfire Dugger, Cleburne, Alabama",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AL",
-      "stateName": "Alabama",
-      "location": "Alabama (33.88°N, 85.57°W)",
-      "lat": 33.877067,
-      "lng": -85.567703,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Alabama.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26791).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000537",
-      "updatedAt": "2026-11-25T10:43:00Z",
-      "startedAt": "2026-11-25T10:43:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "33.88, -85.57"
-      }
-    },
-    {
-      "id": "eonet-EONET_26792",
-      "title": "Wildfire Bagley, Lafayette, Mississippi",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "MS",
-      "stateName": "Mississippi",
-      "location": "Mississippi (34.48°N, 89.41°W)",
-      "lat": 34.478889,
-      "lng": -89.405333,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Mississippi.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26792).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751",
-      "updatedAt": "2026-11-24T10:44:00Z",
-      "startedAt": "2026-11-24T10:44:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "34.48, -89.41"
-      }
-    },
-    {
-      "id": "eonet-EONET_26793",
-      "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WI",
-      "stateName": "Wisconsin",
-      "location": "Wisconsin (42.89°N, 88.51°W)",
-      "lat": 42.8927838,
-      "lng": -88.5082286,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Wisconsin.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26793).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541",
-      "updatedAt": "2026-11-24T08:15:00Z",
-      "startedAt": "2026-11-24T08:15:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "42.89, -88.51"
-      }
-    },
-    {
-      "id": "eonet-EONET_26661",
-      "title": "Wildfire Little Ridge, Highland, Virginia",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WV",
-      "stateName": "West Virginia",
-      "location": "West Virginia (38.31°N, 79.79°W)",
-      "lat": 38.313617,
-      "lng": -79.791367,
-      "summary": "NASA EONET satellite-confirmed open wildfire in West Virginia.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26661).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139",
-      "updatedAt": "2026-11-21T23:15:00Z",
-      "startedAt": "2026-11-21T23:15:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "38.31, -79.79"
-      }
-    },
-    {
-      "id": "eonet-EONET_26662",
-      "title": "Wildfire White Oak Flat, Alleghany, Virginia",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WV",
-      "stateName": "West Virginia",
-      "location": "West Virginia (37.84°N, 79.86°W)",
-      "lat": 37.8422,
-      "lng": -79.862117,
-      "summary": "NASA EONET satellite-confirmed open wildfire in West Virginia.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26662).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-VAVAF-260136",
-      "updatedAt": "2026-11-20T13:16:00Z",
-      "startedAt": "2026-11-20T13:16:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "37.84, -79.86"
-      }
-    },
-    {
       "id": "usgs-eq-us7000u6rn",
       "title": "M3.6 Earthquake — 34 km NW of Whites City, New Mexico",
       "category": "seismic",
@@ -721,7 +367,7 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rn",
-      "updatedAt": "2026-12-17T08:59:09.830Z",
+      "updatedAt": "2026-12-17T10:53:05.321Z",
       "startedAt": "2026-12-17T08:49:56.694Z",
       "metrics": {
         "Magnitude": "M3.6",
@@ -730,25 +376,71 @@
       }
     },
     {
-      "id": "usgs-eq-aka2026yxfzgu",
-      "title": "M2.6 Earthquake — 95 km WSW of Akhiok, Alaska",
+      "id": "usgs-eq-aka2026yxhgxg",
+      "title": "M2.5 Earthquake — 60 km W of Nanwalek, Alaska",
       "category": "seismic",
       "severity": "advisory",
       "status": "active",
       "stateCode": "AK",
       "stateName": "Alaska",
-      "location": "95 km WSW of Akhiok, Alaska",
-      "lat": 56.502,
-      "lng": -155.51,
-      "summary": "Magnitude 2.6 earthquake detected at 10.6 km depth.",
+      "location": "60 km W of Nanwalek, Alaska",
+      "lat": 59.335,
+      "lng": -152.985,
+      "summary": "Magnitude 2.5 earthquake detected at 83.6 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxhgxg",
+      "updatedAt": "2026-12-17T10:50:12.526Z",
+      "startedAt": "2026-12-17T10:48:08.770Z",
+      "metrics": {
+        "Magnitude": "M2.5",
+        "Depth": "83.6 km",
+        "Status": "automatic"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026yxgnyr",
+      "title": "M2.9 Earthquake — 84 km WNW of Karluk, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "84 km WNW of Karluk, Alaska",
+      "lat": 57.89,
+      "lng": -155.736,
+      "summary": "Magnitude 2.9 earthquake detected at 38.3 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxgnyr",
+      "updatedAt": "2026-12-17T10:30:52.143Z",
+      "startedAt": "2026-12-17T10:26:24.235Z",
+      "metrics": {
+        "Magnitude": "M2.9",
+        "Depth": "38.3 km",
+        "Status": "automatic"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026yxfzgu",
+      "title": "M2.8 Earthquake — 96 km SW of Akhiok, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "96 km SW of Akhiok, Alaska",
+      "lat": 56.351,
+      "lng": -155.322,
+      "summary": "Magnitude 2.8 earthquake detected at 65.1 km depth.",
       "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxfzgu",
-      "updatedAt": "2026-12-17T10:10:41.883Z",
-      "startedAt": "2026-12-17T10:09:22.028Z",
+      "updatedAt": "2026-12-17T10:11:02.748Z",
+      "startedAt": "2026-12-17T10:09:22.060Z",
       "metrics": {
-        "Magnitude": "M2.6",
-        "Depth": "10.6 km",
+        "Magnitude": "M2.8",
+        "Depth": "65.1 km",
         "Status": "automatic"
       }
     },
@@ -981,52 +673,6 @@
         "Depth": "27.1 km",
         "Status": "automatic"
       }
-    },
-    {
-      "id": "usgs-eq-aka2026ywbgin",
-      "title": "M3.0 Earthquake — 75 km WSW of Cantwell, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "75 km WSW of Cantwell, Alaska",
-      "lat": 63.185,
-      "lng": -150.385,
-      "summary": "Magnitude 3.0 earthquake detected at 114.0 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywbgin",
-      "updatedAt": "2026-12-16T18:51:25.841Z",
-      "startedAt": "2026-12-16T18:47:56.016Z",
-      "metrics": {
-        "Magnitude": "M3.0",
-        "Depth": "114.0 km",
-        "Status": "automatic"
-      }
-    },
-    {
-      "id": "usgs-eq-aka2026ywaore",
-      "title": "M2.8 Earthquake — 42 km E of Pedro Bay, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "42 km E of Pedro Bay, Alaska",
-      "lat": 59.743,
-      "lng": -153.361,
-      "summary": "Magnitude 2.8 earthquake detected at 131.0 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywaore",
-      "updatedAt": "2026-12-16T18:44:57.040Z",
-      "startedAt": "2026-12-16T18:27:34.639Z",
-      "metrics": {
-        "Magnitude": "M2.8",
-        "Depth": "131.0 km",
-        "Status": "automatic"
-      }
     }
   ],
   "services": [
@@ -1039,10 +685,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 914,
+      "latencyMs": 244,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-17T10:11:13.237Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.467Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1057,10 +703,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1001,
+      "latencyMs": 297,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-17T10:11:13.238Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.467Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1075,10 +721,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 906,
+      "latencyMs": 277,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.238Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.468Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1093,12 +739,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1034,
+      "latencyMs": 365,
       "activeIncidentTitle": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "activeIncidentStartedAt": "2026-11-10T01:53:58.905Z",
       "statusNote": "Partially Degraded Service — Changes to Cloudflare Workers are not producing Event Subscription events",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.238Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.468Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1139,12 +785,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1237,
+      "latencyMs": 515,
       "activeIncidentTitle": "CPS Issues for DV certificates",
       "activeIncidentStartedAt": "2026-12-16T21:03:00.284Z",
       "statusNote": "Partially Degraded Service — CPS Issues for DV certificates",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.239Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.468Z",
       "reachable": true,
       "severityScore": 59,
       "severityTier": "high",
@@ -1178,12 +824,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1210,
+      "latencyMs": 541,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.239Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.469Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1198,10 +844,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1265,
+      "latencyMs": 515,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.239Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.469Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1235,10 +881,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1400,
+      "latencyMs": 533,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.240Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.469Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1253,10 +899,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1605,
+      "latencyMs": 539,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.240Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.470Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1272,10 +918,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1383,
+      "latencyMs": 580,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.240Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.470Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1291,10 +937,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1404,
+      "latencyMs": 553,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.241Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.470Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1328,10 +974,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1479,
+      "latencyMs": 588,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-17T10:11:13.241Z",
+      "lastCheckedAt": "2026-12-17T10:56:35.472Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1346,10 +992,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 345,
+      "latencyMs": 261,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-17T10:11:14.846Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.060Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1366,12 +1012,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 733,
+      "latencyMs": 420,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.847Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.061Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1388,10 +1034,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 339,
+      "latencyMs": 269,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.848Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.062Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1407,10 +1053,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 386,
+      "latencyMs": 316,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.848Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.062Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1426,10 +1072,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 284,
+      "latencyMs": 311,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-17T10:11:14.848Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.062Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1445,10 +1091,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 422,
+      "latencyMs": 345,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-17T10:11:14.849Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.063Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1464,10 +1110,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 464,
+      "latencyMs": 364,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.849Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.063Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1483,10 +1129,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 465,
+      "latencyMs": 439,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.849Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.063Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1501,10 +1147,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 397,
+      "latencyMs": 254,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.850Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.064Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1519,10 +1165,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 660,
+      "latencyMs": 386,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.850Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.064Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1538,10 +1184,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 583,
+      "latencyMs": 412,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.851Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.065Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1556,10 +1202,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 694,
+      "latencyMs": 405,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-17T10:11:14.851Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.065Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1574,12 +1220,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 302,
+      "latencyMs": 410,
       "activeIncidentTitle": "Degraded card operations",
       "activeIncidentStartedAt": "2026-12-15T04:52:59.000Z",
       "statusNote": "Minor Service Outage — Degraded card operations",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-17T10:11:15.580Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.502Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1594,10 +1240,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 253,
+      "latencyMs": 251,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.581Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.503Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1612,10 +1258,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 290,
+      "latencyMs": 407,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.581Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.504Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1630,10 +1276,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 333,
+      "latencyMs": 382,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-17T10:11:15.582Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.504Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1648,12 +1294,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 389,
+      "latencyMs": 407,
       "activeIncidentTitle": "Square Credit Card Disruption",
       "activeIncidentStartedAt": "2026-12-10T22:50:31Z",
       "statusNote": "Partial System Degradation — Square Credit Card Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.582Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.504Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1669,10 +1315,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 427,
+      "latencyMs": 412,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.582Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.505Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1688,12 +1334,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 581,
+      "latencyMs": 537,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.583Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.505Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1708,10 +1354,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 568,
+      "latencyMs": 401,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.583Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.505Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1727,10 +1373,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 587,
+      "latencyMs": 496,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.583Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.506Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1745,10 +1391,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 530,
+      "latencyMs": 398,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.584Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.506Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1764,10 +1410,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 569,
+      "latencyMs": 399,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.584Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.506Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1782,10 +1428,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 622,
+      "latencyMs": 448,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-17T10:11:15.584Z",
+      "lastCheckedAt": "2026-12-17T10:56:36.507Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1801,12 +1447,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 221,
+      "latencyMs": 157,
       "activeIncidentTitle": "INR withdrawals are now available",
       "activeIncidentStartedAt": "2026-11-09T03:07:44.356-08:00",
       "statusNote": "All Systems Operational — INR withdrawals are now available",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-17T10:11:16.206Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.042Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1822,12 +1468,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 247,
+      "latencyMs": 355,
       "activeIncidentTitle": "Initia (INIT) Funding Delays",
       "activeIncidentStartedAt": "2026-12-16T15:15:59.604Z",
       "statusNote": "Partially Degraded Service — Initia (INIT) Funding Delays",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-17T10:11:16.207Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.043Z",
       "reachable": true,
       "severityScore": 71,
       "severityTier": "high",
@@ -1859,27 +1505,40 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 263,
-      "activeIncidentTitle": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
-      "activeIncidentStartedAt": "2026-12-17T00:13:53.387-08:00",
-      "statusNote": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+      "latencyMs": 251,
+      "activeIncidentTitle": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+      "activeIncidentStartedAt": "2026-12-17T02:15:57.287-08:00",
+      "statusNote": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-17T10:11:16.208Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.044Z",
       "reachable": true,
-      "severityScore": 62,
+      "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -1893,12 +1552,12 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 364,
+      "latencyMs": 271,
       "activeIncidentTitle": "Bandwidth Local Market Impairment - 548 - Wichita Falls, TX",
       "activeIncidentStartedAt": "2026-12-16T13:15:07.576-05:00",
       "statusNote": "Service Under Maintenance — Bandwidth Local Market Impairment - 548 - Wichita Falls, TX",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-17T10:11:16.209Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.044Z",
       "reachable": true,
       "severityScore": 47,
       "severityTier": "elevated",
@@ -1932,10 +1591,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 397,
+      "latencyMs": 307,
       "statusNote": "Under Maintenance",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-17T10:11:16.209Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.045Z",
       "reachable": true,
       "severityScore": 44,
       "severityTier": "elevated",
@@ -1950,10 +1609,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 475,
+      "latencyMs": 304,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-17T10:11:16.210Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.045Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1969,10 +1628,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 621,
+      "latencyMs": 402,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-17T10:11:16.210Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.045Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1988,10 +1647,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 775,
+      "latencyMs": 560,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-17T10:11:16.211Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.046Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2007,12 +1666,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 808,
+      "latencyMs": 535,
       "activeIncidentTitle": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
       "activeIncidentStartedAt": "2026-12-15T09:48:05.993-08:00",
       "statusNote": "Partially Degraded Service — Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-17T10:11:16.212Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.046Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -2027,10 +1686,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 585,
+      "latencyMs": 338,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-17T10:11:16.212Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.046Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2045,10 +1704,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 584,
+      "latencyMs": 358,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-17T10:11:16.213Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.047Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2063,10 +1722,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 771,
+      "latencyMs": 341,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-17T10:11:16.213Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.047Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2081,10 +1740,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 214,
+      "latencyMs": 253,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.022Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.607Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2120,10 +1779,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 247,
+      "latencyMs": 266,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-17T10:11:17.022Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.608Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2138,10 +1797,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 387,
+      "latencyMs": 250,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.023Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.608Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2156,10 +1815,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 522,
+      "latencyMs": 312,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.023Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.609Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2175,10 +1834,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 588,
+      "latencyMs": 348,
       "statusNote": "Under Maintenance",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.023Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.609Z",
       "reachable": true,
       "severityScore": 41,
       "severityTier": "elevated",
@@ -2211,10 +1870,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 442,
+      "latencyMs": 304,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.024Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.610Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2231,10 +1890,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 755,
+      "latencyMs": 598,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.024Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.610Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2250,10 +1909,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 616,
+      "latencyMs": 236,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.024Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.610Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2269,10 +1928,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 618,
+      "latencyMs": 368,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.025Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.611Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2288,10 +1947,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 574,
+      "latencyMs": 370,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-17T10:11:17.025Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.611Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2307,10 +1966,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 665,
+      "latencyMs": 343,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.025Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.612Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2327,10 +1986,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 702,
+      "latencyMs": 370,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-17T10:11:17.026Z",
+      "lastCheckedAt": "2026-12-17T10:56:37.612Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2345,10 +2004,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 221,
+      "latencyMs": 289,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.779Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.209Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2365,10 +2024,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 39,
+      "latencyMs": 52,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-17T10:11:17.780Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.210Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2383,10 +2042,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 89,
+      "latencyMs": 57,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-17T10:11:17.780Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.211Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2401,10 +2060,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 149,
+      "latencyMs": 134,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.781Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.211Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2420,10 +2079,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 315,
+      "latencyMs": 289,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.781Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.211Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2439,10 +2098,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 302,
+      "latencyMs": 341,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.781Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.212Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2458,10 +2117,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 368,
+      "latencyMs": 327,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.781Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.212Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2476,10 +2135,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 705,
+      "latencyMs": 576,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-17T10:11:17.782Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.213Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2495,10 +2154,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 486,
+      "latencyMs": 394,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.782Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.213Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2514,10 +2173,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 463,
+      "latencyMs": 358,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.782Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.213Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2533,10 +2192,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 656,
+      "latencyMs": 374,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-17T10:11:17.783Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.214Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2551,10 +2210,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 594,
+      "latencyMs": 341,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-17T10:11:17.783Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.214Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2570,10 +2229,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 233,
+      "latencyMs": 227,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-17T10:11:18.488Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.790Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2589,10 +2248,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 335,
+      "latencyMs": 266,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-17T10:11:18.489Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.791Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2609,10 +2268,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 465,
+      "latencyMs": 243,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-17T10:11:18.489Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.791Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2628,10 +2287,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 382,
+      "latencyMs": 296,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-17T10:11:18.489Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.792Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2641,36 +2300,36 @@
       "id": "epicgames",
       "name": "Epic Games & Fortnite",
       "category": "ai-social",
-      "status": "maintenance",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 341,
-      "statusNote": "Service Under Maintenance",
+      "latencyMs": 289,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-17T10:11:18.490Z",
+      "lastCheckedAt": "2026-12-17T10:56:38.792Z",
       "reachable": true,
-      "severityScore": 36,
-      "severityTier": "elevated",
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": {
-        "id": "diff-svc-note-epicgames-1797499188007",
+        "id": "diff-svc-note-epicgames-1797504994943",
         "entityId": "epicgames",
         "entityName": "Epic Games & Fortnite",
         "field": "statusNote",
-        "previousText": "All Systems Operational",
-        "currentText": "Service Under Maintenance",
+        "previousText": "Service Under Maintenance",
+        "currentText": "All Systems Operational",
         "addedTerms": [
+          "systems",
+          "operational"
+        ],
+        "removedTerms": [
           "service",
           "under",
           "maintenance"
         ],
-        "removedTerms": [
-          "systems",
-          "operational"
-        ],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.epicgames.com/"
       }
     }
@@ -2742,6 +2401,65 @@
   ],
   "newsroomIncidents": [
     {
+      "id": "auto-twilio-31mqh59ts0ml",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-17T02:15:57.287-08:00",
+      "acknowledgedAt": "2026-12-17T02:15:57.287-08:00",
+      "resolvedAt": null,
+      "blastRadius": "SMS, Middle East & Africa",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/mtdgzr8xq0pj",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-17T10:56:34.943Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1797504994943",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+        "addedTerms": [
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
+        ],
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
+    {
       "id": "auto-twilio-ph0qbp9vljr2",
       "serviceId": "twilio",
       "entityName": "Twilio SMS & Voice Carrier",
@@ -2769,21 +2487,34 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2819,17 +2550,30 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2965,7 +2709,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 73,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3018,7 +2762,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 87,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3295,7 +3039,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 79,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3565,17 +3309,30 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3611,17 +3368,30 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3683,7 +3453,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 80,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -3716,21 +3486,34 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3762,7 +3545,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -3825,7 +3608,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 48,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -3862,17 +3645,30 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3904,7 +3700,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3956,21 +3752,34 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1797499188007",
+        "id": "diff-svc-note-twilio-1797504994943",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "incidentTitle",
-        "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+        "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
         "addedTerms": [
-          "subset"
+          "sms",
+          "failures",
+          "alphanumeric",
+          "sender",
+          "ids",
+          "long",
+          "mobily",
+          "saudi"
         ],
-        "removedTerms": [],
-        "detectedAt": "2026-12-17T09:19:48.007Z",
+        "removedTerms": [
+          "mms",
+          "delays",
+          "short",
+          "united",
+          "states"
+        ],
+        "detectedAt": "2026-12-17T10:56:34.943Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3997,7 +3806,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 99,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -4030,7 +3839,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -4077,7 +3886,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 99,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -4105,7 +3914,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4138,7 +3947,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -4191,7 +4000,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4241,7 +4050,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -4293,7 +4102,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4353,7 +4162,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 48,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4386,7 +4195,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 41,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4414,7 +4223,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4442,7 +4251,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4470,7 +4279,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4498,7 +4307,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4526,7 +4335,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4559,7 +4368,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4592,7 +4401,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4620,7 +4429,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4655,7 +4464,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4683,7 +4492,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4711,7 +4520,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4739,7 +4548,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4767,7 +4576,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4795,7 +4604,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4829,7 +4638,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-17T10:11:13.174Z",
+      "updatedAt": "2026-12-17T10:56:34.943Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4853,6 +4662,79 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-twilio-1797504994943",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+      "currentText": "Partially Degraded Service — SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+      "addedTerms": [
+        "sms",
+        "failures",
+        "alphanumeric",
+        "sender",
+        "ids",
+        "long",
+        "mobily",
+        "saudi"
+      ],
+      "removedTerms": [
+        "mms",
+        "delays",
+        "short",
+        "united",
+        "states"
+      ],
+      "detectedAt": "2026-12-17T10:56:34.943Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1797504994943",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+      "currentText": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+      "addedTerms": [
+        "sms",
+        "failures",
+        "alphanumeric",
+        "sender",
+        "ids",
+        "long",
+        "mobily",
+        "saudi"
+      ],
+      "removedTerms": [
+        "mms",
+        "delays",
+        "short",
+        "united",
+        "states"
+      ],
+      "detectedAt": "2026-12-17T10:56:34.943Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-note-epicgames-1797504994943",
+      "entityId": "epicgames",
+      "entityName": "Epic Games & Fortnite",
+      "field": "statusNote",
+      "previousText": "Service Under Maintenance",
+      "currentText": "All Systems Operational",
+      "addedTerms": [
+        "systems",
+        "operational"
+      ],
+      "removedTerms": [
+        "service",
+        "under",
+        "maintenance"
+      ],
+      "detectedAt": "2026-12-17T10:56:34.943Z",
+      "sourceUrl": "https://status.epicgames.com/"
+    },
     {
       "id": "diff-svc-note-bandwidth-1797502273174",
       "entityId": "bandwidth",
@@ -6083,76 +5965,6 @@
       ],
       "detectedAt": "2026-12-16T10:31:11.922Z",
       "sourceUrl": "https://status.bandwidth.com/"
-    },
-    {
-      "id": "diff-svc-title-bandwidth-1797417071922",
-      "entityId": "bandwidth",
-      "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-      "field": "incidentTitle",
-      "previousText": "Bandwidth Local Market Impairment - 240 - Frederick, MD",
-      "currentText": "Bandwidth Local Market Impairment - 974 - Rochester, NY",
-      "addedTerms": [
-        "974",
-        "rochester"
-      ],
-      "removedTerms": [
-        "240",
-        "frederick"
-      ],
-      "detectedAt": "2026-12-16T10:31:11.922Z",
-      "sourceUrl": "https://status.bandwidth.com/"
-    },
-    {
-      "id": "diff-svc-note-cloudflare-1797413899701",
-      "entityId": "cloudflare",
-      "entityName": "Cloudflare Edge & DNS",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — R2 performance issues in Chicago, Illinois",
-      "currentText": "Partially Degraded Service — Changes to Cloudflare Workers are not producing Event Subscription events",
-      "addedTerms": [
-        "changes",
-        "cloudflare",
-        "workers",
-        "not",
-        "producing",
-        "event",
-        "subscription",
-        "events"
-      ],
-      "removedTerms": [
-        "performance",
-        "issues",
-        "chicago",
-        "illinois"
-      ],
-      "detectedAt": "2026-12-16T09:38:19.701Z",
-      "sourceUrl": "https://www.cloudflarestatus.com/"
-    },
-    {
-      "id": "diff-svc-title-cloudflare-1797413899701",
-      "entityId": "cloudflare",
-      "entityName": "Cloudflare Edge & DNS",
-      "field": "incidentTitle",
-      "previousText": "R2 performance issues in Chicago, Illinois",
-      "currentText": "Changes to Cloudflare Workers are not producing Event Subscription events",
-      "addedTerms": [
-        "changes",
-        "cloudflare",
-        "workers",
-        "not",
-        "producing",
-        "event",
-        "subscription",
-        "events"
-      ],
-      "removedTerms": [
-        "performance",
-        "issues",
-        "chicago",
-        "illinois"
-      ],
-      "detectedAt": "2026-12-16T09:38:19.701Z",
-      "sourceUrl": "https://www.cloudflarestatus.com/"
     }
   ],
   "secFilings": [
@@ -6245,6 +6057,24 @@
       "periodEnding": "2026-12-16",
       "accessionNumber": "0001628280-26-079482",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/915779/000162828026079482/dakt-20261216.htm"
+    },
+    {
+      "id": "sec-8k-0000912767-26-000066",
+      "companyName": "UFP INDUSTRIES INC",
+      "ticker": "UFPI",
+      "cik": "0000912767",
+      "stateCode": "MI",
+      "location": "Grand Rapids, MI",
+      "form": "8-K",
+      "items": [
+        "5.04",
+        "9.01"
+      ],
+      "itemLabel": "Item 5.04 · Employee Benefit Plan Blackout",
+      "filedAt": "2026-12-16",
+      "periodEnding": "2026-12-16",
+      "accessionNumber": "0000912767-26-000066",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/912767/000091276726000066/ufpi-20261216x8k.htm"
     },
     {
       "id": "sec-8k-0001104659-26-137366",
@@ -6444,24 +6274,6 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/906465/000117184326008034/f8k_121426.htm"
     },
     {
-      "id": "sec-8k-0001193125-26-495214",
-      "companyName": "Ovintiv Inc.",
-      "ticker": "OVV",
-      "cik": "0001792580",
-      "stateCode": "CO",
-      "location": "Denver, CO",
-      "form": "8-K",
-      "items": [
-        "5.04",
-        "9.01"
-      ],
-      "itemLabel": "Item 5.04 · Employee Benefit Plan Blackout",
-      "filedAt": "2026-12-14",
-      "periodEnding": "2026-12-09",
-      "accessionNumber": "0001193125-26-495214",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526495214/d183144d8k.htm"
-    },
-    {
       "id": "sec-8k-0001437749-26-039378",
       "companyName": "FIRST COMMUNITY BANKSHARES INC /VA/",
       "ticker": "FCBC",
@@ -6562,11 +6374,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 50173,
-      "capacityMw": 73965,
+      "demandMw": 51286,
+      "capacityMw": 75460,
       "forecastMw": null,
-      "reserveMarginPct": 32.2,
-      "observedAt": "2026-12-17 04:05:00-0600"
+      "reserveMarginPct": 32,
+      "observedAt": "2026-12-17 04:50:00-0600"
     },
     {
       "id": "caiso",
@@ -6582,11 +6394,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 22255,
+      "demandMw": 21851,
       "capacityMw": null,
-      "forecastMw": 22188,
+      "forecastMw": 21732,
       "reserveMarginPct": null,
-      "observedAt": "Today 02:00 PT"
+      "observedAt": "Today 02:45 PT"
     },
     {
       "id": "nyiso",
@@ -6601,11 +6413,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 15397,
+      "demandMw": 16132,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/17/2026 04:55:00 ET"
+      "observedAt": "12/17/2026 05:40:00 ET"
     },
     {
       "id": "spp",
@@ -6629,12 +6441,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 33642,
+      "demandMw": 34255,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 15,733 MW · Gas 8,057 MW · Coal 7,396 MW · Nuclear 2,036 MW",
-      "observedAt": "2026-12-17T10:10:00Z"
+      "fuelSummary": "Wind 14,999 MW · Gas 9,018 MW · Coal 8,133 MW · Nuclear 2,037 MW",
+      "observedAt": "2026-12-17T10:55:00Z"
     },
     {
       "id": "pjm",
@@ -6772,9 +6584,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 5640,
-      "gageHeightFt": 7.24,
-      "observedAt": "2026-12-17T09:00:00+00:00",
+      "dischargeCfs": 5470,
+      "gageHeightFt": 7.18,
+      "observedAt": "2026-12-17T10:00:00+00:00",
       "reachable": true
     },
     {
@@ -6786,9 +6598,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 9880,
-      "gageHeightFt": 103.24,
-      "observedAt": "2026-12-17T09:15:00+00:00",
+      "dischargeCfs": 10900,
+      "gageHeightFt": 103.03,
+      "observedAt": "2026-12-17T10:15:00+00:00",
       "reachable": true
     },
     {
@@ -6814,9 +6626,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/08074500/",
       "lat": 29.775,
       "lng": -95.397,
-      "dischargeCfs": 45,
-      "gageHeightFt": 7.76,
-      "observedAt": "2026-12-17T09:45:00+00:00",
+      "dischargeCfs": 44,
+      "gageHeightFt": 7.74,
+      "observedAt": "2026-12-17T10:45:00+00:00",
       "reachable": true
     },
     {
@@ -6828,9 +6640,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 103000,
-      "gageHeightFt": 75.64,
-      "observedAt": "2026-12-17T09:15:00+00:00",
+      "dischargeCfs": 113000,
+      "gageHeightFt": 75.5,
+      "observedAt": "2026-12-17T10:15:00+00:00",
       "reachable": true
     },
     {
@@ -6843,8 +6655,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 167000,
-      "gageHeightFt": 6.83,
-      "observedAt": "2026-12-17T10:00:00+00:00",
+      "gageHeightFt": 6.82,
+      "observedAt": "2026-12-17T10:30:00+00:00",
       "reachable": true
     },
     {
@@ -6856,9 +6668,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 18700,
-      "gageHeightFt": 17.57,
-      "observedAt": "2026-12-17T09:15:00+00:00",
+      "dischargeCfs": 19900,
+      "gageHeightFt": 17.59,
+      "observedAt": "2026-12-17T10:15:00+00:00",
       "reachable": true
     },
     {
@@ -6871,8 +6683,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.88,
-      "observedAt": "2026-12-17T10:00:00+00:00",
+      "gageHeightFt": 14.9,
+      "observedAt": "2026-12-17T10:45:00+00:00",
       "reachable": true
     }
   ],
@@ -6889,7 +6701,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "DFW",
@@ -6903,7 +6715,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "DEN",
@@ -6917,7 +6729,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "ORD",
@@ -6931,7 +6743,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "LAX",
@@ -6945,7 +6757,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "JFK",
@@ -6959,7 +6771,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "EWR",
@@ -6973,7 +6785,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "LGA",
@@ -6987,7 +6799,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "SFO",
@@ -7001,7 +6813,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "SEA",
@@ -7015,7 +6827,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "MIA",
@@ -7029,7 +6841,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "PHX",
@@ -7043,7 +6855,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "BOS",
@@ -7057,7 +6869,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "DCA",
@@ -7071,7 +6883,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "IAH",
@@ -7085,7 +6897,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "LAS",
@@ -7099,7 +6911,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "MSP",
@@ -7113,7 +6925,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     },
     {
       "code": "DTW",
@@ -7127,24 +6939,10 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-17T10:11:13.206Z"
+      "updatedAt": "2026-12-17T10:56:35.029Z"
     }
   ],
   "easBroadcasts": [
-    {
-      "id": "eas-nws-nws-7023fa11ddb3eeb7dd0cd2ba0021",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Warning issued December 17 at 1:01AM AKST until December 17 at 6:00PM AKST by NWS Juneau AK",
-      "originator": "NWS Juneau AK",
-      "severity": "high",
-      "stateCode": "AK",
-      "areaDesc": "Haines Borough and Klukwan",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-17T01:01:00-09:00",
-      "expiresAt": "2026-12-17T09:15:00-09:00",
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road conditions where\navailable call 511 or visit 511.alaska.gov.",
-      "sourceUrl": "http://www.weather.gov"
-    },
     {
       "id": "eas-nws-nws-7023fa11ddb3eeb7dd0cd2ba0011",
       "eventCode": "WSW",
@@ -7153,6 +6951,20 @@
       "severity": "high",
       "stateCode": "AK",
       "areaDesc": "Municipality of Skagway",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-17T01:01:00-09:00",
+      "expiresAt": "2026-12-17T09:15:00-09:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road conditions where\navailable call 511 or visit 511.alaska.gov.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-7023fa11ddb3eeb7dd0cd2ba0021",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 17 at 1:01AM AKST until December 17 at 6:00PM AKST by NWS Juneau AK",
+      "originator": "NWS Juneau AK",
+      "severity": "high",
+      "stateCode": "AK",
+      "areaDesc": "Haines Borough and Klukwan",
       "channel": "NOAA NWS / IPAWS CAP",
       "issuedAt": "2026-12-17T01:01:00-09:00",
       "expiresAt": "2026-12-17T09:15:00-09:00",
@@ -7244,20 +7056,6 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-083620569c2ef9c271e0f91e0012",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Warning issued December 16 at 9:47PM EST until December 17 at 7:00AM EST by NWS Caribou ME",
-      "originator": "NWS Caribou ME",
-      "severity": "high",
-      "stateCode": "ME",
-      "areaDesc": "Central Piscataquis",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-16T21:47:00-05:00",
-      "expiresAt": "2026-12-17T07:00:00-05:00",
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
       "id": "eas-nws-nws-982a5b7d13d9df11b3f37c0f0011",
       "eventCode": "FFW",
       "headline": "Flood Warning issued December 16 at 9:45PM EST by NWS Jacksonville FL",
@@ -7315,7 +7113,7 @@
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-17 10:09:00 UTC",
+    "observedAt": "2026-12-17 10:55:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
