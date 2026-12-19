@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T15:23:32.468Z",
+  "timestamp": "2026-12-19T15:58:06.686Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -13,7 +13,7 @@
     "secEdgar": true,
     "liveGridsReachable": 4,
     "liveGridsTotal": 4,
-    "servicesReachable": 76,
+    "servicesReachable": 77,
     "servicesTotal": 77
   },
   "incidents": [
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-19T15:23:32.498Z",
-      "startedAt": "2026-12-19T15:23:32.498Z",
+      "updatedAt": "2026-12-19T15:58:06.826Z",
+      "startedAt": "2026-12-19T15:58:06.826Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,13 +56,37 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-19T15:23:32.498Z",
-      "startedAt": "2026-12-19T15:23:32.498Z",
+      "updatedAt": "2026-12-19T15:58:06.826Z",
+      "startedAt": "2026-12-19T15:58:06.826Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
         "Status": "CLOSED",
         "Avg Delay": "Per NOTAM"
+      }
+    },
+    {
+      "id": "nws-9496e47c1c591e3aa2bb10bd0011",
+      "title": "Freeze Warning — FL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "location": "Baker,  Gilchrist",
+      "lat": 27.766279,
+      "lng": -81.686783,
+      "summary": "Freeze Warning issued December 19 at 10:23AM EST until December 20 at 9:00AM EST by NWS Jacksonville FL",
+      "details": "* WHAT...Sub-freezing temperatures as low as 32 expected.\n\n* WHERE...Baker, Gilchrist, Northern Columbia, Southeastern Columbia,\nand Southwestern Columbia Counties.\n\n* WHEN...From 2 AM to 9 AM EST Sunday.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.",
+      "source": "NWS Jacksonville FL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-19T10:23:00-05:00",
+      "startedAt": "2026-12-20T02:00:00-05:00",
+      "advisoryAction": "Take steps now to protect tender plants from the cold.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
       }
     },
     {
@@ -206,30 +230,6 @@
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-73f07e05e5a61d785d06ee580012",
-      "title": "Freeze Warning — FL",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "FL",
-      "stateName": "Florida",
-      "location": "Suwannee,  Eastern Hamilton",
-      "lat": 27.766279,
-      "lng": -81.686783,
-      "summary": "Freeze Warning issued December 19 at 12:45AM EST until December 20 at 9:00AM EST by NWS Jacksonville FL",
-      "details": "* WHAT...Sub-freezing temperatures as low as 31 expected.\n\n* WHERE...Portions of northern Florida and southeast Georgia.\n\n* WHEN...From 2 AM to 9 AM EST Sunday.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.",
-      "source": "NWS Jacksonville FL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-19T00:45:00-05:00",
-      "startedAt": "2026-12-20T02:00:00-05:00",
-      "advisoryAction": "Take steps now to protect tender plants from the cold.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
         "Severity": "Severe"
       }
     },
@@ -818,7 +818,7 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592192",
-      "updatedAt": "2026-12-19T15:21:18.128Z",
+      "updatedAt": "2026-12-19T15:57:12.493Z",
       "startedAt": "2026-12-19T10:34:09.090Z",
       "metrics": {
         "Magnitude": "M3.6",
@@ -1136,10 +1136,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 594,
+      "latencyMs": 659,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-19T15:23:32.528Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.173Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1154,10 +1154,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 662,
+      "latencyMs": 601,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-19T15:23:32.528Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.174Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1172,10 +1172,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 593,
+      "latencyMs": 658,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.528Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.175Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1190,29 +1190,23 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 655,
-      "activeIncidentTitle": "PagerDuty Alert Delivery Delays",
-      "activeIncidentStartedAt": "2026-12-19T14:46:32.464Z",
-      "statusNote": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+      "latencyMs": 765,
+      "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
+      "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
+      "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.529Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.175Z",
       "reachable": true,
-      "severityScore": 64,
+      "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -1220,7 +1214,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -1233,12 +1233,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 934,
+      "latencyMs": 879,
       "activeIncidentTitle": "Edge Delivery Issues",
       "activeIncidentStartedAt": "2026-11-27T04:26:01.568Z",
       "statusNote": "All Systems Operational — Edge Delivery Issues",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.529Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.175Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1274,12 +1274,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 918,
+      "latencyMs": 903,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.529Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.176Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1294,10 +1294,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1088,
+      "latencyMs": 940,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.530Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.176Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1313,10 +1313,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1019,
+      "latencyMs": 990,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.530Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.177Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1331,10 +1331,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1293,
+      "latencyMs": 875,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.530Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.177Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1350,10 +1350,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1224,
+      "latencyMs": 1162,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.531Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.179Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1369,10 +1369,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1131,
+      "latencyMs": 1104,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.531Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.179Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1389,10 +1389,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1292,
+      "latencyMs": 1106,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-19T15:23:32.532Z",
+      "lastCheckedAt": "2026-12-19T15:58:07.180Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1425,10 +1425,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 330,
+      "latencyMs": 262,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-19T15:23:33.826Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.341Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1445,12 +1445,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 777,
+      "latencyMs": 513,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.826Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.342Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1467,10 +1467,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 978,
+      "latencyMs": 341,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.826Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.343Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1486,12 +1486,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 426,
+      "latencyMs": 472,
       "activeIncidentTitle": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "activeIncidentStartedAt": "2026-12-19T11:31:24Z",
       "statusNote": "Partial System Outage — Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.827Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.343Z",
       "reachable": true,
       "severityScore": 92,
       "severityTier": "critical",
@@ -1530,10 +1530,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 544,
+      "latencyMs": 391,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-19T15:23:33.827Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.344Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1549,10 +1549,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 617,
+      "latencyMs": 519,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-19T15:23:33.827Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.344Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1568,10 +1568,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 532,
+      "latencyMs": 393,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.828Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.344Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1587,10 +1587,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 573,
+      "latencyMs": 442,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.828Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.345Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1605,10 +1605,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 529,
+      "latencyMs": 244,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.828Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.345Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1623,10 +1623,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 676,
+      "latencyMs": 471,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.828Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.346Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1642,10 +1642,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 691,
+      "latencyMs": 489,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.829Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.347Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1660,10 +1660,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 770,
+      "latencyMs": 550,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-19T15:23:33.829Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.347Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1678,12 +1678,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2034,
+      "latencyMs": 268,
       "activeIncidentTitle": "Degraded card operations",
       "activeIncidentStartedAt": "2026-12-15T04:52:59.000Z",
       "statusNote": "Minor Service Outage — Degraded card operations",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-19T15:23:34.805Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.897Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1698,10 +1698,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2152,
+      "latencyMs": 372,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.806Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.898Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1716,10 +1716,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 309,
+      "latencyMs": 311,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.806Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.899Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1734,10 +1734,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 420,
+      "latencyMs": 338,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-19T15:23:34.807Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.899Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1752,12 +1752,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 445,
+      "latencyMs": 610,
       "activeIncidentTitle": "Square Credit Card Disruption",
       "activeIncidentStartedAt": "2026-12-10T22:50:31Z",
       "statusNote": "Partial System Degradation — Square Credit Card Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.807Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.900Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1793,10 +1793,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 418,
+      "latencyMs": 463,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.807Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.901Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1812,12 +1812,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 554,
+      "latencyMs": 534,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.808Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.901Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1832,10 +1832,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 650,
+      "latencyMs": 426,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.808Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.902Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1851,10 +1851,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 687,
+      "latencyMs": 481,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.808Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.903Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1869,10 +1869,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 648,
+      "latencyMs": 461,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.809Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.903Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1888,10 +1888,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 715,
+      "latencyMs": 582,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.809Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.904Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1921,10 +1921,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 776,
+      "latencyMs": 506,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-19T15:23:34.809Z",
+      "lastCheckedAt": "2026-12-19T15:58:08.904Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1940,10 +1940,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 210,
+      "latencyMs": 153,
       "statusNote": "Service Under Maintenance",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-19T15:23:36.958Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.510Z",
       "reachable": true,
       "severityScore": 42,
       "severityTier": "elevated",
@@ -1977,12 +1977,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 6554,
+      "latencyMs": 289,
       "activeIncidentTitle": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
       "activeIncidentStartedAt": "2026-12-19T11:58:10.429Z",
       "statusNote": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-19T15:23:36.959Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.511Z",
       "reachable": true,
       "severityScore": 66,
       "severityTier": "high",
@@ -2018,32 +2018,33 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 261,
-      "activeIncidentTitle": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
-      "activeIncidentStartedAt": "2026-12-18T22:42:19.554-08:00",
-      "statusNote": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+      "latencyMs": 253,
+      "activeIncidentTitle": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "activeIncidentStartedAt": "2026-12-19T07:39:06.683-08:00",
+      "statusNote": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-19T15:23:36.959Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.512Z",
       "reachable": true,
-      "severityScore": 67,
+      "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2057,10 +2058,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 314,
+      "latencyMs": 339,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-19T15:23:36.959Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.512Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2075,10 +2076,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 252,
+      "latencyMs": 295,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-19T15:23:36.960Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.513Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2093,10 +2094,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 553,
+      "latencyMs": 357,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-19T15:23:36.960Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.513Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2112,10 +2113,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 443,
+      "latencyMs": 355,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-19T15:23:36.960Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.514Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2131,10 +2132,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 686,
+      "latencyMs": 706,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-19T15:23:36.961Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.514Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2150,10 +2151,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 865,
+      "latencyMs": 638,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-19T15:23:36.961Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.515Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2186,10 +2187,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 621,
+      "latencyMs": 402,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-19T15:23:36.961Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.515Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2204,10 +2205,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 557,
+      "latencyMs": 501,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T15:23:36.961Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.515Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2222,10 +2223,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 611,
+      "latencyMs": 410,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T15:23:36.962Z",
+      "lastCheckedAt": "2026-12-19T15:58:09.516Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2258,10 +2259,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 307,
+      "latencyMs": 256,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.566Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.220Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2277,10 +2278,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 388,
+      "latencyMs": 271,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-19T15:23:43.567Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.221Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2295,12 +2296,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 329,
+      "latencyMs": 290,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.568Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.222Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2333,10 +2334,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 554,
+      "latencyMs": 367,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.568Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.223Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2352,10 +2353,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 523,
+      "latencyMs": 504,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.568Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.223Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2371,10 +2372,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 525,
+      "latencyMs": 478,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.569Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.224Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2414,10 +2415,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 6868,
+      "latencyMs": 505,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.569Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.224Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2433,10 +2434,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 813,
+      "latencyMs": 398,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.570Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.225Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2452,10 +2453,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 653,
+      "latencyMs": 514,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.570Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.225Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2471,10 +2472,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 708,
+      "latencyMs": 418,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-19T15:23:43.571Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.225Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2490,10 +2491,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 745,
+      "latencyMs": 498,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-19T15:23:43.571Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.226Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2503,20 +2504,20 @@
       "id": "pinecone",
       "name": "Pinecone Vector DB",
       "category": "ai-social",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "GCP",
         "Azure"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 475,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-19T15:23:43.571Z",
-      "reachable": false,
-      "severityScore": 40,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-19T15:58:10.226Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -2528,10 +2529,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 208,
+      "latencyMs": 239,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.572Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.740Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2548,10 +2549,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 86,
+      "latencyMs": 37,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-19T15:23:50.572Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.740Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2566,10 +2567,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 42,
+      "latencyMs": 70,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-19T15:23:50.573Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.741Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2584,10 +2585,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 113,
+      "latencyMs": 107,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.573Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.742Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2603,10 +2604,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 287,
+      "latencyMs": 286,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.574Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.742Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2622,10 +2623,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 339,
+      "latencyMs": 351,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.574Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.743Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2641,10 +2642,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 459,
+      "latencyMs": 324,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.574Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.743Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2659,10 +2660,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 688,
+      "latencyMs": 569,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-19T15:23:50.575Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.743Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2678,10 +2679,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 530,
+      "latencyMs": 382,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.575Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.744Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2697,10 +2698,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 536,
+      "latencyMs": 530,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.576Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.744Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2716,10 +2717,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 473,
+      "latencyMs": 411,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T15:23:50.577Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.745Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2734,10 +2735,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 508,
+      "latencyMs": 352,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-19T15:23:50.577Z",
+      "lastCheckedAt": "2026-12-19T15:58:10.745Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2776,10 +2777,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 187,
+      "latencyMs": 252,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-19T15:23:51.263Z",
+      "lastCheckedAt": "2026-12-19T15:58:11.313Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2795,10 +2796,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 174,
+      "latencyMs": 260,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-19T15:23:51.264Z",
+      "lastCheckedAt": "2026-12-19T15:58:11.313Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2815,10 +2816,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 249,
+      "latencyMs": 321,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-19T15:23:51.264Z",
+      "lastCheckedAt": "2026-12-19T15:58:11.314Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2834,10 +2835,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 342,
+      "latencyMs": 509,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-19T15:23:51.264Z",
+      "lastCheckedAt": "2026-12-19T15:58:11.315Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2853,10 +2854,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 358,
+      "latencyMs": 341,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-19T15:23:51.265Z",
+      "lastCheckedAt": "2026-12-19T15:58:11.315Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2930,6 +2931,58 @@
   ],
   "newsroomIncidents": [
     {
+      "id": "auto-twilio-0dqqkr2kcdk8",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-19T07:39:06.683-08:00",
+      "acknowledgedAt": "2026-12-19T07:39:06.683-08:00",
+      "resolvedAt": null,
+      "blastRadius": "SMS Long Code, North America, SMS Short Code, North America, SMS Toll-Free, North America",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/frbzwytst7vp",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-19T15:58:06.686Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1797695886686",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+        "addedTerms": [
+          "receipt",
+          "cogeno",
+          "canada"
+        ],
+        "removedTerms": [
+          "failures",
+          "celcom",
+          "malaysia"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
+    {
       "id": "auto-cloudflare-t5adk43k0vij",
       "serviceId": "cloudflare",
       "entityName": "Cloudflare Edge & DNS",
@@ -2958,22 +3011,16 @@
         }
       ],
       "updatedAt": "2026-12-19T15:23:32.468Z",
-      "severityScore": 74,
+      "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -2981,7 +3028,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -3014,7 +3067,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 75,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3064,7 +3117,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3120,26 +3173,27 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3229,22 +3283,23 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3280,22 +3335,23 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3383,22 +3439,23 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3431,7 +3488,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 79,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3910,22 +3967,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3961,22 +4019,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4008,23 +4067,17 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -4032,7 +4085,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -4068,22 +4127,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4165,22 +4225,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4354,22 +4415,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4459,7 +4521,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4512,7 +4574,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -4618,22 +4680,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4732,19 +4795,13 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -4752,7 +4809,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -4907,19 +4970,13 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -4927,7 +4984,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -5102,22 +5165,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5153,22 +5217,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5204,22 +5269,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5410,19 +5476,13 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -5430,7 +5490,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -5499,19 +5565,13 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -5519,7 +5579,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -5586,7 +5652,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -5644,19 +5710,13 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -5664,7 +5724,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -5823,22 +5889,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5874,22 +5941,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6029,22 +6097,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6076,7 +6145,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -6162,7 +6231,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 48,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6199,22 +6268,23 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6246,7 +6316,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6300,26 +6370,27 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1797689701597",
+        "id": "diff-svc-note-twilio-1797695886686",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
         "addedTerms": [
-          "failures",
-          "celcom"
+          "receipt",
+          "cogeno",
+          "canada"
         ],
         "removedTerms": [
-          "tune",
-          "talk",
-          "xox"
+          "failures",
+          "celcom",
+          "malaysia"
         ],
-        "detectedAt": "2026-12-19T14:15:01.597Z",
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6346,7 +6417,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6399,7 +6470,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6448,7 +6519,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6496,7 +6567,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6529,7 +6600,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6584,7 +6655,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6638,7 +6709,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6692,23 +6763,17 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-cloudflare-1797691912367",
+        "id": "diff-svc-note-cloudflare-1797695886686",
         "entityId": "cloudflare",
         "entityName": "Cloudflare Edge & DNS",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
         "addedTerms": [
-          "pagerduty",
-          "alert",
-          "delivery",
-          "delays"
-        ],
-        "removedTerms": [
           "incorrect",
           "geo",
           "location",
@@ -6716,7 +6781,13 @@
           "warp",
           "users"
         ],
-        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "removedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "detectedAt": "2026-12-19T15:58:06.686Z",
         "sourceUrl": "https://www.cloudflarestatus.com/"
       }
     },
@@ -6800,7 +6871,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 41,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6828,7 +6899,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6856,7 +6927,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6884,7 +6955,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6912,7 +6983,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6940,7 +7011,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6973,7 +7044,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7006,7 +7077,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7034,7 +7105,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7069,7 +7140,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7097,7 +7168,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7125,7 +7196,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7153,7 +7224,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7181,7 +7252,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7209,7 +7280,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7243,7 +7314,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T15:23:32.468Z",
+      "updatedAt": "2026-12-19T15:58:06.686Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -7271,6 +7342,94 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-cloudflare-1797695886686",
+      "entityId": "cloudflare",
+      "entityName": "Cloudflare Edge & DNS",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+      "currentText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+      "addedTerms": [
+        "incorrect",
+        "geo",
+        "location",
+        "cloudflare",
+        "warp",
+        "users"
+      ],
+      "removedTerms": [
+        "pagerduty",
+        "alert",
+        "delivery",
+        "delays"
+      ],
+      "detectedAt": "2026-12-19T15:58:06.686Z",
+      "sourceUrl": "https://www.cloudflarestatus.com/"
+    },
+    {
+      "id": "diff-svc-title-cloudflare-1797695886686",
+      "entityId": "cloudflare",
+      "entityName": "Cloudflare Edge & DNS",
+      "field": "incidentTitle",
+      "previousText": "PagerDuty Alert Delivery Delays",
+      "currentText": "Incorrect geo location for some Cloudflare WARP users",
+      "addedTerms": [
+        "incorrect",
+        "geo",
+        "location",
+        "cloudflare",
+        "warp",
+        "users"
+      ],
+      "removedTerms": [
+        "pagerduty",
+        "alert",
+        "delivery",
+        "delays"
+      ],
+      "detectedAt": "2026-12-19T15:58:06.686Z",
+      "sourceUrl": "https://www.cloudflarestatus.com/"
+    },
+    {
+      "id": "diff-svc-note-twilio-1797695886686",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+      "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "addedTerms": [
+        "receipt",
+        "cogeno",
+        "canada"
+      ],
+      "removedTerms": [
+        "failures",
+        "celcom",
+        "malaysia"
+      ],
+      "detectedAt": "2026-12-19T15:58:06.686Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1797695886686",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+      "currentText": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "addedTerms": [
+        "receipt",
+        "cogeno",
+        "canada"
+      ],
+      "removedTerms": [
+        "failures",
+        "celcom",
+        "malaysia"
+      ],
+      "detectedAt": "2026-12-19T15:58:06.686Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
     {
       "id": "diff-svc-note-coinbase-1797693812468",
       "entityId": "coinbase",
@@ -8483,95 +8642,6 @@
       ],
       "detectedAt": "2026-12-18T14:39:27.201Z",
       "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-title-twilio-1797604767201",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "incidentTitle",
-      "previousText": "Messaging Delivery Status Information Issues",
-      "currentText": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
-      "addedTerms": [
-        "voice",
-        "call",
-        "audio",
-        "quality",
-        "degradation",
-        "between",
-        "subset",
-        "twilio"
-      ],
-      "removedTerms": [
-        "messaging",
-        "delivery",
-        "status",
-        "information",
-        "issues"
-      ],
-      "detectedAt": "2026-12-18T14:39:27.201Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-coinbase-1797602016071",
-      "entityId": "coinbase",
-      "entityName": "Coinbase Exchange & Custody",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Site Performance - Base DEX, Borrow, Lend, and Collectibles Transactions",
-      "currentText": "All Systems Operational",
-      "addedTerms": [
-        "systems",
-        "operational"
-      ],
-      "removedTerms": [
-        "partially",
-        "degraded",
-        "service",
-        "site",
-        "performance",
-        "base",
-        "dex",
-        "borrow"
-      ],
-      "detectedAt": "2026-12-18T13:53:36.071Z",
-      "sourceUrl": "https://status.coinbase.com/"
-    },
-    {
-      "id": "diff-svc-note-coinbase-1797598765889",
-      "entityId": "coinbase",
-      "entityName": "Coinbase Exchange & Custody",
-      "field": "statusNote",
-      "previousText": "All Systems Operational",
-      "currentText": "Partially Degraded Service — Site Performance - Base DEX, Borrow, Lend, and Collectibles Transactions",
-      "addedTerms": [
-        "partially",
-        "degraded",
-        "service",
-        "site",
-        "performance",
-        "base",
-        "dex",
-        "borrow"
-      ],
-      "removedTerms": [
-        "systems",
-        "operational"
-      ],
-      "detectedAt": "2026-12-18T12:59:25.889Z",
-      "sourceUrl": "https://status.coinbase.com/"
-    },
-    {
-      "id": "diff-svc-note-twilio-1797598765889",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Messaging Delivery Status Issues",
-      "currentText": "Partially Degraded Service — Messaging Delivery Status Information Issues",
-      "addedTerms": [
-        "information"
-      ],
-      "removedTerms": [],
-      "detectedAt": "2026-12-18T12:59:25.889Z",
-      "sourceUrl": "https://status.twilio.com/"
     }
   ],
   "secFilings": [
@@ -8827,24 +8897,6 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1951276/000094337426000506/srbk-20261214.htm"
     },
     {
-      "id": "sec-8k-0001193125-26-496220",
-      "companyName": "Avidia Bancorp, Inc.",
-      "ticker": "AVBC",
-      "cik": "0002058758",
-      "stateCode": "MA",
-      "location": "Hudson, MA",
-      "form": "8-K",
-      "items": [
-        "5.04",
-        "9.01"
-      ],
-      "itemLabel": "Item 5.04 · Employee Benefit Plan Blackout",
-      "filedAt": "2026-12-14",
-      "periodEnding": "2026-12-14",
-      "accessionNumber": "0001193125-26-496220",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2058758/000119312526496220/avbc-20261214.htm"
-    },
-    {
       "id": "sec-8k-0000943374-26-000509",
       "companyName": "Orange County Bancorp, Inc. /DE/",
       "ticker": "OBT",
@@ -8861,6 +8913,24 @@
       "periodEnding": "2026-12-14",
       "accessionNumber": "0000943374-26-000509",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1754226/000094337426000509/obt-20261214.htm"
+    },
+    {
+      "id": "sec-8k-0001193125-26-496220",
+      "companyName": "Avidia Bancorp, Inc.",
+      "ticker": "AVBC",
+      "cik": "0002058758",
+      "stateCode": "MA",
+      "location": "Hudson, MA",
+      "form": "8-K",
+      "items": [
+        "5.04",
+        "9.01"
+      ],
+      "itemLabel": "Item 5.04 · Employee Benefit Plan Blackout",
+      "filedAt": "2026-12-14",
+      "periodEnding": "2026-12-14",
+      "accessionNumber": "0001193125-26-496220",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2058758/000119312526496220/avbc-20261214.htm"
     },
     {
       "id": "sec-8k-0000943374-26-000513",
@@ -8981,11 +9051,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 57765,
-      "capacityMw": 87466,
+      "demandMw": 56081,
+      "capacityMw": 86360,
       "forecastMw": null,
-      "reserveMarginPct": 34,
-      "observedAt": "2026-12-19 09:20:00-0600"
+      "reserveMarginPct": 35.1,
+      "observedAt": "2026-12-19 09:55:00-0600"
     },
     {
       "id": "caiso",
@@ -9001,11 +9071,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 23546,
+      "demandMw": 23504,
       "capacityMw": null,
-      "forecastMw": 23394,
+      "forecastMw": 23464,
       "reserveMarginPct": null,
-      "observedAt": "Today 07:10 PT"
+      "observedAt": "Today 07:45 PT"
     },
     {
       "id": "nyiso",
@@ -9020,11 +9090,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 16409,
+      "demandMw": 16110,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/19/2026 10:10:00 ET"
+      "observedAt": "12/19/2026 10:45:00 ET"
     },
     {
       "id": "spp",
@@ -9048,12 +9118,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 36271,
+      "demandMw": 35602,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 19,869 MW · Gas 5,652 MW · Coal 5,989 MW · Nuclear 2,036 MW",
-      "observedAt": "2026-12-19T15:20:00Z"
+      "fuelSummary": "Wind 18,203 MW · Gas 5,675 MW · Coal 6,480 MW · Nuclear 2,033 MW",
+      "observedAt": "2026-12-19T15:55:00Z"
     },
     {
       "id": "pjm",
@@ -9205,9 +9275,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 10900,
-      "gageHeightFt": 102.62,
-      "observedAt": "2026-12-19T14:15:00+00:00",
+      "dischargeCfs": 10200,
+      "gageHeightFt": 102.5,
+      "observedAt": "2026-12-19T15:30:00+00:00",
       "reachable": true
     },
     {
@@ -9219,9 +9289,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01646500/",
       "lat": 38.949,
       "lng": -77.127,
-      "dischargeCfs": 16600,
-      "gageHeightFt": 4.62,
-      "observedAt": "2026-12-19T14:50:00+00:00",
+      "dischargeCfs": 16400,
+      "gageHeightFt": 4.6,
+      "observedAt": "2026-12-19T15:50:00+00:00",
       "reachable": true
     },
     {
@@ -9234,8 +9304,8 @@
       "lat": 29.775,
       "lng": -95.397,
       "dischargeCfs": 37,
-      "gageHeightFt": 7.6,
-      "observedAt": "2026-12-19T14:45:00+00:00",
+      "gageHeightFt": 7.59,
+      "observedAt": "2026-12-19T15:45:00+00:00",
       "reachable": true
     },
     {
@@ -9247,9 +9317,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 112000,
-      "gageHeightFt": 74.79,
-      "observedAt": "2026-12-19T14:15:00+00:00",
+      "dischargeCfs": 107000,
+      "gageHeightFt": 74.8,
+      "observedAt": "2026-12-19T15:15:00+00:00",
       "reachable": true
     },
     {
@@ -9262,8 +9332,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 154000,
-      "gageHeightFt": 5.57,
-      "observedAt": "2026-12-19T15:00:00+00:00",
+      "gageHeightFt": 5.59,
+      "observedAt": "2026-12-19T15:30:00+00:00",
       "reachable": true
     },
     {
@@ -9275,9 +9345,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 14300,
-      "gageHeightFt": 17.1,
-      "observedAt": "2026-12-19T14:15:00+00:00",
+      "dischargeCfs": 13200,
+      "gageHeightFt": 17.11,
+      "observedAt": "2026-12-19T15:15:00+00:00",
       "reachable": true
     },
     {
@@ -9290,8 +9360,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.58,
-      "observedAt": "2026-12-19T15:15:00+00:00",
+      "gageHeightFt": 14.54,
+      "observedAt": "2026-12-19T15:45:00+00:00",
       "reachable": true
     }
   ],
@@ -9308,7 +9378,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "DFW",
@@ -9322,7 +9392,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "DEN",
@@ -9336,7 +9406,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "ORD",
@@ -9350,7 +9420,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "LAX",
@@ -9364,7 +9434,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "JFK",
@@ -9378,7 +9448,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "EWR",
@@ -9392,7 +9462,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "LGA",
@@ -9406,7 +9476,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "SFO",
@@ -9420,7 +9490,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "SEA",
@@ -9434,7 +9504,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "MIA",
@@ -9448,7 +9518,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "PHX",
@@ -9462,7 +9532,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "BOS",
@@ -9476,7 +9546,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "DCA",
@@ -9490,7 +9560,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "IAH",
@@ -9504,7 +9574,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "LAS",
@@ -9518,7 +9588,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "MSP",
@@ -9532,7 +9602,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     },
     {
       "code": "DTW",
@@ -9546,10 +9616,24 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T15:23:32.498Z"
+      "updatedAt": "2026-12-19T15:58:06.826Z"
     }
   ],
   "easBroadcasts": [
+    {
+      "id": "eas-nws-nws-9496e47c1c591e3aa2bb10bd0011",
+      "eventCode": "SVR",
+      "headline": "Freeze Warning issued December 19 at 10:23AM EST until December 20 at 9:00AM EST by NWS Jacksonville FL",
+      "originator": "NWS Jacksonville FL",
+      "severity": "high",
+      "stateCode": "FL",
+      "areaDesc": "Baker,  Gilchrist",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-19T10:23:00-05:00",
+      "expiresAt": "2026-12-20T09:00:00-05:00",
+      "instruction": "Take steps now to protect tender plants from the cold.",
+      "sourceUrl": "http://www.weather.gov"
+    },
     {
       "id": "eas-nws-nws-6dde6f36b8bdf43c86177cf40011",
       "eventCode": "FFW",
@@ -9632,20 +9716,6 @@
       "issuedAt": "2026-12-18T23:40:00-07:00",
       "expiresAt": "2026-12-19T15:45:00-07:00",
       "instruction": "A Fire Weather Watch means that critical fire weather conditions\nare forecast to occur. Listen for later forecasts and possible\nRed Flag Warnings.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-73f07e05e5a61d785d06ee580012",
-      "eventCode": "SVR",
-      "headline": "Freeze Warning issued December 19 at 12:45AM EST until December 20 at 9:00AM EST by NWS Jacksonville FL",
-      "originator": "NWS Jacksonville FL",
-      "severity": "high",
-      "stateCode": "FL",
-      "areaDesc": "Suwannee,  Eastern Hamilton",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-19T00:45:00-05:00",
-      "expiresAt": "2026-12-20T09:00:00-05:00",
-      "instruction": "Take steps now to protect tender plants from the cold.",
       "sourceUrl": "http://www.weather.gov"
     },
     {
@@ -9748,7 +9818,7 @@
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-19 15:20:00 UTC",
+    "observedAt": "2026-12-19 15:56:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
