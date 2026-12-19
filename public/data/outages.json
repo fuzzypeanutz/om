@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T17:11:56.822Z",
+  "timestamp": "2026-12-19T17:44:42.722Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-19T17:11:56.930Z",
-      "startedAt": "2026-12-19T17:11:56.930Z",
+      "updatedAt": "2026-12-19T17:44:42.773Z",
+      "startedAt": "2026-12-19T17:44:42.773Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-19T17:11:56.930Z",
-      "startedAt": "2026-12-19T17:11:56.930Z",
+      "updatedAt": "2026-12-19T17:44:42.773Z",
+      "startedAt": "2026-12-19T17:44:42.773Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -828,30 +828,6 @@
       }
     },
     {
-      "id": "faa-sea-delays",
-      "title": "SEA FAA Flight Delays",
-      "category": "airports",
-      "severity": "elevated",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Seattle-Tacoma Intl (SEA)",
-      "lat": 47.4502,
-      "lng": -122.3088,
-      "summary": "VOL:Compacted Demand · Avg delay 16 min.",
-      "details": "Verified live FAA National Airspace System (NAS) advisory for Seattle-Tacoma Intl (SEA): Arrival/departure delays reported · VOL:Compacted Demand.",
-      "source": "FAA NAS Status",
-      "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-19T17:11:56.930Z",
-      "startedAt": "2026-12-19T17:11:56.930Z",
-      "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
-      "metrics": {
-        "Airport": "SEA",
-        "Status": "DELAYS",
-        "Avg Delay": "16 min"
-      }
-    },
-    {
       "id": "usgs-eq-ci41592192",
       "title": "M3.6 Earthquake — 6 km ENE of Simi Valley, CA",
       "category": "seismic",
@@ -866,7 +842,7 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592192",
-      "updatedAt": "2026-12-19T17:10:42.362Z",
+      "updatedAt": "2026-12-19T17:36:04.768Z",
       "startedAt": "2026-12-19T10:34:09.090Z",
       "metrics": {
         "Magnitude": "M3.6",
@@ -889,11 +865,57 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
-      "updatedAt": "2026-12-19T17:00:11.286Z",
+      "updatedAt": "2026-12-19T17:27:56.073Z",
       "startedAt": "2026-12-19T16:23:17.540Z",
       "metrics": {
         "Magnitude": "M3.9",
         "Depth": "6.3 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-ci41592392",
+      "title": "M2.6 Earthquake — 8 km WSW of Manhattan Beach, CA",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "8 km WSW of Manhattan Beach, CA",
+      "lat": 33.8465,
+      "lng": -118.48867,
+      "summary": "Magnitude 2.6 earthquake detected at 10.3 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592392",
+      "updatedAt": "2026-12-19T17:42:53.970Z",
+      "startedAt": "2026-12-19T17:31:46.660Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "10.3 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-us7000u7aj",
+      "title": "M2.7 Earthquake — 57 km S of Whites City, New Mexico",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "NM",
+      "stateName": "New Mexico",
+      "location": "57 km S of Whites City, New Mexico",
+      "lat": 31.6598,
+      "lng": -104.4024,
+      "summary": "Magnitude 2.7 earthquake detected at 10.0 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7aj",
+      "updatedAt": "2026-12-19T17:22:06.040Z",
+      "startedAt": "2026-12-19T15:19:09.282Z",
+      "metrics": {
+        "Magnitude": "M2.7",
+        "Depth": "10.0 km",
         "Status": "reviewed"
       }
     },
@@ -917,29 +939,6 @@
       "metrics": {
         "Magnitude": "M2.6",
         "Depth": "1.9 km",
-        "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-nn00928393",
-      "title": "M3.2 Earthquake — 35 km SE of Mina, Nevada",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "NV",
-      "stateName": "Nevada",
-      "location": "35 km SE of Mina, Nevada",
-      "lat": 38.1779,
-      "lng": -117.8117,
-      "summary": "Magnitude 3.2 earthquake detected at 9.2 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928393",
-      "updatedAt": "2026-12-19T16:32:01.467Z",
-      "startedAt": "2026-12-18T20:57:35.090Z",
-      "metrics": {
-        "Magnitude": "M3.2",
-        "Depth": "9.2 km",
         "Status": "reviewed"
       }
     },
@@ -1149,29 +1148,6 @@
         "Depth": "85.0 km",
         "Status": "automatic"
       }
-    },
-    {
-      "id": "usgs-eq-aka2026zaclxt",
-      "title": "M2.6 Earthquake — 27 km N of Chickaloon, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "27 km N of Chickaloon, Alaska",
-      "lat": 62.042,
-      "lng": -148.473,
-      "summary": "Magnitude 2.6 earthquake detected at 27.3 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zaclxt",
-      "updatedAt": "2026-12-18T23:26:22.831Z",
-      "startedAt": "2026-12-18T23:22:59.820Z",
-      "metrics": {
-        "Magnitude": "M2.6",
-        "Depth": "27.3 km",
-        "Status": "automatic"
-      }
     }
   ],
   "services": [
@@ -1184,10 +1160,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1066,
+      "latencyMs": 975,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-19T17:11:56.985Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.824Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1202,10 +1178,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 987,
+      "latencyMs": 929,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-19T17:11:56.986Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.825Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1220,10 +1196,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 1054,
+      "latencyMs": 940,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.986Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.825Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1238,12 +1214,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1195,
+      "latencyMs": 1043,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.987Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.826Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1281,12 +1257,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1398,
+      "latencyMs": 1303,
       "activeIncidentTitle": "Edge Delivery Issues",
       "activeIncidentStartedAt": "2026-11-27T04:26:01.568Z",
       "statusNote": "All Systems Operational — Edge Delivery Issues",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.987Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.826Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1322,12 +1298,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1401,
+      "latencyMs": 1178,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.988Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.827Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1342,10 +1318,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1400,
+      "latencyMs": 1332,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.988Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.827Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1361,10 +1337,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1516,
+      "latencyMs": 1343,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.989Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.828Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1379,10 +1355,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1434,
+      "latencyMs": 1276,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.989Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.828Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1398,10 +1374,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1703,
+      "latencyMs": 1358,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.990Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.830Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1417,10 +1393,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1494,
+      "latencyMs": 1408,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.991Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.830Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1437,10 +1413,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1612,
+      "latencyMs": 1503,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-19T17:11:56.992Z",
+      "lastCheckedAt": "2026-12-19T17:44:42.831Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1473,10 +1449,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 421,
+      "latencyMs": 394,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-19T17:11:58.694Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.335Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1493,12 +1469,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 835,
+      "latencyMs": 679,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.695Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.335Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1515,10 +1491,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 510,
+      "latencyMs": 431,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.695Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.336Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1534,14 +1510,14 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 539,
+      "latencyMs": 393,
       "activeIncidentTitle": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "activeIncidentStartedAt": "2026-12-19T11:31:24Z",
       "statusNote": "Partial System Outage — Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.696Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.337Z",
       "reachable": true,
-      "severityScore": 92,
+      "severityScore": 97,
       "severityTier": "critical",
       "latestWordingDiff": {
         "id": "diff-svc-note-docker-1797680356482",
@@ -1578,10 +1554,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 565,
+      "latencyMs": 369,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-19T17:11:58.696Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.337Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1597,10 +1573,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 666,
+      "latencyMs": 432,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-19T17:11:58.697Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.337Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1616,10 +1592,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 662,
+      "latencyMs": 475,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.697Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.338Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1635,10 +1611,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 655,
+      "latencyMs": 513,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.698Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.338Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1653,10 +1629,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 528,
+      "latencyMs": 401,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.698Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.339Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1671,10 +1647,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 716,
+      "latencyMs": 543,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.699Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.339Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1690,10 +1666,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 850,
+      "latencyMs": 584,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.699Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.340Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1708,10 +1684,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 919,
+      "latencyMs": 610,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-19T17:11:58.699Z",
+      "lastCheckedAt": "2026-12-19T17:44:44.341Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1726,12 +1702,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 387,
+      "latencyMs": 272,
       "activeIncidentTitle": "Degraded card operations",
       "activeIncidentStartedAt": "2026-12-15T04:52:59.000Z",
       "statusNote": "Minor Service Outage — Degraded card operations",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-19T17:11:59.618Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.015Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1746,10 +1722,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 356,
+      "latencyMs": 309,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.619Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.016Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1764,10 +1740,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 546,
+      "latencyMs": 318,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.620Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.016Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1782,10 +1758,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 503,
+      "latencyMs": 427,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-19T17:11:59.620Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.017Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1800,12 +1776,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 465,
+      "latencyMs": 489,
       "activeIncidentTitle": "Square Credit Card Disruption",
       "activeIncidentStartedAt": "2026-12-10T22:50:31Z",
       "statusNote": "Partial System Degradation — Square Credit Card Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.621Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.018Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1841,10 +1817,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 602,
+      "latencyMs": 394,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.622Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.018Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1860,12 +1836,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 615,
+      "latencyMs": 620,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.622Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.019Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1880,10 +1856,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 705,
+      "latencyMs": 546,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.623Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.019Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1899,10 +1875,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 738,
+      "latencyMs": 500,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.623Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.019Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1917,10 +1893,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 767,
+      "latencyMs": 482,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.624Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.020Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1936,10 +1912,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 855,
+      "latencyMs": 544,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.624Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.020Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1969,10 +1945,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 903,
+      "latencyMs": 527,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-19T17:11:59.625Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.021Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1988,10 +1964,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 118,
+      "latencyMs": 196,
       "statusNote": "Service Under Maintenance",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-19T17:12:00.528Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.640Z",
       "reachable": true,
       "severityScore": 42,
       "severityTier": "elevated",
@@ -2025,35 +2001,35 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 352,
-      "activeIncidentTitle": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
-      "activeIncidentStartedAt": "2026-12-19T11:58:10.429Z",
-      "statusNote": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+      "latencyMs": 203,
+      "activeIncidentTitle": "Gala Games (GALA) Funding Delays",
+      "activeIncidentStartedAt": "2026-12-18T21:38:35.683Z",
+      "statusNote": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-19T17:12:00.529Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.640Z",
       "reachable": true,
-      "severityScore": 66,
+      "severityScore": 71,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -2066,12 +2042,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 354,
+      "latencyMs": 287,
       "activeIncidentTitle": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "activeIncidentStartedAt": "2026-12-19T07:39:06.683-08:00",
       "statusNote": "Partially Degraded Service — SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-19T17:12:00.529Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.641Z",
       "reachable": true,
       "severityScore": 62,
       "severityTier": "high",
@@ -2106,10 +2082,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 467,
+      "latencyMs": 288,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-19T17:12:00.530Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.642Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2124,10 +2100,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 434,
+      "latencyMs": 350,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-19T17:12:00.531Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.642Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2142,10 +2118,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 537,
+      "latencyMs": 425,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-19T17:12:00.531Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.643Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2161,10 +2137,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 598,
+      "latencyMs": 448,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-19T17:12:00.532Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.643Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2180,10 +2156,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 753,
+      "latencyMs": 743,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-19T17:12:00.532Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.644Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2199,10 +2175,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 959,
+      "latencyMs": 697,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-19T17:12:00.533Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.644Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2235,10 +2211,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 682,
+      "latencyMs": 485,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-19T17:12:00.534Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.645Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2253,10 +2229,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 639,
+      "latencyMs": 502,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T17:12:00.534Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.645Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2271,10 +2247,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 682,
+      "latencyMs": 576,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T17:12:00.535Z",
+      "lastCheckedAt": "2026-12-19T17:44:45.645Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2307,10 +2283,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 406,
+      "latencyMs": 274,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.495Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.387Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2326,10 +2302,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 382,
+      "latencyMs": 444,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-19T17:12:01.495Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.388Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2344,12 +2320,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 493,
+      "latencyMs": 344,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.496Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.389Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2382,10 +2358,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 551,
+      "latencyMs": 396,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.497Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.389Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2401,10 +2377,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 541,
+      "latencyMs": 513,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.497Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.390Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2420,10 +2396,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 501,
+      "latencyMs": 436,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.498Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.390Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2463,10 +2439,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 673,
+      "latencyMs": 672,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.498Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.391Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2482,10 +2458,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 533,
+      "latencyMs": 564,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.499Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.391Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2501,10 +2477,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 572,
+      "latencyMs": 556,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.499Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.392Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2520,10 +2496,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 626,
+      "latencyMs": 560,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-19T17:12:01.500Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.393Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2539,10 +2515,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 651,
+      "latencyMs": 696,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-19T17:12:01.500Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.393Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2559,10 +2535,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 728,
+      "latencyMs": 690,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-19T17:12:01.500Z",
+      "lastCheckedAt": "2026-12-19T17:44:46.393Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2577,10 +2553,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 280,
+      "latencyMs": 225,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.228Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.089Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2597,10 +2573,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 100,
+      "latencyMs": 28,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-19T17:12:02.229Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.090Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2615,10 +2591,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 85,
+      "latencyMs": 48,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-19T17:12:02.230Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.091Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2633,10 +2609,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 151,
+      "latencyMs": 140,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.230Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.091Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2652,10 +2628,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 407,
+      "latencyMs": 384,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.231Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.092Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2671,10 +2647,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 492,
+      "latencyMs": 298,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.231Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.092Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2690,10 +2666,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 555,
+      "latencyMs": 398,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.232Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.093Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2708,10 +2684,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1050,
+      "latencyMs": 634,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-19T17:12:02.232Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.093Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2727,10 +2703,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 659,
+      "latencyMs": 366,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.233Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.094Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2746,10 +2722,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 706,
+      "latencyMs": 454,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.233Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.094Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2765,10 +2741,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 649,
+      "latencyMs": 498,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T17:12:02.234Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.094Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2783,10 +2759,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 588,
+      "latencyMs": 467,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-19T17:12:02.234Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.095Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2825,10 +2801,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 278,
+      "latencyMs": 218,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-19T17:12:03.283Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.727Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2844,10 +2820,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 360,
+      "latencyMs": 234,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-19T17:12:03.283Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.728Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2864,10 +2840,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 359,
+      "latencyMs": 411,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-19T17:12:03.284Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.728Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2883,10 +2859,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 482,
+      "latencyMs": 386,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-19T17:12:03.285Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.729Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2902,10 +2878,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 459,
+      "latencyMs": 430,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-19T17:12:03.285Z",
+      "lastCheckedAt": "2026-12-19T17:44:47.730Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3006,7 +2982,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3119,25 +3095,25 @@
       "severityScore": 75,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -3165,9 +3141,9 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
-      "severityScore": 77,
-      "severityTier": "high",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
+      "severityScore": 81,
+      "severityTier": "critical",
       "latestWordingDiff": {
         "id": "diff-svc-note-docker-1797680356482",
         "entityId": "docker",
@@ -3536,29 +3512,29 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 79,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -3801,25 +3777,25 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -4115,7 +4091,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4569,7 +4545,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4622,7 +4598,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -5075,25 +5051,25 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -5130,25 +5106,25 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -5700,29 +5676,29 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -5883,25 +5859,25 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -6193,7 +6169,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -6279,7 +6255,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 48,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6364,7 +6340,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6418,7 +6394,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6465,7 +6441,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6518,7 +6494,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6567,7 +6543,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6615,7 +6591,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6648,7 +6624,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6703,29 +6679,29 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -6757,7 +6733,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6811,7 +6787,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6919,7 +6895,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 41,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6947,7 +6923,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6975,7 +6951,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7003,7 +6979,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7031,7 +7007,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7059,7 +7035,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7092,7 +7068,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7125,7 +7101,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7153,7 +7129,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7188,7 +7164,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7216,7 +7192,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7244,7 +7220,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7272,7 +7248,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7300,7 +7276,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7328,7 +7304,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7362,34 +7338,78 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T17:11:56.822Z",
+      "updatedAt": "2026-12-19T17:44:42.722Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1797682391765",
+        "id": "diff-svc-note-kraken-1797702282722",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-        "currentText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+        "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
         "addedTerms": [
+          "gala",
+          "games",
+          "funding"
+        ],
+        "removedTerms": [
           "evaa",
           "protocol",
           "open",
           "network",
           "deposit"
         ],
-        "removedTerms": [
-          "gala",
-          "games",
-          "funding"
-        ],
-        "detectedAt": "2026-12-19T12:13:11.765Z",
+        "detectedAt": "2026-12-19T17:44:42.722Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-kraken-1797702282722",
+      "entityId": "kraken",
+      "entityName": "Kraken Exchange",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+      "currentText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
+      "addedTerms": [
+        "gala",
+        "games",
+        "funding"
+      ],
+      "removedTerms": [
+        "evaa",
+        "protocol",
+        "open",
+        "network",
+        "deposit"
+      ],
+      "detectedAt": "2026-12-19T17:44:42.722Z",
+      "sourceUrl": "https://status.kraken.com/"
+    },
+    {
+      "id": "diff-svc-title-kraken-1797702282722",
+      "entityId": "kraken",
+      "entityName": "Kraken Exchange",
+      "field": "incidentTitle",
+      "previousText": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+      "currentText": "Gala Games (GALA) Funding Delays",
+      "addedTerms": [
+        "gala",
+        "games",
+        "funding"
+      ],
+      "removedTerms": [
+        "evaa",
+        "protocol",
+        "open",
+        "network",
+        "deposit"
+      ],
+      "detectedAt": "2026-12-19T17:44:42.722Z",
+      "sourceUrl": "https://status.kraken.com/"
+    },
     {
       "id": "diff-svc-note-cloudflare-1797695886686",
       "entityId": "cloudflare",
@@ -8644,52 +8664,6 @@
       ],
       "detectedAt": "2026-12-18T16:06:16.442Z",
       "sourceUrl": "https://status.dropbox.com/"
-    },
-    {
-      "id": "diff-svc-note-va-lighthouse-1797607457743",
-      "entityId": "va-lighthouse",
-      "entityName": "U.S. Dept. of Veterans Affairs APIs",
-      "field": "statusNote",
-      "previousText": "All Systems Operational",
-      "currentText": "Service Under Maintenance",
-      "addedTerms": [
-        "service",
-        "under",
-        "maintenance"
-      ],
-      "removedTerms": [
-        "systems",
-        "operational"
-      ],
-      "detectedAt": "2026-12-18T15:24:17.743Z",
-      "sourceUrl": "https://valighthouse.statuspage.io/"
-    },
-    {
-      "id": "diff-svc-note-twilio-1797604767201",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Messaging Delivery Status Information Issues",
-      "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
-      "addedTerms": [
-        "voice",
-        "call",
-        "audio",
-        "quality",
-        "degradation",
-        "between",
-        "subset",
-        "twilio"
-      ],
-      "removedTerms": [
-        "messaging",
-        "delivery",
-        "status",
-        "information",
-        "issues"
-      ],
-      "detectedAt": "2026-12-18T14:39:27.201Z",
-      "sourceUrl": "https://status.twilio.com/"
     }
   ],
   "secFilings": [
@@ -9099,11 +9073,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 53324,
-      "capacityMw": 87906,
+      "demandMw": 52667,
+      "capacityMw": 88124,
       "forecastMw": null,
-      "reserveMarginPct": 39.3,
-      "observedAt": "2026-12-19 11:10:00-0600"
+      "reserveMarginPct": 40.2,
+      "observedAt": "2026-12-19 11:40:00-0600"
     },
     {
       "id": "caiso",
@@ -9119,11 +9093,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 22191,
+      "demandMw": 21150,
       "capacityMw": null,
-      "forecastMw": 22162,
+      "forecastMw": 20912,
       "reserveMarginPct": null,
-      "observedAt": "Today 09:00 PT"
+      "observedAt": "Today 09:35 PT"
     },
     {
       "id": "nyiso",
@@ -9138,11 +9112,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 16209,
+      "demandMw": 16409,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/19/2026 11:50:00 ET"
+      "observedAt": "12/19/2026 12:30:00 ET"
     },
     {
       "id": "spp",
@@ -9166,12 +9140,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 34429,
+      "demandMw": 33979,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 15,463 MW · Gas 5,610 MW · Coal 7,267 MW · Nuclear 2,034 MW",
-      "observedAt": "2026-12-19T17:10:00Z"
+      "fuelSummary": "Wind 15,214 MW · Gas 5,424 MW · Coal 7,279 MW · Nuclear 2,032 MW",
+      "observedAt": "2026-12-19T17:40:00Z"
     },
     {
       "id": "pjm",
@@ -9323,9 +9297,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 8900,
-      "gageHeightFt": 102.58,
-      "observedAt": "2026-12-19T16:15:00+00:00",
+      "dischargeCfs": 4990,
+      "gageHeightFt": 103,
+      "observedAt": "2026-12-19T17:15:00+00:00",
       "reachable": true
     },
     {
@@ -9365,9 +9339,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 107000,
+      "dischargeCfs": 135000,
       "gageHeightFt": 74.86,
-      "observedAt": "2026-12-19T16:15:00+00:00",
+      "observedAt": "2026-12-19T17:15:00+00:00",
       "reachable": true
     },
     {
@@ -9379,9 +9353,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/07010000/",
       "lat": 38.629,
       "lng": -90.18,
-      "dischargeCfs": 153000,
-      "gageHeightFt": 5.51,
-      "observedAt": "2026-12-19T17:00:00+00:00",
+      "dischargeCfs": 155000,
+      "gageHeightFt": 5.66,
+      "observedAt": "2026-12-19T17:30:00+00:00",
       "reachable": true
     },
     {
@@ -9393,9 +9367,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 10900,
+      "dischargeCfs": 13200,
       "gageHeightFt": 17.12,
-      "observedAt": "2026-12-19T16:15:00+00:00",
+      "observedAt": "2026-12-19T17:15:00+00:00",
       "reachable": true
     },
     {
@@ -9408,8 +9382,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.62,
-      "observedAt": "2026-12-19T17:00:00+00:00",
+      "gageHeightFt": 14.69,
+      "observedAt": "2026-12-19T17:30:00+00:00",
       "reachable": true
     }
   ],
@@ -9426,7 +9400,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "DFW",
@@ -9440,7 +9414,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "DEN",
@@ -9454,7 +9428,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "ORD",
@@ -9468,7 +9442,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "LAX",
@@ -9482,7 +9456,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "JFK",
@@ -9496,7 +9470,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "EWR",
@@ -9510,7 +9484,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "LGA",
@@ -9524,7 +9498,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "SFO",
@@ -9538,7 +9512,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "SEA",
@@ -9548,11 +9522,11 @@
       "sourceUrl": "https://nasstatus.faa.gov/",
       "lat": 47.4502,
       "lng": -122.3088,
-      "status": "delays",
-      "avgDelayMinutes": 16,
-      "reason": "VOL:Compacted Demand",
-      "runwayNotes": "Arrival/departure delays reported · VOL:Compacted Demand",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "status": "open",
+      "avgDelayMinutes": 0,
+      "reason": "Normal NAS operations",
+      "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "MIA",
@@ -9566,7 +9540,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "PHX",
@@ -9580,7 +9554,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "BOS",
@@ -9594,7 +9568,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "DCA",
@@ -9608,7 +9582,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "IAH",
@@ -9622,7 +9596,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "LAS",
@@ -9636,7 +9610,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "MSP",
@@ -9650,7 +9624,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     },
     {
       "code": "DTW",
@@ -9664,7 +9638,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T17:11:56.930Z"
+      "updatedAt": "2026-12-19T17:44:42.773Z"
     }
   ],
   "easBroadcasts": [
@@ -9866,7 +9840,7 @@
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-19 17:10:00 UTC",
+    "observedAt": "2026-12-19 17:42:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
