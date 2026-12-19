@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T14:15:01.597Z",
+  "timestamp": "2026-12-19T14:51:52.367Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-19T14:15:01.670Z",
-      "startedAt": "2026-12-19T14:15:01.670Z",
+      "updatedAt": "2026-12-19T14:51:52.407Z",
+      "startedAt": "2026-12-19T14:51:52.407Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-19T14:15:01.670Z",
-      "startedAt": "2026-12-19T14:15:01.670Z",
+      "updatedAt": "2026-12-19T14:51:52.407Z",
+      "startedAt": "2026-12-19T14:51:52.407Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -818,7 +818,7 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592192",
-      "updatedAt": "2026-12-19T14:13:46.023Z",
+      "updatedAt": "2026-12-19T14:50:56.554Z",
       "startedAt": "2026-12-19T10:34:09.090Z",
       "metrics": {
         "Magnitude": "M3.6",
@@ -1136,10 +1136,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1200,
+      "latencyMs": 901,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-19T14:15:01.798Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.449Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1154,10 +1154,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1055,
+      "latencyMs": 793,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-19T14:15:01.798Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.449Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1172,10 +1172,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 1091,
+      "latencyMs": 822,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.799Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.450Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1190,16 +1190,39 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1372,
-      "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
-      "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
-      "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+      "latencyMs": 972,
+      "activeIncidentTitle": "PagerDuty Alert Delivery Delays",
+      "activeIncidentStartedAt": "2026-12-19T14:46:32.464Z",
+      "statusNote": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.799Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.450Z",
       "reachable": true,
-      "severityScore": 78,
+      "severityScore": 64,
       "severityTier": "high",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "akamai",
@@ -1210,12 +1233,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 2769,
+      "latencyMs": 1265,
       "activeIncidentTitle": "Edge Delivery Issues",
       "activeIncidentStartedAt": "2026-11-27T04:26:01.568Z",
       "statusNote": "All Systems Operational — Edge Delivery Issues",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.799Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.451Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1251,12 +1274,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 2751,
+      "latencyMs": 1189,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.800Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.451Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1271,10 +1294,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 2690,
+      "latencyMs": 1289,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.800Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.452Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1290,10 +1313,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 2428,
+      "latencyMs": 1328,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.801Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.452Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1308,10 +1331,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 2596,
+      "latencyMs": 1143,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.802Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.452Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1327,10 +1350,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 3312,
+      "latencyMs": 1432,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.803Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.454Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1346,10 +1369,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1958,
+      "latencyMs": 1333,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.803Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.454Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1366,10 +1389,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 3358,
+      "latencyMs": 1491,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-19T14:15:01.803Z",
+      "lastCheckedAt": "2026-12-19T14:51:52.455Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1402,10 +1425,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 366,
+      "latencyMs": 468,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-19T14:15:05.162Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.947Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1422,12 +1445,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 2016,
+      "latencyMs": 735,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.163Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.947Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1444,10 +1467,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 2229,
+      "latencyMs": 431,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.163Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.948Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1463,12 +1486,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 420,
+      "latencyMs": 530,
       "activeIncidentTitle": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "activeIncidentStartedAt": "2026-12-19T11:31:24Z",
       "statusNote": "Partial System Outage — Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.164Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.948Z",
       "reachable": true,
       "severityScore": 92,
       "severityTier": "critical",
@@ -1507,10 +1530,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 2034,
+      "latencyMs": 516,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-19T14:15:05.164Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.949Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1526,10 +1549,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1919,
+      "latencyMs": 559,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-19T14:15:05.164Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.949Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1545,10 +1568,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 2471,
+      "latencyMs": 593,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.165Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.950Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1564,10 +1587,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1893,
+      "latencyMs": 569,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.165Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.950Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1582,10 +1605,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 352,
+      "latencyMs": 424,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.165Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.950Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1600,10 +1623,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 524,
+      "latencyMs": 625,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.166Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.951Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1619,10 +1642,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 804,
+      "latencyMs": 599,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.166Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.951Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1637,10 +1660,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1998,
+      "latencyMs": 770,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-19T14:15:05.166Z",
+      "lastCheckedAt": "2026-12-19T14:51:53.952Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1655,12 +1678,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2574,
+      "latencyMs": 423,
       "activeIncidentTitle": "Degraded card operations",
       "activeIncidentStartedAt": "2026-12-15T04:52:59.000Z",
       "statusNote": "Minor Service Outage — Degraded card operations",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-19T14:15:07.636Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.722Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1675,10 +1698,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2572,
+      "latencyMs": 372,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.637Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.723Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1693,10 +1716,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1704,
+      "latencyMs": 459,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.638Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.723Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1711,10 +1734,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2292,
+      "latencyMs": 504,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-19T14:15:07.638Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.724Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1729,12 +1752,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 440,
+      "latencyMs": 623,
       "activeIncidentTitle": "Square Credit Card Disruption",
       "activeIncidentStartedAt": "2026-12-10T22:50:31Z",
       "statusNote": "Partial System Degradation — Square Credit Card Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.639Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.724Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1770,10 +1793,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1242,
+      "latencyMs": 608,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.639Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.725Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1789,12 +1812,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 2557,
+      "latencyMs": 771,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.639Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.725Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1809,10 +1832,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 3348,
+      "latencyMs": 727,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.640Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.725Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1828,10 +1851,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 2929,
+      "latencyMs": 725,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.640Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.726Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1846,10 +1869,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2289,
+      "latencyMs": 895,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.640Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.726Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1865,10 +1888,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1864,
+      "latencyMs": 834,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.641Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.726Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1898,10 +1921,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2406,
+      "latencyMs": 888,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-19T14:15:07.641Z",
+      "lastCheckedAt": "2026-12-19T14:51:54.727Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1917,10 +1940,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1301,
+      "latencyMs": 120,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-19T14:15:10.988Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.621Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1959,12 +1982,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 2095,
+      "latencyMs": 354,
       "activeIncidentTitle": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
       "activeIncidentStartedAt": "2026-12-19T11:58:10.429Z",
       "statusNote": "Partially Degraded Service — EVAA Protocol (EVAA) - The Open Network Deposit Delays",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-19T14:15:10.989Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.622Z",
       "reachable": true,
       "severityScore": 66,
       "severityTier": "high",
@@ -2000,12 +2023,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2343,
+      "latencyMs": 369,
       "activeIncidentTitle": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
       "activeIncidentStartedAt": "2026-12-18T22:42:19.554-08:00",
       "statusNote": "Partially Degraded Service — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-19T14:15:10.990Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.623Z",
       "reachable": true,
       "severityScore": 67,
       "severityTier": "high",
@@ -2039,32 +2062,14 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 2700,
+      "latencyMs": 447,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-19T14:15:10.990Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.623Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "telnyx",
@@ -2075,10 +2080,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 390,
+      "latencyMs": 2374,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-19T14:15:10.990Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.623Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2093,10 +2098,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 843,
+      "latencyMs": 557,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-19T14:15:10.991Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.624Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2112,10 +2117,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 2868,
+      "latencyMs": 624,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-19T14:15:10.991Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.624Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2131,10 +2136,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 744,
+      "latencyMs": 953,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-19T14:15:10.991Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.625Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2150,10 +2155,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 4343,
+      "latencyMs": 1111,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-19T14:15:10.992Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.625Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2186,10 +2191,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1764,
+      "latencyMs": 814,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-19T14:15:10.992Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.625Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2204,10 +2209,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1600,
+      "latencyMs": 855,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T14:15:10.993Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.626Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2222,10 +2227,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2162,
+      "latencyMs": 884,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T14:15:10.993Z",
+      "lastCheckedAt": "2026-12-19T14:51:55.626Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2258,10 +2263,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 2525,
+      "latencyMs": 361,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.337Z",
+      "lastCheckedAt": "2026-12-19T14:51:57.998Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2277,10 +2282,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 2560,
+      "latencyMs": 403,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-19T14:15:15.338Z",
+      "lastCheckedAt": "2026-12-19T14:51:57.999Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2295,12 +2300,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1135,
+      "latencyMs": 472,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.339Z",
+      "lastCheckedAt": "2026-12-19T14:51:57.999Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2333,10 +2338,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 3276,
+      "latencyMs": 625,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.339Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.000Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2352,10 +2357,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 613,
+      "latencyMs": 551,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.340Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.000Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2371,10 +2376,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 465,
+      "latencyMs": 513,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.340Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.001Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2414,10 +2419,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 3445,
+      "latencyMs": 913,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.341Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.001Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2433,10 +2438,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 578,
+      "latencyMs": 591,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.341Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.001Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2452,10 +2457,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 674,
+      "latencyMs": 671,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.344Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.002Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2471,10 +2476,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 620,
+      "latencyMs": 579,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-19T14:15:15.344Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.002Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2490,10 +2495,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 668,
+      "latencyMs": 728,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-19T14:15:15.345Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.003Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2510,10 +2515,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 1154,
+      "latencyMs": 736,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-19T14:15:15.345Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.003Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2528,10 +2533,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 378,
+      "latencyMs": 301,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.787Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.914Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2548,10 +2553,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 132,
+      "latencyMs": 101,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-19T14:15:18.788Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.915Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2566,10 +2571,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 125,
+      "latencyMs": 60,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-19T14:15:18.789Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.915Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2584,10 +2589,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 181,
+      "latencyMs": 152,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.790Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.916Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2603,10 +2608,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1824,
+      "latencyMs": 427,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.790Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.916Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2622,10 +2627,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 3348,
+      "latencyMs": 519,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.790Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.917Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2641,10 +2646,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1798,
+      "latencyMs": 631,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.791Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.917Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2659,10 +2664,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 973,
+      "latencyMs": 1072,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-19T14:15:18.791Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.917Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2678,10 +2683,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1694,
+      "latencyMs": 659,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.792Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.918Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2697,10 +2702,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 3169,
+      "latencyMs": 721,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.792Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.918Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2716,10 +2721,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1596,
+      "latencyMs": 769,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-19T14:15:18.792Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.918Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2734,10 +2739,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 508,
+      "latencyMs": 753,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-19T14:15:18.793Z",
+      "lastCheckedAt": "2026-12-19T14:51:58.919Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2776,10 +2781,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 309,
+      "latencyMs": 304,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-19T14:15:22.139Z",
+      "lastCheckedAt": "2026-12-19T14:51:59.990Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2795,10 +2800,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1901,
+      "latencyMs": 332,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-19T14:15:22.140Z",
+      "lastCheckedAt": "2026-12-19T14:51:59.991Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2815,10 +2820,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 3573,
+      "latencyMs": 371,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-19T14:15:22.140Z",
+      "lastCheckedAt": "2026-12-19T14:51:59.991Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2834,10 +2839,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 359,
+      "latencyMs": 566,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-19T14:15:22.140Z",
+      "lastCheckedAt": "2026-12-19T14:51:59.992Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2853,10 +2858,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1136,
+      "latencyMs": 473,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-19T14:15:22.141Z",
+      "lastCheckedAt": "2026-12-19T14:51:59.992Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2930,6 +2935,62 @@
   ],
   "newsroomIncidents": [
     {
+      "id": "auto-cloudflare-t5adk43k0vij",
+      "serviceId": "cloudflare",
+      "entityName": "Cloudflare Edge & DNS",
+      "title": "PagerDuty Alert Delivery Delays",
+      "category": "cloud",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-19T14:46:32.464Z",
+      "acknowledgedAt": "2026-12-19T14:46:32.464Z",
+      "resolvedAt": null,
+      "blastRadius": "Notifications",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "Cloudflare"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Cloudflare Edge & DNS Status Page",
+          "url": "https://www.cloudflarestatus.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Cloudflare Edge & DNS Incident Notice",
+          "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-19T14:51:52.367Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
+    },
+    {
       "id": "auto-kraken-4j8kwgtqks4d",
       "serviceId": "kraken",
       "entityName": "Kraken Exchange",
@@ -2958,7 +3019,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 75,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3008,7 +3069,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3064,7 +3125,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3375,7 +3436,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 79,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3957,10 +4018,33 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 86,
       "severityTier": "critical",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "auto-twilio-c8hybstqzwq3",
@@ -4142,25 +4226,7 @@
       "updatedAt": "2026-12-18T03:05:20.005Z",
       "severityScore": 46,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-zoom-n6t0tqnx4cvd",
@@ -4403,7 +4469,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4456,7 +4522,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -4642,25 +4708,7 @@
       "updatedAt": "2026-12-17T19:23:55.592Z",
       "severityScore": 46,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-cloudflare-kd9clyqk8rp5",
@@ -4693,7 +4741,30 @@
       "updatedAt": "2026-12-18T16:44:26.044Z",
       "severityScore": 86,
       "severityTier": "critical",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "auto-openai-01MA2FKGW2GF5JCKBP5WPB5PNC",
@@ -4845,7 +4916,30 @@
       "updatedAt": "2026-12-18T05:24:27.512Z",
       "severityScore": 86,
       "severityTier": "critical",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "auto-kraken-k16r5rfykk3v",
@@ -5171,25 +5265,7 @@
       "updatedAt": "2026-12-17T12:14:47.622Z",
       "severityScore": 50,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-github-d3qyz0m9fr1n",
@@ -5310,25 +5386,7 @@
       "updatedAt": "2026-12-17T12:14:47.622Z",
       "severityScore": 50,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-cloudflare-p99730j8ttvg",
@@ -5361,7 +5419,30 @@
       "updatedAt": "2026-12-16T19:18:18.198Z",
       "severityScore": 86,
       "severityTier": "critical",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "auto-drchrono-7qc74sfnk9zr",
@@ -5427,7 +5508,30 @@
       "updatedAt": "2026-12-16T17:52:10.691Z",
       "severityScore": 86,
       "severityTier": "critical",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "auto-bandwidth-bb8r4bhp96sg",
@@ -5461,25 +5565,7 @@
       "updatedAt": "2026-12-17T12:14:47.622Z",
       "severityScore": 50,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-kraken-qzjhm995z7vd",
@@ -5510,7 +5596,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -5567,7 +5653,30 @@
       "updatedAt": "2026-12-16T08:44:27.969Z",
       "severityScore": 86,
       "severityTier": "critical",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "auto-bandwidth-4xb0s1crgws6",
@@ -5601,25 +5710,7 @@
       "updatedAt": "2026-12-16T14:16:55.536Z",
       "severityScore": 50,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-bandwidth-qq4thsd6ybbd",
@@ -5653,25 +5744,7 @@
       "updatedAt": "2026-12-16T14:16:55.536Z",
       "severityScore": 50,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-bandwidth-1797598765889",
-        "entityId": "bandwidth",
-        "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-        "field": "statusNote",
-        "previousText": "Service Under Maintenance",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
-        ],
-        "detectedAt": "2026-12-18T12:59:25.889Z",
-        "sourceUrl": "https://status.bandwidth.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-kraken-wdx4cwtklfzf",
@@ -6013,7 +6086,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 78,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -6099,7 +6172,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 48,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6183,7 +6256,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6237,7 +6310,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6283,7 +6356,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6336,7 +6409,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6385,7 +6458,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6433,7 +6506,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6466,7 +6539,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6521,7 +6594,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6575,7 +6648,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -6629,10 +6702,33 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 86,
       "severityTier": "critical",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-cloudflare-1797691912367",
+        "entityId": "cloudflare",
+        "entityName": "Cloudflare Edge & DNS",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+        "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+        "addedTerms": [
+          "pagerduty",
+          "alert",
+          "delivery",
+          "delays"
+        ],
+        "removedTerms": [
+          "incorrect",
+          "geo",
+          "location",
+          "cloudflare",
+          "warp",
+          "users"
+        ],
+        "detectedAt": "2026-12-19T14:51:52.367Z",
+        "sourceUrl": "https://www.cloudflarestatus.com/"
+      }
     },
     {
       "id": "auto-coinbase-0tlgts8cn5y8",
@@ -6719,7 +6815,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 41,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6747,7 +6843,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6775,7 +6871,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6803,7 +6899,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6831,7 +6927,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6859,7 +6955,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6892,7 +6988,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6925,7 +7021,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6953,7 +7049,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -6988,7 +7084,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7016,7 +7112,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7044,7 +7140,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7072,7 +7168,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7100,7 +7196,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7128,7 +7224,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7162,7 +7258,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-19T14:15:01.597Z",
+      "updatedAt": "2026-12-19T14:51:52.367Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -7190,6 +7286,54 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-cloudflare-1797691912367",
+      "entityId": "cloudflare",
+      "entityName": "Cloudflare Edge & DNS",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
+      "currentText": "Partially Degraded Service — PagerDuty Alert Delivery Delays",
+      "addedTerms": [
+        "pagerduty",
+        "alert",
+        "delivery",
+        "delays"
+      ],
+      "removedTerms": [
+        "incorrect",
+        "geo",
+        "location",
+        "cloudflare",
+        "warp",
+        "users"
+      ],
+      "detectedAt": "2026-12-19T14:51:52.367Z",
+      "sourceUrl": "https://www.cloudflarestatus.com/"
+    },
+    {
+      "id": "diff-svc-title-cloudflare-1797691912367",
+      "entityId": "cloudflare",
+      "entityName": "Cloudflare Edge & DNS",
+      "field": "incidentTitle",
+      "previousText": "Incorrect geo location for some Cloudflare WARP users",
+      "currentText": "PagerDuty Alert Delivery Delays",
+      "addedTerms": [
+        "pagerduty",
+        "alert",
+        "delivery",
+        "delays"
+      ],
+      "removedTerms": [
+        "incorrect",
+        "geo",
+        "location",
+        "cloudflare",
+        "warp",
+        "users"
+      ],
+      "detectedAt": "2026-12-19T14:51:52.367Z",
+      "sourceUrl": "https://www.cloudflarestatus.com/"
+    },
     {
       "id": "diff-svc-note-twilio-1797689701597",
       "entityId": "twilio",
@@ -8438,46 +8582,6 @@
       "removedTerms": [],
       "detectedAt": "2026-12-18T12:59:25.889Z",
       "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-bandwidth-1797598765889",
-      "entityId": "bandwidth",
-      "entityName": "Bandwidth U.S. VoIP & 911 Carrier",
-      "field": "statusNote",
-      "previousText": "Service Under Maintenance",
-      "currentText": "All Systems Operational",
-      "addedTerms": [
-        "systems",
-        "operational"
-      ],
-      "removedTerms": [
-        "service",
-        "under",
-        "maintenance"
-      ],
-      "detectedAt": "2026-12-18T12:59:25.889Z",
-      "sourceUrl": "https://status.bandwidth.com/"
-    },
-    {
-      "id": "diff-svc-note-twilio-1797595614656",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — On Call Engineers are Investigating",
-      "currentText": "Partially Degraded Service — Messaging Delivery Status Issues",
-      "addedTerms": [
-        "messaging",
-        "delivery",
-        "status",
-        "issues"
-      ],
-      "removedTerms": [
-        "call",
-        "engineers",
-        "investigating"
-      ],
-      "detectedAt": "2026-12-18T12:06:54.656Z",
-      "sourceUrl": "https://status.twilio.com/"
     }
   ],
   "secFilings": [
@@ -8733,24 +8837,6 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1951276/000094337426000506/srbk-20261214.htm"
     },
     {
-      "id": "sec-8k-0001193125-26-496220",
-      "companyName": "Avidia Bancorp, Inc.",
-      "ticker": "AVBC",
-      "cik": "0002058758",
-      "stateCode": "MA",
-      "location": "Hudson, MA",
-      "form": "8-K",
-      "items": [
-        "5.04",
-        "9.01"
-      ],
-      "itemLabel": "Item 5.04 · Employee Benefit Plan Blackout",
-      "filedAt": "2026-12-14",
-      "periodEnding": "2026-12-14",
-      "accessionNumber": "0001193125-26-496220",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2058758/000119312526496220/avbc-20261214.htm"
-    },
-    {
       "id": "sec-8k-0000943374-26-000509",
       "companyName": "Orange County Bancorp, Inc. /DE/",
       "ticker": "OBT",
@@ -8767,6 +8853,24 @@
       "periodEnding": "2026-12-14",
       "accessionNumber": "0000943374-26-000509",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1754226/000094337426000509/obt-20261214.htm"
+    },
+    {
+      "id": "sec-8k-0001193125-26-496220",
+      "companyName": "Avidia Bancorp, Inc.",
+      "ticker": "AVBC",
+      "cik": "0002058758",
+      "stateCode": "MA",
+      "location": "Hudson, MA",
+      "form": "8-K",
+      "items": [
+        "5.04",
+        "9.01"
+      ],
+      "itemLabel": "Item 5.04 · Employee Benefit Plan Blackout",
+      "filedAt": "2026-12-14",
+      "periodEnding": "2026-12-14",
+      "accessionNumber": "0001193125-26-496220",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2058758/000119312526496220/avbc-20261214.htm"
     },
     {
       "id": "sec-8k-0000943374-26-000513",
@@ -8887,11 +8991,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 58571,
-      "capacityMw": 76193,
+      "demandMw": 58173,
+      "capacityMw": 87509,
       "forecastMw": null,
-      "reserveMarginPct": 23.1,
-      "observedAt": "2026-12-19 08:10:00-0600"
+      "reserveMarginPct": 33.5,
+      "observedAt": "2026-12-19 08:50:00-0600"
     },
     {
       "id": "caiso",
@@ -8907,11 +9011,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 22615,
+      "demandMw": 23125,
       "capacityMw": null,
-      "forecastMw": 22561,
+      "forecastMw": 23005,
       "reserveMarginPct": null,
-      "observedAt": "Today 06:10 PT"
+      "observedAt": "Today 06:40 PT"
     },
     {
       "id": "nyiso",
@@ -8926,11 +9030,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 17050,
+      "demandMw": 16754,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/19/2026 09:00:00 ET"
+      "observedAt": "12/19/2026 09:35:00 ET"
     },
     {
       "id": "spp",
@@ -8954,12 +9058,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 37278,
+      "demandMw": 36792,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 22,057 MW · Gas 6,532 MW · Coal 6,746 MW · Nuclear 2,036 MW",
-      "observedAt": "2026-12-19T14:10:00Z"
+      "fuelSummary": "Wind 20,845 MW · Gas 6,305 MW · Coal 6,497 MW · Nuclear 2,033 MW",
+      "observedAt": "2026-12-19T14:50:00Z"
     },
     {
       "id": "pjm",
@@ -9111,9 +9215,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 10500,
-      "gageHeightFt": 102.81,
-      "observedAt": "2026-12-19T13:15:00+00:00",
+      "dischargeCfs": 10900,
+      "gageHeightFt": 102.62,
+      "observedAt": "2026-12-19T14:15:00+00:00",
       "reachable": true
     },
     {
@@ -9153,9 +9257,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 104000,
-      "gageHeightFt": 74.78,
-      "observedAt": "2026-12-19T13:15:00+00:00",
+      "dischargeCfs": 112000,
+      "gageHeightFt": 74.79,
+      "observedAt": "2026-12-19T14:15:00+00:00",
       "reachable": true
     },
     {
@@ -9167,9 +9271,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/07010000/",
       "lat": 38.629,
       "lng": -90.18,
-      "dischargeCfs": 154000,
-      "gageHeightFt": 5.54,
-      "observedAt": "2026-12-19T14:00:00+00:00",
+      "dischargeCfs": 153000,
+      "gageHeightFt": 5.52,
+      "observedAt": "2026-12-19T14:30:00+00:00",
       "reachable": true
     },
     {
@@ -9181,9 +9285,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 14200,
-      "gageHeightFt": 17.08,
-      "observedAt": "2026-12-19T13:15:00+00:00",
+      "dischargeCfs": 14300,
+      "gageHeightFt": 17.1,
+      "observedAt": "2026-12-19T14:15:00+00:00",
       "reachable": true
     },
     {
@@ -9196,8 +9300,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.58,
-      "observedAt": "2026-12-19T14:00:00+00:00",
+      "gageHeightFt": 14.54,
+      "observedAt": "2026-12-19T14:45:00+00:00",
       "reachable": true
     }
   ],
@@ -9214,7 +9318,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "DFW",
@@ -9228,7 +9332,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "DEN",
@@ -9242,7 +9346,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "ORD",
@@ -9256,7 +9360,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "LAX",
@@ -9270,7 +9374,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "JFK",
@@ -9284,7 +9388,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "EWR",
@@ -9298,7 +9402,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "LGA",
@@ -9312,7 +9416,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "SFO",
@@ -9326,7 +9430,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "SEA",
@@ -9340,7 +9444,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "MIA",
@@ -9354,7 +9458,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "PHX",
@@ -9368,7 +9472,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "BOS",
@@ -9382,7 +9486,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "DCA",
@@ -9396,7 +9500,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "IAH",
@@ -9410,7 +9514,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "LAS",
@@ -9424,7 +9528,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "MSP",
@@ -9438,7 +9542,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     },
     {
       "code": "DTW",
@@ -9452,7 +9556,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-19T14:15:01.670Z"
+      "updatedAt": "2026-12-19T14:51:52.407Z"
     }
   ],
   "easBroadcasts": [
@@ -9654,7 +9758,7 @@
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-19 14:13:00 UTC",
+    "observedAt": "2026-12-19 14:50:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
