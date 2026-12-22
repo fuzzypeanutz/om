@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-22T23:14:10.713Z",
+  "timestamp": "2026-12-22T23:52:39.902Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
     "nws": true,
     "faa": true,
-    "eonet": false,
+    "eonet": true,
     "usgsWater": true,
     "usgsQuakes": true,
     "ioda": true,
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-22T23:14:10.764Z",
-      "startedAt": "2026-12-22T23:14:10.764Z",
+      "updatedAt": "2026-12-22T23:52:39.941Z",
+      "startedAt": "2026-12-22T23:52:39.941Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,13 +56,37 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-22T23:14:10.764Z",
-      "startedAt": "2026-12-22T23:14:10.764Z",
+      "updatedAt": "2026-12-22T23:52:39.941Z",
+      "startedAt": "2026-12-22T23:52:39.941Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
         "Status": "CLOSED",
         "Avg Delay": "Per NOTAM"
+      }
+    },
+    {
+      "id": "nws-15ba110b1ed49971ff07df7d0011",
+      "title": "Tornado Warning — OK",
+      "category": "weather",
+      "severity": "critical",
+      "status": "active",
+      "stateCode": "OK",
+      "stateName": "Oklahoma",
+      "location": "Caddo, OK,  Grady, OK",
+      "lat": 35.048,
+      "lng": -97.98,
+      "summary": "Tornado Warning issued December 22 at 5:42PM CST until December 22 at 6:15PM CST by NWS Norman OK",
+      "details": "TOROUN\n\nThe National Weather Service in Norman has issued a\n\n* Tornado Warning for...\nCentral Grady County in central Oklahoma...\nSoutheastern Caddo County in southwestern Oklahoma...\n\n* Until 615 PM CST.\n\n* At 542 PM CST, a severe thunderstorm capable of producing a tornado\nwas located near Cement, or 8 miles southeast of Anadarko, moving\neast at 50 mph.\n\nHAZARD...Tornado and quarter size hail.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshelter. Mobile homes will be damaged or destroyed. Damage\n",
+      "source": "NWS Norman OK",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:42:00-06:00",
+      "startedAt": "2026-12-22T17:42:00-06:00",
+      "advisoryAction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Extreme"
       }
     },
     {
@@ -113,50 +137,216 @@
       }
     },
     {
-      "id": "nws-ccf27c8fc06cf9500a5219e20021",
-      "title": "Blizzard Warning — IA",
+      "id": "nws-e6f436ec734dc02cc52d26670011",
+      "title": "Severe Thunderstorm Warning — OK",
       "category": "weather",
-      "severity": "critical",
-      "status": "active",
-      "stateCode": "IA",
-      "stateName": "Iowa",
-      "location": "Emmet,  Kossuth",
-      "lat": 42.011539,
-      "lng": -93.210526,
-      "summary": "Blizzard Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
-      "details": "* WHAT...Blizzard conditions expected. Total snow accumulations\nbetween 3 and 6 inches. Winds gusting as high as 45 mph.\n\n* WHERE...Portions of north central, northwest, and west central\nIowa.\n\n* WHEN...From 3 AM Wednesday to 6 AM CST Thursday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Wednesday morning and evening commutes. Gusty winds\ncould bring down tree branches.",
-      "source": "NWS Des Moines IA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T14:25:00-06:00",
-      "startedAt": "2026-12-23T03:00:00-06:00",
-      "advisoryAction": "Travel should be restricted to emergencies only. If you must travel,\nhave a winter survival kit with you. If you get stranded, stay with\nyour vehicle.\n\nFor the latest travel conditions, check the Iowa 511 app,\nwww.511ia.org, or dial 511.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Extreme"
-      }
-    },
-    {
-      "id": "nws-b612a97e7c5632218ffe1d9c0011",
-      "title": "Tornado Watch — OK",
-      "category": "weather",
-      "severity": "critical",
+      "severity": "high",
       "status": "active",
       "stateCode": "OK",
       "stateName": "Oklahoma",
-      "location": "Craig, OK,  Creek, OK",
-      "lat": 35.565342,
-      "lng": -96.928917,
-      "summary": "Tornado Watch issued December 22 at 2:22PM CST until December 22 at 9:00PM CST by NWS Tulsa OK",
-      "details": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 731 IN\nEFFECT UNTIL 9 PM CST THIS EVENING FOR THE FOLLOWING AREAS\n\nIN OKLAHOMA THIS WATCH INCLUDES 10 COUNTIES\n\nIN EAST CENTRAL OKLAHOMA\n\nOKFUSKEE\n\nIN NORTHEAST OKLAHOMA\n\nCRAIG                 CREEK                 NOWATA\nOKMULGEE              OSAGE                 PAWNEE\nROGERS                TULSA                 WASHINGTON\n\nTHIS INCLUDES THE CITIES OF BARTLESVILLE, CLAREMORE, NOWATA,\nOKEMAH, OKMULGEE, PAWHUSKA, PAWNEE, SAPULPA, TULSA, AND VINITA.",
-      "source": "NWS Tulsa OK",
+      "location": "Alfalfa, OK,  Blaine, OK",
+      "lat": 36.27166666666667,
+      "lng": -98.49750000000002,
+      "summary": "Severe Thunderstorm Warning issued December 22 at 5:51PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "details": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nNorthwestern Kingfisher County in central Oklahoma...\nSouthwestern Garfield County in northern Oklahoma...\nSoutheastern Alfalfa County in northwestern Oklahoma...\nNorthern Blaine County in northwestern Oklahoma...\nMajor County in northwestern Oklahoma...\n\n* Until 630 PM CST.\n\n* At 551 PM CST, severe thunderstorms were located along a line from\n7 miles west of Fairview to over Hitchcock, moving northeast at 45\nmph.\n\nHAZARD...60 mph wind gusts and small hail.\n",
+      "source": "NWS Norman OK",
       "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T14:22:00-06:00",
-      "startedAt": "2026-12-22T14:22:00-06:00",
+      "updatedAt": "2026-12-22T17:51:00-06:00",
+      "startedAt": "2026-12-22T17:51:00-06:00",
+      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\ncentral, northern, and northwest Oklahoma.",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-148778b4b3b7fcdcd1cbd71b0011",
+      "title": "Severe Thunderstorm Watch — KS",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "KS",
+      "stateName": "Kansas",
+      "location": "Linn, KS,  Miami, KS",
+      "lat": 38.5266,
+      "lng": -96.726486,
+      "summary": "Severe Thunderstorm Watch issued December 22 at 5:44PM CST until December 23 at 12:00AM CST by NWS Kansas City/Pleasant Hill MO",
+      "details": "THE NATIONAL WEATHER SERVICE HAS ISSUED SEVERE THUNDERSTORM WATCH\n733 IN EFFECT UNTIL MIDNIGHT CST TONIGHT FOR THE FOLLOWING AREAS\n\nIN KANSAS THIS WATCH INCLUDES 2 COUNTIES\n\nIN EAST CENTRAL KANSAS\n\nLINN                  MIAMI\n\nIN MISSOURI THIS WATCH INCLUDES 11 COUNTIES\n\nIN CENTRAL MISSOURI\n\nPETTIS                SALINE\n\nIN NORTH CENTRAL MISSOURI\n\nCARROLL               CHARITON\n\nIN WEST CENTRAL MISSOURI\n\nBATES                 CASS                  HENRY\nJACKSON               JOHNSON               LAFAYETTE\nRAY\n\nTHIS INCLUDES THE CITIES OF ADRIAN, BELTON,",
+      "source": "NWS Kansas City/Pleasant Hill MO",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:44:00-06:00",
+      "startedAt": "2026-12-22T17:44:00-06:00",
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
-        "Severity": "Extreme"
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-8bde93234798e037d57fb2820011",
+      "title": "Severe Thunderstorm Watch — KS",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "KS",
+      "stateName": "Kansas",
+      "location": "Bourbon, KS,  Cherokee, KS",
+      "lat": 38.5266,
+      "lng": -96.726486,
+      "summary": "Severe Thunderstorm Watch issued December 22 at 5:41PM CST until December 23 at 12:00AM CST by NWS Springfield MO",
+      "details": "THE NATIONAL WEATHER SERVICE HAS ISSUED SEVERE THUNDERSTORM WATCH\n733 IN EFFECT UNTIL MIDNIGHT CST TONIGHT FOR THE FOLLOWING AREAS\n\nIN KANSAS THIS WATCH INCLUDES 3 COUNTIES\n\nIN SOUTHEAST KANSAS\n\nBOURBON               CHEROKEE              CRAWFORD\n\nIN MISSOURI THIS WATCH INCLUDES 7 COUNTIES\n\nIN CENTRAL MISSOURI\n\nBENTON\n\nIN SOUTHWEST MISSOURI\n\nBARTON                CEDAR                 DADE\nJASPER\n\nIN WEST CENTRAL MISSOURI\n\nST. CLAIR             VERNON\n\nTHIS INCLUDES THE CITIES OF APPLETON CITY, ARNICA,\nBAXTER SPRINGS, CAPLINGER MILLS, CARTHAGE, CEDAR SP",
+      "source": "NWS Springfield MO",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:41:00-06:00",
+      "startedAt": "2026-12-22T17:41:00-06:00",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-2b8e994a3262c2765c907ffb0011",
+      "title": "Severe Thunderstorm Warning — OK",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "OK",
+      "stateName": "Oklahoma",
+      "location": "Blaine, OK,  Caddo, OK",
+      "lat": 35.54,
+      "lng": -98.41833333333334,
+      "summary": "Severe Thunderstorm Warning issued December 22 at 5:40PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "details": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nNorthern Canadian County in central Oklahoma...\nSouthwestern Kingfisher County in central Oklahoma...\nSouthern Blaine County in northwestern Oklahoma...\nNorthwestern Caddo County in southwestern Oklahoma...\nSoutheastern Custer County in western Oklahoma...\nNortheastern Washita County in western Oklahoma...\n\n* Until 630 PM CST.\n\n* At 540 PM CST, a severe thunderstorm was located 7 miles south of\nHydro, or 8 miles southeast of Weatherford, moving northeast at ",
+      "source": "NWS Norman OK",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:40:00-06:00",
+      "startedAt": "2026-12-22T17:40:00-06:00",
+      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds and large\nhail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\ncentral, northwest, southwest, and western Oklahoma.",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-aaf980acbe5efbe1f6becfc80011",
+      "title": "Severe Thunderstorm Warning — OK",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "OK",
+      "stateName": "Oklahoma",
+      "location": "Comanche, OK,  Cotton, OK",
+      "lat": 33.94266666666667,
+      "lng": -98.26333333333335,
+      "summary": "Severe Thunderstorm Warning issued December 22 at 5:38PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "details": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nSouthern Grady County in central Oklahoma...\nJefferson County in southern Oklahoma...\nStephens County in southern Oklahoma...\nSoutheastern Comanche County in southwestern Oklahoma...\nCotton County in southwestern Oklahoma...\nArcher County in northern Texas...\nClay County in northern Texas...\nEastern Wichita County in northern Texas...\n\n* Until 630 PM CST.\n\n* At 538 PM CST, severe thunderstorms were located along a line from\n6 miles east of Lawton to 11 miles",
+      "source": "NWS Norman OK",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:38:00-06:00",
+      "startedAt": "2026-12-22T17:38:00-06:00",
+      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds and\nlarge hail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\nOklahoma and northern Texas.",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-f115ca27bdc3c1ef12850b280011",
+      "title": "Severe Thunderstorm Warning — OK",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "OK",
+      "stateName": "Oklahoma",
+      "location": "Caddo, OK,  Canadian, OK",
+      "lat": 35.05142857142857,
+      "lng": -98.10857142857142,
+      "summary": "Severe Thunderstorm Warning issued December 22 at 5:38PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "details": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nSouthern Canadian County in central Oklahoma...\nGrady County in central Oklahoma...\nEastern Caddo County in southwestern Oklahoma...\nNortheastern Comanche County in southwestern Oklahoma...\n\n* Until 630 PM CST.\n\n* At 538 PM CST, severe thunderstorms were located along a line from\nnear Binger to over Elgin, moving east at 50 mph.\n\nHAZARD...70 mph wind gusts and quarter size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Hail damage to vehicles is expected. Expect",
+      "source": "NWS Norman OK",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:38:00-06:00",
+      "startedAt": "2026-12-22T17:38:00-06:00",
+      "advisoryAction": "Anyone outdoors should move to shelter inside a well-built structure\nand stay away from windows. These storms are capable of producing\nwidespread damaging winds and large hail.\n\nTornadoes can develop quickly from severe thunderstorms. Seek shelter\nimmediately in an interior room on the lowest floor ",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-18340bdde12834f4ef3e3e160021",
+      "title": "Storm Warning — AK",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "Gulf of Alaska Offshore North of 57N and West of 144W",
+      "lat": 61.370716,
+      "lng": -152.404419,
+      "summary": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "details": "Offshore waters forecast for the Gulf of Alaska West of 144W\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...E wind 15 to 25 kt becoming NE 30 to 45 kt after\nmidnight. Seas 14 to 19 ft. Rain.\n.WED...W wind 35 to 50 kt. Seas 16 to 24 ft.\n.WED NIGHT...S wind 15 to 25 kt. Seas 14 to 17 ft.\n.THU...S wind 20 kt. Seas 12 ft.\n.THU NIGHT...SE wind 15 kt. Seas 11 ft.\n.FRI THROUGH SUN...S wind up to 15 kt. Seas 8 to 13 ft.",
+      "source": "NWS Anchorage AK",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T14:34:00-09:00",
+      "startedAt": "2026-12-23T05:00:00-09:00",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-74dc35ebebcaa260b70102ba0012",
+      "title": "Winter Storm Warning — OK",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "OK",
+      "stateName": "Oklahoma",
+      "location": "Harper,  Woods",
+      "lat": 35.565342,
+      "lng": -96.928917,
+      "summary": "Winter Storm Warning issued December 22 at 5:17PM CST until December 23 at 9:00AM CST by NWS Norman OK",
+      "details": "* WHAT...Heavy snow expected. Total snow accumulations between 1 and\n3 inches. Winds gusting as high as 50 mph.\n\n* WHERE...Ellis, Harper, Woods, and Woodward Counties.\n\n* WHEN...Until 9 AM CST Wednesday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Wednesday morning commute. Gusty winds\ncould bring down tree branches. Roads, and especially bridges and\noverpasses, will likely become slick and hazardous. Visibilities\nmay drop below 1/4 mile due to falling and blowing snow.",
+      "source": "NWS Norman OK",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:17:00-06:00",
+      "startedAt": "2026-12-22T18:00:00-06:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Road conditions can be found at\noktraffic.org.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-111f1e9f637f7c00e97c5d680011",
+      "title": "Severe Thunderstorm Warning — TX",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "TX",
+      "stateName": "Texas",
+      "location": "Liberty, TX",
+      "lat": 30.087142857142855,
+      "lng": -94.60857142857142,
+      "summary": "Severe Thunderstorm Warning issued December 22 at 5:14PM CST until December 22 at 6:00PM CST by NWS Houston/Galveston TX",
+      "details": "SVRHGX\n\nThe National Weather Service in Houston/Galveston has issued a\n\n* Severe Thunderstorm Warning for...\nSoutheastern Liberty County in southeastern Texas...\n\n* Until 600 PM CST.\n\n* At 514 PM CST, a severe thunderstorm was located near Ames, or 8\nmiles east of Liberty, moving northeast at 15 mph.\n\nHAZARD...60 mph wind gusts and quarter size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Hail damage to vehicles is expected. Expect wind damage to\nroofs, siding, and trees.\n\n* Locations impacted include...\nAmes, Daisetta and Devers.",
+      "source": "NWS Houston/Galveston TX",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T17:14:00-06:00",
+      "startedAt": "2026-12-22T17:14:00-06:00",
+      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds and large\nhail.\n\nTornadoes can develop quickly from severe thunderstorms. Seek shelter\nimmediately in an interior room on the lowest floor of a well-built\nstructure.\n\nA Tornado Wa",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
       }
     },
     {
@@ -179,78 +369,6 @@
       "advisoryAction": "Move to safe harbor until hazardous weather passes.",
       "metrics": {
         "Certainty": "Likely",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-aff8866c5e55a0bb8a1930db0011",
-      "title": "Severe Thunderstorm Warning — KS",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "KS",
-      "stateName": "Kansas",
-      "location": "Neosho, KS,  Wilson, KS",
-      "lat": 37.51666666666666,
-      "lng": -95.55,
-      "summary": "Severe Thunderstorm Warning issued December 22 at 5:05PM CST until December 22 at 5:45PM CST by NWS Wichita KS",
-      "details": "SVRICT\n\nThe National Weather Service in Wichita has issued a\n\n* Severe Thunderstorm Warning for...\nWestern Neosho County in southeastern Kansas...\nEastern Wilson County in southeastern Kansas...\n\n* Until 545 PM CST.\n\n* At 505 PM CST, a severe thunderstorm was located near Neodesha,\nmoving northeast at 35 mph.\n\nHAZARD...60 mph wind gusts and quarter size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Hail damage to vehicles is expected. Expect wind damage to\nroofs, siding, and trees.\n\n* Locations impacted include...\nChanute, Neodesha, Thayer, Altoona, Earlton",
-      "source": "NWS Wichita KS",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T17:05:00-06:00",
-      "startedAt": "2026-12-22T17:05:00-06:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds and large\nhail.\n\nA Tornado Watch remains in effect until 900 PM CST Tuesday for a\nportion of southeast Kansas.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-ebdf1162a91f2a94b8e920710011",
-      "title": "Severe Thunderstorm Warning — OK",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "OK",
-      "stateName": "Oklahoma",
-      "location": "Blaine, OK,  Caddo, OK",
-      "lat": 35.1125,
-      "lng": -98.76125,
-      "summary": "Severe Thunderstorm Warning issued December 22 at 4:57PM CST until December 22 at 5:45PM CST by NWS Norman OK",
-      "details": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nSouthwestern Canadian County in central Oklahoma...\nWestern Grady County in central Oklahoma...\nSouthwestern Blaine County in northwestern Oklahoma...\nCaddo County in southwestern Oklahoma...\nNorthern Comanche County in southwestern Oklahoma...\nEastern Kiowa County in southwestern Oklahoma...\nSoutheastern Custer County in western Oklahoma...\nWashita County in western Oklahoma...\n\n* Until 545 PM CST.\n\n* At 457 PM CST, severe thunderstorms were located along a",
-      "source": "NWS Norman OK",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T16:57:00-06:00",
-      "startedAt": "2026-12-22T16:57:00-06:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds and\nlarge hail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\ncentral, northwest, southwest, and western Oklahoma.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-06553e60fdd1bdd3f19805f80011",
-      "title": "Severe Thunderstorm Warning — OK",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "OK",
-      "stateName": "Oklahoma",
-      "location": "Comanche, OK,  Cotton, OK",
-      "lat": 34.10111111111111,
-      "lng": -98.76444444444444,
-      "summary": "Severe Thunderstorm Warning issued December 22 at 4:55PM CST until December 22 at 5:45PM CST by NWS Norman OK",
-      "details": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nSouthwestern Comanche County in southwestern Oklahoma...\nWestern Cotton County in southwestern Oklahoma...\nTillman County in southwestern Oklahoma...\nArcher County in northern Texas...\nEastern Baylor County in northern Texas...\nWichita County in northern Texas...\nEastern Wilbarger County in northern Texas...\n\n* Until 545 PM CST.\n\n* At 455 PM CST, severe thunderstorms were located along a line from\n8 miles south of Frederick to 11 miles southeast of Seymour, ",
-      "source": "NWS Norman OK",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T16:55:00-06:00",
-      "startedAt": "2026-12-22T16:55:00-06:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds and\nlarge hail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\nsouthwest Oklahoma and northern Texas.",
-      "metrics": {
-        "Certainty": "Observed",
         "Urgency": "Immediate",
         "Severity": "Severe"
       }
@@ -324,30 +442,6 @@
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-9bdd9076c947b3cb5552ffe90011",
-      "title": "Special Marine Warning — MS",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "MS",
-      "stateName": "Mississippi",
-      "location": "Coastal waters from Pensacola FL to Pascagoula MS out 20 NM,  Waters from Pensacola FL to Pascagoula MS from 20 to 60 NM",
-      "lat": 29.978333333333328,
-      "lng": -88.21166666666666,
-      "summary": "Special Marine Warning issued December 22 at 4:12PM CST until December 22 at 5:45PM CST by NWS Mobile AL",
-      "details": "SMWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Special Marine Warning for...\nCoastal waters from Pensacola FL to Pascagoula MS out 20 NM...\nWaters from Pensacola FL to Pascagoula MS from 20 to 60 NM...\n\n* Until 545 PM CST.\n\n* At 412 PM CST, a severe thunderstorm capable of producing\nwaterspouts was located 22 NM southwest of Farewell Buoy, moving\nnortheast at 15 knots.\n\nHAZARD...Waterspouts and wind gusts to 34 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft ",
-      "source": "NWS Mobile AL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T16:12:00-06:00",
-      "startedAt": "2026-12-22T16:12:00-06:00",
-      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nBoaters should seek safe harbor immediately until this storm passes.\nWind gusts 34 knots or greater, high waves, dangerous lightning, and\nheavy rain are possible with this storm.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easil",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Immediate",
         "Severity": "Severe"
       }
     },
@@ -544,30 +638,6 @@
       }
     },
     {
-      "id": "nws-d2d61567dea6c84067fd1d110061",
-      "title": "Winter Storm Watch — ID",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "ID",
-      "stateName": "Idaho",
-      "location": "Northern Panhandle,  Northeast Mountains",
-      "lat": 44.240459,
-      "lng": -114.478828,
-      "summary": "Winter Storm Watch issued December 22 at 12:28PM PST until December 25 at 4:00AM PST by NWS Spokane WA",
-      "details": "* WHAT...Heavy snow possible. Total snow accumulations between 4 and\n8 inches in the valleys.  6 to 12 inches in the mountains.\n\n* WHERE...Springdale-Hunters Road, Newport, Ione, Sandpoint,\nColville, Athol, Schweitzer Mountain Road, Flowery Trail Road,\nKettle Falls, Metaline Falls, Clark Fork, Orin-Rice Road, Priest\nRiver, Metaline, Northport, Eastport, Deer Park, Bonners Ferry,\nChewelah, Fruitland, and Tiger.\n\n* WHEN...From Wednesday evening through late Thursday night.\n\n* IMPACTS...Travel could be very difficult. Winter travel conditions\nexpected to im",
-      "source": "NWS Spokane WA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T12:28:00-08:00",
-      "startedAt": "2026-12-23T22:00:00-08:00",
-      "advisoryAction": "Monitor the latest forecasts for updates on this situation.\n\nPersons should delay all travel if possible. If travel is absolutely\nnecessary, drive with extreme caution and be prepared for winter\ntravel conditions. Allow extra time to reach your destination. Avoid\nsudden braking or acceleration, and ",
-      "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-d2d61567dea6c84067fd1d110051",
       "title": "Winter Storm Watch — WA",
       "category": "weather",
@@ -592,22 +662,46 @@
       }
     },
     {
-      "id": "nws-ccf27c8fc06cf9500a5219e20031",
+      "id": "nws-d2d61567dea6c84067fd1d110061",
+      "title": "Winter Storm Watch — ID",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "ID",
+      "stateName": "Idaho",
+      "location": "Northern Panhandle,  Northeast Mountains",
+      "lat": 44.240459,
+      "lng": -114.478828,
+      "summary": "Winter Storm Watch issued December 22 at 12:28PM PST until December 25 at 4:00AM PST by NWS Spokane WA",
+      "details": "* WHAT...Heavy snow possible. Total snow accumulations between 4 and\n8 inches in the valleys.  6 to 12 inches in the mountains.\n\n* WHERE...Springdale-Hunters Road, Newport, Ione, Sandpoint,\nColville, Athol, Schweitzer Mountain Road, Flowery Trail Road,\nKettle Falls, Metaline Falls, Clark Fork, Orin-Rice Road, Priest\nRiver, Metaline, Northport, Eastport, Deer Park, Bonners Ferry,\nChewelah, Fruitland, and Tiger.\n\n* WHEN...From Wednesday evening through late Thursday night.\n\n* IMPACTS...Travel could be very difficult. Winter travel conditions\nexpected to im",
+      "source": "NWS Spokane WA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-22T12:28:00-08:00",
+      "startedAt": "2026-12-23T22:00:00-08:00",
+      "advisoryAction": "Monitor the latest forecasts for updates on this situation.\n\nPersons should delay all travel if possible. If travel is absolutely\nnecessary, drive with extreme caution and be prepared for winter\ntravel conditions. Allow extra time to reach your destination. Avoid\nsudden braking or acceleration, and ",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-ccf27c8fc06cf9500a5219e20042",
       "title": "Winter Storm Warning — IA",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "IA",
       "stateName": "Iowa",
-      "location": "Audubon,  Guthrie",
+      "location": "Black Hawk,  Tama",
       "lat": 42.011539,
       "lng": -93.210526,
       "summary": "Winter Storm Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
-      "details": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and\n8 inches. Winds gusting as high as 35 mph.\n\n* WHERE...Portions of southwest and west central Iowa.\n\n* WHEN...From 9 PM this evening to 6 AM CST Thursday.\n\n* IMPACTS...Travel could be very difficult. Areas of blowing snow\ncould significantly reduce visibility. The hazardous conditions\nwill impact the Wednesday morning and evening commutes.",
+      "details": "* WHAT...Snow and with a light glaze of ice. Total snow accumulations\nbetween 2 and 5 inches and ice accumulations around a light glaze.\nWinds gusting as high as 35 mph.\n\n* WHERE...Tama and Black Hawk Counties.\n\n* WHEN...From midnight tonight to 6 AM CST Thursday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Wednesday morning and evening commutes.",
       "source": "NWS Des Moines IA",
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-22T14:25:00-06:00",
-      "startedAt": "2026-12-22T21:00:00-06:00",
+      "startedAt": "2026-12-23T00:00:00-06:00",
       "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency.\n\nFor the latest travel conditions, check the Iowa 511 app,\nwww.511ia.org, or dial 511.",
       "metrics": {
         "Certainty": "Likely",
@@ -640,99 +734,333 @@
       }
     },
     {
-      "id": "nws-ccf27c8fc06cf9500a5219e20051",
-      "title": "Winter Storm Warning — IA",
-      "category": "weather",
+      "id": "eonet-EONET_27375",
+      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+      "category": "fires",
       "severity": "high",
       "status": "active",
-      "stateCode": "IA",
-      "stateName": "Iowa",
-      "location": "Butler,  Bremer",
-      "lat": 42.011539,
-      "lng": -93.210526,
-      "summary": "Winter Storm Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
-      "details": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and\n8 inches with localized totals up to 10 inches near the I-35\ncorridor. Winds gusting as high as 35 mph.\n\n* WHERE...Portions of central, northern, and south central Iowa.\n\n* WHEN...From midnight tonight to 6 AM CST Thursday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Wednesday morning and evening commutes.\nVisibilities may drop below 1/4 mile due to falling and blowing\nsnow.",
-      "source": "NWS Des Moines IA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T14:25:00-06:00",
-      "startedAt": "2026-12-23T00:00:00-06:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency.\n\nFor the latest travel conditions, check the Iowa 511 app,\nwww.511ia.org, or dial 511.\n\nPersons should consider delaying all travel. Motorists should use\nextreme caution if travel is absolutely nec",
+      "stateCode": "LA",
+      "stateName": "Louisiana",
+      "location": "Louisiana (31.12°N, 93.79°W)",
+      "lat": 31.12416667,
+      "lng": -93.79166667,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Louisiana.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27375).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510",
+      "updatedAt": "2026-12-19T11:11:00Z",
+      "startedAt": "2026-12-19T11:11:00Z",
       "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "31.12, -93.79"
       }
     },
     {
-      "id": "nws-ccf27c8fc06cf9500a5219e20042",
-      "title": "Winter Storm Warning — IA",
-      "category": "weather",
+      "id": "eonet-EONET_27297",
+      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+      "category": "fires",
       "severity": "high",
       "status": "active",
-      "stateCode": "IA",
-      "stateName": "Iowa",
-      "location": "Black Hawk,  Tama",
-      "lat": 42.011539,
-      "lng": -93.210526,
-      "summary": "Winter Storm Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
-      "details": "* WHAT...Snow and with a light glaze of ice. Total snow accumulations\nbetween 2 and 5 inches and ice accumulations around a light glaze.\nWinds gusting as high as 35 mph.\n\n* WHERE...Tama and Black Hawk Counties.\n\n* WHEN...From midnight tonight to 6 AM CST Thursday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Wednesday morning and evening commutes.",
-      "source": "NWS Des Moines IA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T14:25:00-06:00",
-      "startedAt": "2026-12-23T00:00:00-06:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency.\n\nFor the latest travel conditions, check the Iowa 511 app,\nwww.511ia.org, or dial 511.",
+      "stateCode": "LA",
+      "stateName": "Louisiana",
+      "location": "Louisiana (29.69°N, 93.94°W)",
+      "lat": 29.692123,
+      "lng": -93.939825,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Louisiana.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27297).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061",
+      "updatedAt": "2026-12-15T16:30:00Z",
+      "startedAt": "2026-12-15T16:30:00Z",
       "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "29.69, -93.94"
       }
     },
     {
-      "id": "nws-950a35950d246c1d986fd33f0022",
-      "title": "High Wind Watch — CA",
-      "category": "weather",
+      "id": "eonet-EONET_27298",
+      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+      "category": "fires",
       "severity": "high",
       "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Coastal Del Norte",
-      "lat": 36.116203,
-      "lng": -119.681564,
-      "summary": "High Wind Watch issued December 22 at 12:22PM PST until December 24 at 4:00PM PST by NWS Eureka CA",
-      "details": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low\nas 26 expected. For the High Wind Watch, south winds 15 to 25 mph\nwith gusts up to 55 mph possible.\n\n* WHERE...Del Norte Coast.\n\n* WHEN...For the Cold Weather Advisory, from 11 PM this evening to 9\nAM PST Wednesday. For the High Wind Watch, from late Wednesday\nnight through Thursday afternoon.\n\n* IMPACTS...Very cold temperatures can lead to hypothermia with\nprolonged exposure. Wind gusts will be particularly strong along\nwindward ridges and exposed coastal headlands.\n\n* ADDITIONAL DETAI",
-      "source": "NWS Eureka CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T12:22:00-08:00",
-      "startedAt": "2026-12-24T04:00:00-08:00",
-      "advisoryAction": "Use caution while traveling outside. Wear appropriate clothing, a\nhat, and gloves.\n\nMake frequent checks on older family, friends, and neighbors. Ensure\nportable heaters are used correctly. Do not use generators or grills\ninside.",
+      "stateCode": "TX",
+      "stateName": "Texas",
+      "location": "Texas (28.91°N, 95.57°W)",
+      "lat": 28.91415,
+      "lng": -95.566083,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27298).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011",
+      "updatedAt": "2026-12-15T13:49:00Z",
+      "startedAt": "2026-12-15T13:49:00Z",
       "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "28.91, -95.57"
       }
     },
     {
-      "id": "nws-950a35950d246c1d986fd33f0051",
-      "title": "High Wind Watch — CA",
-      "category": "weather",
+      "id": "eonet-EONET_27299",
+      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+      "category": "fires",
       "severity": "high",
       "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Interior Del Norte",
-      "lat": 36.116203,
-      "lng": -119.681564,
-      "summary": "High Wind Watch issued December 22 at 12:22PM PST until December 24 at 4:00PM PST by NWS Eureka CA",
-      "details": "* WHAT...South winds 15 to 25 mph with gusts up to 65 mph possible on\nhigh ridges.\n\n* WHERE...Interior Del Norte.\n\n* WHEN...From late Wednesday night through Thursday afternoon.\n\n* IMPACTS...Wind gusts will be particularly strong along windward\nridges and exposed coastal headlands.\n\n* ADDITIONAL DETAILS...Winds for Thursday's storm are expected to be\nweaker than the storm last Sunday.",
-      "source": "NWS Eureka CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T12:22:00-08:00",
-      "startedAt": "2026-12-24T04:00:00-08:00",
-      "advisoryAction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+      "stateCode": "TX",
+      "stateName": "Texas",
+      "location": "Texas (28.76°N, 95.82°W)",
+      "lat": 28.761167,
+      "lng": -95.822778,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27299).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020",
+      "updatedAt": "2026-12-15T13:49:00Z",
+      "startedAt": "2026-12-15T13:49:00Z",
       "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "28.76, -95.82"
+      }
+    },
+    {
+      "id": "eonet-EONET_27300",
+      "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "TX",
+      "stateName": "Texas",
+      "location": "Texas (29.10°N, 95.27°W)",
+      "lat": 29.098483,
+      "lng": -95.271117,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27300).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000040",
+      "updatedAt": "2026-12-15T13:48:00Z",
+      "startedAt": "2026-12-15T13:48:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "29.10, -95.27"
+      }
+    },
+    {
+      "id": "eonet-EONET_27140",
+      "title": "Wildfire Marsh 2, Yuma, Arizona",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AZ",
+      "stateName": "Arizona",
+      "location": "Arizona (32.87°N, 114.46°W)",
+      "lat": 32.871133,
+      "lng": -114.455283,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Arizona.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27140).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
+      "updatedAt": "2026-12-11T07:03:00Z",
+      "startedAt": "2026-12-11T07:03:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "32.87, -114.46"
+      }
+    },
+    {
+      "id": "eonet-EONET_27141",
+      "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WA",
+      "stateName": "Washington",
+      "location": "Washington (48.42°N, 117.21°W)",
+      "lat": 48.41652,
+      "lng": -117.206955,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27141).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001073",
+      "updatedAt": "2026-12-10T11:47:00Z",
+      "startedAt": "2026-12-10T11:47:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "48.42, -117.21"
+      }
+    },
+    {
+      "id": "eonet-EONET_27005",
+      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WA",
+      "stateName": "Washington",
+      "location": "Washington (48.81°N, 117.53°W)",
+      "lat": 48.808126,
+      "lng": -117.531232,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27005).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077",
+      "updatedAt": "2026-12-08T12:38:00Z",
+      "startedAt": "2026-12-08T12:38:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "48.81, -117.53"
+      }
+    },
+    {
+      "id": "eonet-EONET_27142",
+      "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CO",
+      "stateName": "Colorado",
+      "location": "Colorado (37.51°N, 106.60°W)",
+      "lat": 37.509806,
+      "lng": -106.603477,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27142).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001966",
+      "updatedAt": "2026-12-08T11:07:00Z",
+      "startedAt": "2026-12-08T11:07:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "37.51, -106.60"
+      }
+    },
+    {
+      "id": "eonet-EONET_27006",
+      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "TX",
+      "stateName": "Texas",
+      "location": "Texas (29.15°N, 95.26°W)",
+      "lat": 29.15425,
+      "lng": -95.2637,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27006).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444",
+      "updatedAt": "2026-12-07T09:39:00Z",
+      "startedAt": "2026-12-07T09:39:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "29.15, -95.26"
+      }
+    },
+    {
+      "id": "eonet-EONET_27295",
+      "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "ID",
+      "stateName": "Idaho",
+      "location": "Idaho (44.14°N, 116.19°W)",
+      "lat": 44.140261,
+      "lng": -116.191438,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Idaho.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27295).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366",
+      "updatedAt": "2026-12-07T09:36:00Z",
+      "startedAt": "2026-12-07T09:36:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "44.14, -116.19"
+      }
+    },
+    {
+      "id": "eonet-EONET_27008",
+      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WA",
+      "stateName": "Washington",
+      "location": "Washington (48.45°N, 117.21°W)",
+      "lat": 48.44989,
+      "lng": -117.212877,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27008).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072",
+      "updatedAt": "2026-12-03T12:56:00Z",
+      "startedAt": "2026-12-03T12:56:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "48.45, -117.21"
+      }
+    },
+    {
+      "id": "eonet-EONET_27009",
+      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "KY",
+      "stateName": "Kentucky",
+      "location": "Kentucky (37.09°N, 83.51°W)",
+      "lat": 37.0913,
+      "lng": -83.505467,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Kentucky.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27009).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340",
+      "updatedAt": "2026-12-02T16:21:00Z",
+      "startedAt": "2026-12-02T16:21:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "37.09, -83.51"
+      }
+    },
+    {
+      "id": "eonet-EONET_26866",
+      "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AL",
+      "stateName": "Alabama",
+      "location": "Alabama (31.03°N, 86.75°W)",
+      "lat": 31.0263,
+      "lng": -86.753737,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Alabama.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26866).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000541",
+      "updatedAt": "2026-12-02T08:15:00Z",
+      "startedAt": "2026-12-02T08:15:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "31.03, -86.75"
+      }
+    },
+    {
+      "id": "eonet-EONET_26865",
+      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "category": "fires",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "OR",
+      "stateName": "Oregon",
+      "location": "Oregon (42.94°N, 118.71°W)",
+      "lat": 42.936235,
+      "lng": -118.710841,
+      "summary": "NASA EONET satellite-confirmed open wildfire in Oregon.",
+      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_26865).",
+      "source": "NASA EONET / NIFC",
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761",
+      "updatedAt": "2026-12-01T10:16:00Z",
+      "startedAt": "2026-12-01T10:16:00Z",
+      "metrics": {
+        "Detection": "Satellite / NIFC",
+        "Coordinates": "42.94, -118.71"
       }
     },
     {
@@ -750,13 +1078,36 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for George Bush Intercontinental (IAH): Arrival/departure delays reported · WX:Thunderstorms.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-22T23:14:10.764Z",
-      "startedAt": "2026-12-22T23:14:10.764Z",
+      "updatedAt": "2026-12-22T23:52:39.941Z",
+      "startedAt": "2026-12-22T23:52:39.941Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "IAH",
         "Status": "DELAYS",
         "Avg Delay": "31 min"
+      }
+    },
+    {
+      "id": "usgs-eq-nc75482216",
+      "title": "M3.8 Earthquake — 3 km NE of San Ramon, CA",
+      "category": "seismic",
+      "severity": "elevated",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "3 km NE of San Ramon, CA",
+      "lat": 37.7931671142578,
+      "lng": -121.953330993652,
+      "summary": "Magnitude 3.8 earthquake detected at 9.1 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482216",
+      "updatedAt": "2026-12-22T23:52:25.115Z",
+      "startedAt": "2026-12-22T23:23:33.440Z",
+      "metrics": {
+        "Magnitude": "M3.8",
+        "Depth": "9.1 km",
+        "Status": "reviewed"
       }
     },
     {
@@ -806,6 +1157,52 @@
       }
     },
     {
+      "id": "usgs-eq-nc75482091",
+      "title": "M2.6 Earthquake — 3 km NE of San Ramon, CA",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "3 km NE of San Ramon, CA",
+      "lat": 37.7958335876465,
+      "lng": -121.949333190918,
+      "summary": "Magnitude 2.6 earthquake detected at 7.7 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482091",
+      "updatedAt": "2026-12-22T23:42:26.576Z",
+      "startedAt": "2026-12-22T19:56:35.810Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "7.7 km",
+        "Status": "automatic"
+      }
+    },
+    {
+      "id": "usgs-eq-av94561343",
+      "title": "M2.6 Earthquake — 39 km W of Nikolski, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "39 km W of Nikolski, Alaska",
+      "lat": 52.9151666666667,
+      "lng": -169.446333333333,
+      "summary": "Magnitude 2.6 earthquake detected at -0.5 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/av94561343",
+      "updatedAt": "2026-12-22T23:20:50.100Z",
+      "startedAt": "2026-12-22T08:43:49.400Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "-0.5 km",
+        "Status": "reviewed"
+      }
+    },
+    {
       "id": "usgs-eq-ci41593248",
       "title": "M3.0 Earthquake — 3 km SE of Ontario, CA",
       "category": "seismic",
@@ -826,29 +1223,6 @@
         "Magnitude": "M3.0",
         "Depth": "3.6 km",
         "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-nc75482091",
-      "title": "M2.6 Earthquake — 3 km NE of San Ramon, CA",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "3 km NE of San Ramon, CA",
-      "lat": 37.7958335876465,
-      "lng": -121.949333190918,
-      "summary": "Magnitude 2.6 earthquake detected at 7.7 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482091",
-      "updatedAt": "2026-12-22T22:18:29.967Z",
-      "startedAt": "2026-12-22T19:56:35.810Z",
-      "metrics": {
-        "Magnitude": "M2.6",
-        "Depth": "7.7 km",
-        "Status": "automatic"
       }
     },
     {
@@ -977,10 +1351,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 697,
+      "latencyMs": 1119,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-22T23:14:10.815Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.980Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -995,10 +1369,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 653,
+      "latencyMs": 1025,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-22T23:14:10.816Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.980Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1013,10 +1387,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 664,
+      "latencyMs": 1052,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.816Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.981Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1031,12 +1405,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 733,
+      "latencyMs": 1134,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.817Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.981Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1073,12 +1447,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 859,
+      "latencyMs": 1351,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.817Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.981Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1093,12 +1467,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 940,
+      "latencyMs": 1297,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.818Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.982Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1113,10 +1487,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 888,
+      "latencyMs": 1427,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.819Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.982Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1132,10 +1506,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1099,
+      "latencyMs": 1454,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.819Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.983Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1150,10 +1524,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 964,
+      "latencyMs": 1385,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.821Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.984Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1169,10 +1543,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1024,
+      "latencyMs": 1494,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.822Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.984Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1188,10 +1562,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1094,
+      "latencyMs": 1484,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.822Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.985Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1231,10 +1605,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1218,
+      "latencyMs": 1559,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-22T23:14:10.823Z",
+      "lastCheckedAt": "2026-12-22T23:52:39.985Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1249,10 +1623,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 286,
+      "latencyMs": 392,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-22T23:14:12.042Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.548Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1269,12 +1643,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 899,
+      "latencyMs": 756,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.043Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.548Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1291,10 +1665,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 430,
+      "latencyMs": 354,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.044Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.549Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1310,12 +1684,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 332,
+      "latencyMs": 432,
       "activeIncidentTitle": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "activeIncidentStartedAt": "2026-12-19T11:31:24Z",
       "statusNote": "Partial System Outage — Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.044Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.549Z",
       "reachable": true,
       "severityScore": 100,
       "severityTier": "critical",
@@ -1331,10 +1705,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 432,
+      "latencyMs": 428,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-22T23:14:12.045Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.550Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1350,10 +1724,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 603,
+      "latencyMs": 627,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-22T23:14:12.045Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.550Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1369,10 +1743,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 495,
+      "latencyMs": 558,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.046Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.550Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1388,10 +1762,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 544,
+      "latencyMs": 744,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.046Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.551Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1406,10 +1780,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 477,
+      "latencyMs": 434,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.047Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.551Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1424,10 +1798,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 766,
+      "latencyMs": 676,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.048Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.552Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1443,10 +1817,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 703,
+      "latencyMs": 734,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.048Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.552Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1461,12 +1835,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 868,
+      "latencyMs": 768,
       "activeIncidentTitle": "Treasury Prime Production APIs Unavailable",
       "activeIncidentStartedAt": "2026-12-21T19:46:03.540Z",
       "statusNote": "All Systems Operational — Treasury Prime Production APIs Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.049Z",
+      "lastCheckedAt": "2026-12-22T23:52:41.553Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1499,10 +1873,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 327,
+      "latencyMs": 291,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-22T23:14:12.943Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.321Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1539,10 +1913,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 346,
+      "latencyMs": 294,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.944Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.322Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1557,10 +1931,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 307,
+      "latencyMs": 388,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.945Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.322Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1575,10 +1949,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 446,
+      "latencyMs": 404,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-22T23:14:12.946Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.323Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1593,12 +1967,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 365,
+      "latencyMs": 416,
       "activeIncidentTitle": "Multiple Services Disruption",
       "activeIncidentStartedAt": "2026-12-10T00:52:31Z",
       "statusNote": "Partial System Degradation — Multiple Services Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.946Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.323Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1632,10 +2006,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 416,
+      "latencyMs": 469,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.947Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.324Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1651,12 +2025,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 531,
+      "latencyMs": 536,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.947Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.324Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1692,10 +2066,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 661,
+      "latencyMs": 566,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.948Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.324Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1711,10 +2085,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 635,
+      "latencyMs": 596,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.948Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.325Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1729,10 +2103,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 627,
+      "latencyMs": 606,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.949Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.325Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1748,10 +2122,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 656,
+      "latencyMs": 739,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.949Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.325Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1766,10 +2140,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 726,
+      "latencyMs": 739,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-22T23:14:12.950Z",
+      "lastCheckedAt": "2026-12-22T23:52:42.326Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1785,10 +2159,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 185,
+      "latencyMs": 210,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-22T23:14:13.676Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.065Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1804,12 +2178,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 224,
+      "latencyMs": 299,
       "activeIncidentTitle": "Gala Games (GALA) Funding Delays",
       "activeIncidentStartedAt": "2026-12-18T21:38:35.683Z",
       "statusNote": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-22T23:14:13.677Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.066Z",
       "reachable": true,
       "severityScore": 76,
       "severityTier": "high",
@@ -1844,12 +2218,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 328,
+      "latencyMs": 308,
       "activeIncidentTitle": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "activeIncidentStartedAt": "2026-12-14T07:34:11.907-08:00",
       "statusNote": "Partially Degraded Service — Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-22T23:14:13.678Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.067Z",
       "reachable": true,
       "severityScore": 72,
       "severityTier": "high",
@@ -1892,12 +2266,12 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 348,
+      "latencyMs": 367,
       "activeIncidentTitle": "Bandwidth Build Incident",
       "activeIncidentStartedAt": "2026-12-22T14:36:34.058-05:00",
       "statusNote": "Partially Degraded Service — Bandwidth Build Incident",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-22T23:14:13.679Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.067Z",
       "reachable": true,
       "severityScore": 62,
       "severityTier": "high",
@@ -1933,10 +2307,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 397,
+      "latencyMs": 374,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-22T23:14:13.679Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.068Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1974,10 +2348,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 402,
+      "latencyMs": 494,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-22T23:14:13.680Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.068Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1993,10 +2367,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 514,
+      "latencyMs": 551,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-22T23:14:13.680Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.068Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2012,10 +2386,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 670,
+      "latencyMs": 788,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-22T23:14:13.680Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.069Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2031,10 +2405,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 690,
+      "latencyMs": 945,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-22T23:14:13.681Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.069Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2069,10 +2443,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 558,
+      "latencyMs": 598,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-22T23:14:13.681Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.070Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2087,10 +2461,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 625,
+      "latencyMs": 726,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-22T23:14:13.682Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.070Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2105,10 +2479,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 565,
+      "latencyMs": 595,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-22T23:14:13.682Z",
+      "lastCheckedAt": "2026-12-22T23:52:43.070Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2141,10 +2515,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 409,
+      "latencyMs": 313,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.372Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.015Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2160,10 +2534,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 388,
+      "latencyMs": 325,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-22T23:14:14.373Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.016Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2178,12 +2552,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 478,
+      "latencyMs": 519,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.374Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.017Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2198,10 +2572,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 508,
+      "latencyMs": 494,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.375Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.018Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2217,10 +2591,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 551,
+      "latencyMs": 595,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.375Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.018Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2257,10 +2631,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 483,
+      "latencyMs": 415,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.376Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.019Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2277,10 +2651,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 797,
+      "latencyMs": 763,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.376Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.019Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2315,10 +2689,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 681,
+      "latencyMs": 566,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.377Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.020Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2334,10 +2708,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 636,
+      "latencyMs": 552,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.377Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.020Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2353,10 +2727,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 643,
+      "latencyMs": 582,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-22T23:14:14.377Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.020Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2389,10 +2763,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 600,
+      "latencyMs": 635,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-22T23:14:14.378Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.021Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2409,10 +2783,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 747,
+      "latencyMs": 679,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-22T23:14:14.378Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.021Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2427,10 +2801,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 216,
+      "latencyMs": 265,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.174Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.783Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2447,10 +2821,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 169,
+      "latencyMs": 93,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-22T23:14:15.175Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.784Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2465,10 +2839,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 78,
+      "latencyMs": 96,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-22T23:14:15.175Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.784Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2486,7 +2860,7 @@
       "latencyMs": 175,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.176Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.785Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2502,10 +2876,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 376,
+      "latencyMs": 377,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.177Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.785Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2521,10 +2895,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 499,
+      "latencyMs": 485,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.177Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.785Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2540,10 +2914,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 614,
+      "latencyMs": 534,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.178Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.786Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2558,10 +2932,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 772,
+      "latencyMs": 706,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-22T23:14:15.178Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.786Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2577,10 +2951,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 589,
+      "latencyMs": 638,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.179Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.787Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2596,10 +2970,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 659,
+      "latencyMs": 701,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.179Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.787Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2615,10 +2989,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 611,
+      "latencyMs": 617,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-22T23:14:15.179Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.787Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2633,10 +3007,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 614,
+      "latencyMs": 627,
       "statusNote": "Partially Degraded Service",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.180Z",
+      "lastCheckedAt": "2026-12-22T23:52:44.788Z",
       "reachable": true,
       "severityScore": 50,
       "severityTier": "elevated",
@@ -2668,12 +3042,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 231,
+      "latencyMs": 319,
       "activeIncidentTitle": "Confluence imports into Notion not working",
       "activeIncidentStartedAt": "2026-12-22T14:45:28Z",
       "statusNote": "Partial System Degradation — Confluence imports into Notion not working",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.950Z",
+      "lastCheckedAt": "2026-12-22T23:52:45.492Z",
       "reachable": true,
       "severityScore": 65,
       "severityTier": "high",
@@ -2712,10 +3086,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 416,
+      "latencyMs": 366,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.951Z",
+      "lastCheckedAt": "2026-12-22T23:52:45.493Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2732,10 +3106,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 293,
+      "latencyMs": 382,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.952Z",
+      "lastCheckedAt": "2026-12-22T23:52:45.494Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2751,10 +3125,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 462,
+      "latencyMs": 397,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.952Z",
+      "lastCheckedAt": "2026-12-22T23:52:45.494Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2770,10 +3144,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 546,
+      "latencyMs": 424,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-22T23:14:15.953Z",
+      "lastCheckedAt": "2026-12-22T23:52:45.495Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2893,7 +3267,7 @@
         }
       ],
       "updatedAt": "2026-12-22T22:35:14.023Z",
-      "severityScore": 63,
+      "severityScore": 66,
       "severityTier": "high",
       "latestWordingDiff": {
         "id": "diff-svc-note-dropbox-1797981250713",
@@ -3047,7 +3421,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3143,7 +3517,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 67,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3406,7 +3780,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 60,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3457,7 +3831,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 60,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -4028,7 +4402,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4351,7 +4725,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4848,7 +5222,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -5209,7 +5583,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -5700,7 +6074,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6251,7 +6625,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7405,7 +7779,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8025,7 +8399,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 51,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -8139,7 +8513,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8172,7 +8546,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8278,7 +8652,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8306,7 +8680,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8352,7 +8726,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8472,7 +8846,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8505,7 +8879,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8594,7 +8968,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 41,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8622,7 +8996,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8650,7 +9024,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8678,7 +9052,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8706,7 +9080,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8734,7 +9108,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8767,7 +9141,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8800,7 +9174,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8828,7 +9202,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8863,7 +9237,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8891,7 +9265,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8919,7 +9293,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8947,7 +9321,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8975,7 +9349,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9003,7 +9377,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9037,7 +9411,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-22T23:14:10.713Z",
+      "updatedAt": "2026-12-22T23:52:39.902Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -10788,11 +11162,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 53227,
-      "capacityMw": 74397,
+      "demandMw": 54225,
+      "capacityMw": 71498,
       "forecastMw": null,
-      "reserveMarginPct": 28.5,
-      "observedAt": "2026-12-22 17:10:00-0600"
+      "reserveMarginPct": 24.2,
+      "observedAt": "2026-12-22 17:50:00-0600"
     },
     {
       "id": "caiso",
@@ -10808,11 +11182,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 21710,
+      "demandMw": 23634,
       "capacityMw": null,
-      "forecastMw": 21047,
+      "forecastMw": 23289,
       "reserveMarginPct": null,
-      "observedAt": "Today 15:00 PT"
+      "observedAt": "Today 15:40 PT"
     },
     {
       "id": "nyiso",
@@ -10827,11 +11201,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 19921,
+      "demandMw": 19732,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/22/2026 18:00:00 ET"
+      "observedAt": "12/22/2026 18:35:00 ET"
     },
     {
       "id": "spp",
@@ -10855,12 +11229,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 34545,
+      "demandMw": 35368,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 22,996 MW · Gas 4,811 MW · Coal 3,138 MW · Nuclear 2,037 MW",
-      "observedAt": "2026-12-22T23:10:00Z"
+      "fuelSummary": "Wind 24,462 MW · Gas 4,666 MW · Coal 2,974 MW · Nuclear 2,037 MW",
+      "observedAt": "2026-12-22T23:50:00Z"
     },
     {
       "id": "pjm",
@@ -10998,7 +11372,7 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 8170,
+      "dischargeCfs": 8210,
       "gageHeightFt": 8.07,
       "observedAt": "2026-12-22T23:00:00+00:00",
       "reachable": true
@@ -11012,9 +11386,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 1360,
-      "gageHeightFt": 104.94,
-      "observedAt": "2026-12-22T22:15:00+00:00",
+      "dischargeCfs": 1980,
+      "gageHeightFt": 105.24,
+      "observedAt": "2026-12-22T23:15:00+00:00",
       "reachable": true
     },
     {
@@ -11054,9 +11428,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 108000,
-      "gageHeightFt": 75.29,
-      "observedAt": "2026-12-22T22:15:00+00:00",
+      "dischargeCfs": 103000,
+      "gageHeightFt": 75.12,
+      "observedAt": "2026-12-22T23:15:00+00:00",
       "reachable": true
     },
     {
@@ -11069,8 +11443,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 129000,
-      "gageHeightFt": 3.07,
-      "observedAt": "2026-12-22T23:00:00+00:00",
+      "gageHeightFt": 3.09,
+      "observedAt": "2026-12-22T23:30:00+00:00",
       "reachable": true
     },
     {
@@ -11082,9 +11456,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 14000,
+      "dischargeCfs": 14700,
       "gageHeightFt": 16.91,
-      "observedAt": "2026-12-22T22:15:00+00:00",
+      "observedAt": "2026-12-22T23:15:00+00:00",
       "reachable": true
     },
     {
@@ -11097,8 +11471,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.62,
-      "observedAt": "2026-12-22T23:00:00+00:00",
+      "gageHeightFt": 14.75,
+      "observedAt": "2026-12-22T23:45:00+00:00",
       "reachable": true
     }
   ],
@@ -11115,7 +11489,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "DFW",
@@ -11129,7 +11503,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "DEN",
@@ -11143,7 +11517,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "ORD",
@@ -11157,7 +11531,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "LAX",
@@ -11171,7 +11545,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "JFK",
@@ -11185,7 +11559,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "EWR",
@@ -11199,7 +11573,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "LGA",
@@ -11213,7 +11587,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "SFO",
@@ -11227,7 +11601,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "SEA",
@@ -11241,7 +11615,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "MIA",
@@ -11255,7 +11629,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "PHX",
@@ -11269,7 +11643,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "BOS",
@@ -11283,7 +11657,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "DCA",
@@ -11297,7 +11671,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "IAH",
@@ -11311,7 +11685,7 @@
       "avgDelayMinutes": 31,
       "reason": "WX:Thunderstorms",
       "runwayNotes": "Arrival/departure delays reported · WX:Thunderstorms",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "LAS",
@@ -11325,7 +11699,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "MSP",
@@ -11339,7 +11713,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     },
     {
       "code": "DTW",
@@ -11353,10 +11727,150 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-22T23:14:10.764Z"
+      "updatedAt": "2026-12-22T23:52:39.941Z"
     }
   ],
   "easBroadcasts": [
+    {
+      "id": "eas-nws-nws-e6f436ec734dc02cc52d26670011",
+      "eventCode": "SVR",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:51PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "originator": "NWS Norman OK",
+      "severity": "high",
+      "stateCode": "OK",
+      "areaDesc": "Alfalfa, OK,  Blaine, OK",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:51:00-06:00",
+      "expiresAt": "2026-12-22T18:30:00-06:00",
+      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\ncentral, northern, and northwest Oklahoma.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-148778b4b3b7fcdcd1cbd71b0011",
+      "eventCode": "SVR",
+      "headline": "Severe Thunderstorm Watch issued December 22 at 5:44PM CST until December 23 at 12:00AM CST by NWS Kansas City/Pleasant Hill MO",
+      "originator": "NWS Kansas City/Pleasant Hill MO",
+      "severity": "high",
+      "stateCode": "KS",
+      "areaDesc": "Linn, KS,  Miami, KS",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:44:00-06:00",
+      "expiresAt": "2026-12-23T00:00:00-06:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-15ba110b1ed49971ff07df7d0011",
+      "eventCode": "TOR",
+      "headline": "Tornado Warning issued December 22 at 5:42PM CST until December 22 at 6:15PM CST by NWS Norman OK",
+      "originator": "NWS Norman OK",
+      "severity": "critical",
+      "stateCode": "OK",
+      "areaDesc": "Caddo, OK,  Grady, OK",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:42:00-06:00",
+      "expiresAt": "2026-12-22T18:15:00-06:00",
+      "instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-8bde93234798e037d57fb2820011",
+      "eventCode": "SVR",
+      "headline": "Severe Thunderstorm Watch issued December 22 at 5:41PM CST until December 23 at 12:00AM CST by NWS Springfield MO",
+      "originator": "NWS Springfield MO",
+      "severity": "high",
+      "stateCode": "KS",
+      "areaDesc": "Bourbon, KS,  Cherokee, KS",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:41:00-06:00",
+      "expiresAt": "2026-12-23T00:00:00-06:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-2b8e994a3262c2765c907ffb0011",
+      "eventCode": "SVR",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:40PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "originator": "NWS Norman OK",
+      "severity": "high",
+      "stateCode": "OK",
+      "areaDesc": "Blaine, OK,  Caddo, OK",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:40:00-06:00",
+      "expiresAt": "2026-12-22T18:30:00-06:00",
+      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds and large\nhail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\ncentral, northwest, southwest, and western Oklahoma.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-aaf980acbe5efbe1f6becfc80011",
+      "eventCode": "SVR",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:38PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "originator": "NWS Norman OK",
+      "severity": "high",
+      "stateCode": "OK",
+      "areaDesc": "Comanche, OK,  Cotton, OK",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:38:00-06:00",
+      "expiresAt": "2026-12-22T18:30:00-06:00",
+      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds and\nlarge hail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\nOklahoma and northern Texas.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-f115ca27bdc3c1ef12850b280011",
+      "eventCode": "SVR",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:38PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "originator": "NWS Norman OK",
+      "severity": "high",
+      "stateCode": "OK",
+      "areaDesc": "Caddo, OK,  Canadian, OK",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:38:00-06:00",
+      "expiresAt": "2026-12-22T18:30:00-06:00",
+      "instruction": "Anyone outdoors should move to shelter inside a well-built structure\nand stay away from windows. These storms are capable of producing\nwidespread damaging winds and large hail.\n\nTornadoes can develop quickly from severe thunderstorms. Seek shelter\nimmediately ",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-18340bdde12834f4ef3e3e160021",
+      "eventCode": "SVR",
+      "headline": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "originator": "NWS Anchorage AK",
+      "severity": "high",
+      "stateCode": "AK",
+      "areaDesc": "Gulf of Alaska Offshore North of 57N and West of 144W",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T14:34:00-09:00",
+      "expiresAt": "2026-12-23T05:15:00-09:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-74dc35ebebcaa260b70102ba0012",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 22 at 5:17PM CST until December 23 at 9:00AM CST by NWS Norman OK",
+      "originator": "NWS Norman OK",
+      "severity": "high",
+      "stateCode": "OK",
+      "areaDesc": "Harper,  Woods",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:17:00-06:00",
+      "expiresAt": "2026-12-23T07:30:00-06:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Road conditions can be found at\noktraffic.org.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-111f1e9f637f7c00e97c5d680011",
+      "eventCode": "SVR",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:14PM CST until December 22 at 6:00PM CST by NWS Houston/Galveston TX",
+      "originator": "NWS Houston/Galveston TX",
+      "severity": "high",
+      "stateCode": "TX",
+      "areaDesc": "Liberty, TX",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-22T17:14:00-06:00",
+      "expiresAt": "2026-12-22T18:00:00-06:00",
+      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds and large\nhail.\n\nTornadoes can develop quickly from severe thunderstorms. Seek shelter\nimmediately in an interior room on the lowest floor ",
+      "sourceUrl": "http://www.weather.gov"
+    },
     {
       "id": "eas-nws-nws-2908e5cce64b6ff63b59dbd00011",
       "eventCode": "SVR",
@@ -11369,48 +11883,6 @@
       "issuedAt": "2026-12-22T17:08:00-06:00",
       "expiresAt": "2026-12-22T18:15:00-06:00",
       "instruction": "Move to safe harbor until hazardous weather passes.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-aff8866c5e55a0bb8a1930db0011",
-      "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued December 22 at 5:05PM CST until December 22 at 5:45PM CST by NWS Wichita KS",
-      "originator": "NWS Wichita KS",
-      "severity": "high",
-      "stateCode": "KS",
-      "areaDesc": "Neosho, KS,  Wilson, KS",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T17:05:00-06:00",
-      "expiresAt": "2026-12-22T17:45:00-06:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds and large\nhail.\n\nA Tornado Watch remains in effect until 900 PM CST Tuesday for a\nportion of southeast Kansas.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-ebdf1162a91f2a94b8e920710011",
-      "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued December 22 at 4:57PM CST until December 22 at 5:45PM CST by NWS Norman OK",
-      "originator": "NWS Norman OK",
-      "severity": "high",
-      "stateCode": "OK",
-      "areaDesc": "Blaine, OK,  Caddo, OK",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T16:57:00-06:00",
-      "expiresAt": "2026-12-22T17:45:00-06:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds and\nlarge hail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\ncentral, northwest, southwest, and western Oklahoma.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-06553e60fdd1bdd3f19805f80011",
-      "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued December 22 at 4:55PM CST until December 22 at 5:45PM CST by NWS Norman OK",
-      "originator": "NWS Norman OK",
-      "severity": "high",
-      "stateCode": "OK",
-      "areaDesc": "Comanche, OK,  Cotton, OK",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T16:55:00-06:00",
-      "expiresAt": "2026-12-22T17:45:00-06:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds and\nlarge hail.\n\nA Tornado Watch remains in effect until 900 PM CST for portions of\nsouthwest Oklahoma and northern Texas.",
       "sourceUrl": "http://www.weather.gov"
     },
     {
@@ -11454,108 +11926,10 @@
       "expiresAt": "2026-12-23T03:30:00-08:00",
       "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
       "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-9bdd9076c947b3cb5552ffe90011",
-      "eventCode": "SVR",
-      "headline": "Special Marine Warning issued December 22 at 4:12PM CST until December 22 at 5:45PM CST by NWS Mobile AL",
-      "originator": "NWS Mobile AL",
-      "severity": "high",
-      "stateCode": "MS",
-      "areaDesc": "Coastal waters from Pensacola FL to Pascagoula MS out 20 NM,  Waters from Pensacola FL to Pascagoula MS from 20 to 60 NM",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T16:12:00-06:00",
-      "expiresAt": "2026-12-22T17:45:00-06:00",
-      "instruction": "Move to safe harbor until hazardous weather passes.\n\nBoaters should seek safe harbor immediately until this storm passes.\nWind gusts 34 knots or greater, high waves, dangerous lightning, and\nheavy rain are possible with this storm.\n\nThunderstorms can produce s",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-12582ffcb2373b6d3b1a36560011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 22 at 4:45PM EST until December 26 at 12:00PM EST by NWS Greenville-Spartanburg SC",
-      "originator": "NWS Greenville-Spartanburg SC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "Henderson, NC,  Transylvania, NC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T16:45:00-05:00",
-      "expiresAt": "2026-12-23T11:15:00-05:00",
-      "instruction": "Stay tuned to further developments by listening to your local radio,\ntelevision, or NOAA Weather Radio for further information.\n\nFor detailed information including observed and forecast stages,\nflood impacts, flood history, FEMA Flood Hazard Layers, and more,\n",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-d3a16ead6a950465764b39710011",
-      "eventCode": "FFW",
-      "headline": "Flood Watch issued December 22 at 4:26PM EST until December 25 at 1:00AM EST by NWS Binghamton NY",
-      "originator": "NWS Binghamton NY",
-      "severity": "high",
-      "stateCode": "NY",
-      "areaDesc": "Delaware,  Sullivan",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T16:26:00-05:00",
-      "expiresAt": "2026-12-23T00:30:00-05:00",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-41ff109bd135c8cdd1bedeb40011",
-      "eventCode": "SVR",
-      "headline": "High Wind Watch issued December 22 at 1:13PM PST until December 24 at 7:00PM PST by NWS Medford OR",
-      "originator": "NWS Medford OR",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Central Siskiyou County",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T13:13:00-08:00",
-      "expiresAt": "2026-12-23T02:00:00-08:00",
-      "instruction": "Monitor the latest forecasts and warnings for updates.\n\nFasten loose objects or shelter objects in a safe location prior to\nthe onset of winds.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-ae9ae1700fa9c1bc4c7b55d80022",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Watch issued December 22 at 1:03PM PST until December 25 at 4:00AM PST by NWS Medford OR",
-      "originator": "NWS Medford OR",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Western Siskiyou County,  South Central Siskiyou County",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T13:03:00-08:00",
-      "expiresAt": "2026-12-23T02:00:00-08:00",
-      "instruction": "Monitor the latest forecasts for updates on this situation.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-53eb914c5cd6c386f9a7143c0011",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Warning issued December 22 at 11:42AM AKST until December 23 at 9:00AM AKST by NWS Juneau AK",
-      "originator": "NWS Juneau AK",
-      "severity": "high",
-      "stateCode": "AK",
-      "areaDesc": "Haines Borough and Klukwan",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T11:42:00-09:00",
-      "expiresAt": "2026-12-22T20:00:00-09:00",
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road conditions where\navailable call 5 1 1 or visit 5 1 1.alaska.gov.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-53eb914c5cd6c386f9a7143c0021",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Warning issued December 22 at 11:42AM AKST until December 23 at 3:00PM AKST by NWS Juneau AK",
-      "originator": "NWS Juneau AK",
-      "severity": "high",
-      "stateCode": "AK",
-      "areaDesc": "Municipality of Skagway",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-22T11:42:00-09:00",
-      "expiresAt": "2026-12-22T20:00:00-09:00",
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road conditions where\navailable call 5 1 1 or visit 5 1 1.alaska.gov.",
-      "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-22 23:12:00 UTC",
+    "observedAt": "2026-12-22 23:51:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
