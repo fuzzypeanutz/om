@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T12:35:22.039Z",
+  "timestamp": "2026-12-23T13:41:31.984Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -13,7 +13,7 @@
     "secEdgar": true,
     "liveGridsReachable": 4,
     "liveGridsTotal": 4,
-    "servicesReachable": 38,
+    "servicesReachable": 49,
     "servicesTotal": 77
   },
   "incidents": [
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-23T12:35:22.093Z",
-      "startedAt": "2026-12-23T12:35:22.093Z",
+      "updatedAt": "2026-12-23T13:41:32.030Z",
+      "startedAt": "2026-12-23T13:41:32.030Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,13 +56,36 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-23T12:35:22.093Z",
-      "startedAt": "2026-12-23T12:35:22.093Z",
+      "updatedAt": "2026-12-23T13:41:32.030Z",
+      "startedAt": "2026-12-23T13:41:32.030Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
         "Status": "CLOSED",
         "Avg Delay": "Per NOTAM"
+      }
+    },
+    {
+      "id": "nws-5cacb1f84c50f0148107a7410011",
+      "title": "Tornado Watch — MS",
+      "category": "weather",
+      "severity": "critical",
+      "status": "active",
+      "stateCode": "MS",
+      "stateName": "Mississippi",
+      "location": "George, MS,  Greene, MS",
+      "lat": 32.741646,
+      "lng": -89.678696,
+      "summary": "Tornado Watch issued December 23 at 6:36AM CST until December 23 at 1:00PM CST by NWS Mobile AL",
+      "details": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 739 IN\nEFFECT UNTIL 1 PM CST THIS AFTERNOON FOR THE FOLLOWING AREAS\n\nIN MISSISSIPPI THIS WATCH INCLUDES 5 COUNTIES\n\nIN SOUTHEAST MISSISSIPPI\n\nGEORGE                GREENE                PERRY\nSTONE                 WAYNE\n\nTHIS INCLUDES THE CITIES OF BEAUMONT, CLARA, LEAKESVILLE,\nLUCEDALE, MCHENRY, MCLAIN, NEW AUGUSTA, PERKINSTON, RICHTON,\nWAYNESBORO, AND WIGGINS.",
+      "source": "NWS Mobile AL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T06:36:00-06:00",
+      "startedAt": "2026-12-23T06:36:00-06:00",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Extreme"
       }
     },
     {
@@ -112,30 +135,6 @@
       }
     },
     {
-      "id": "nws-cdb290b273dc1e744a90dbe90011",
-      "title": "Tornado Warning — FL",
-      "category": "weather",
-      "severity": "critical",
-      "status": "active",
-      "stateCode": "FL",
-      "stateName": "Florida",
-      "location": "Bay, FL,  Walton, FL",
-      "lat": 30.437500000000007,
-      "lng": -85.9025,
-      "summary": "Tornado Warning issued December 23 at 7:26AM EST until December 23 at 8:00AM EST by NWS Tallahassee FL",
-      "details": "TORTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Tornado Warning for...\nNorthwestern Bay County in the panhandle of Florida...\nSoutheastern Walton County in the panhandle of Florida...\nSouthern Washington County in the panhandle of Florida...\n\n* Until 700 AM CST.\n\n* At 626 AM CST, a severe thunderstorm capable of producing a tornado\nwas located 13 miles northwest of Panama City Beach, moving\nnortheast at 40 mph.\n\nHAZARD...Tornado.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshel",
-      "source": "NWS Tallahassee FL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T07:26:00-05:00",
-      "startedAt": "2026-12-23T07:26:00-05:00",
-      "advisoryAction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.\n\nHeavy rainfall is hiding this tornado. Do not wait to see or hear the\ntor",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Extreme"
-      }
-    },
-    {
       "id": "nws-71a63ff6bb4bb8bdcc8a9f100011",
       "title": "Tornado Watch — AL",
       "category": "weather",
@@ -159,142 +158,234 @@
       }
     },
     {
-      "id": "nws-a4feb3a96a7b2918050d76da0011",
+      "id": "nws-ecdba0bf2a0c3df528f10cd00011",
+      "title": "Flood Warning — AL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AL",
+      "stateName": "Alabama",
+      "location": "Covington, AL,  Escambia, AL",
+      "lat": 30.845714285714283,
+      "lng": -86.77714285714285,
+      "summary": "Flood Warning issued December 23 at 7:21AM CST until December 25 at 9:00AM CST by NWS Mobile AL",
+      "details": "...The National Weather Service in Mobile has issued a Flood Warning\nfor the following river in Alabama...Florida...\n\nBlackwater River Near Baker affecting Santa Rosa, Okaloosa,\nEscambia and Covington Counties.\n\nFor the Blackwater River...including Baker, Upper Blackwater River...\nMinor flooding is forecast.\n\nAdditional information is available at www.weather.gov/mob. Click on\nthe Rivers and Lakes menu for forecasts and observations.\n\nThe next statement will be issued when updates occur.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Blackwater River n",
+      "source": "NWS Mobile AL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T07:21:00-06:00",
+      "startedAt": "2026-12-24T01:48:00-06:00",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-6e4177d6ba67e08d95b9b3950011",
+      "title": "Flood Warning — FL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "location": "Okaloosa, FL,  Santa Rosa, FL",
+      "lat": 30.810000000000002,
+      "lng": -86.97571428571428,
+      "summary": "Flood Warning issued December 23 at 7:19AM CST until December 25 at 4:00AM CST by NWS Mobile AL",
+      "details": "...The National Weather Service in Mobile has issued a Flood Warning\nfor the following river in Florida...\n\nBig Coldwater Creek Near Milton affecting Okaloosa and Santa Rosa\nCounties.\n\nFor the Big Coldwater Creek...including Harold, Milton...Minor\nflooding is forecast.\n\nAdditional information is available at www.weather.gov/mob. Click on\nthe Rivers and Lakes menu for forecasts and observations.\n\nThe next statement will be issued when updates occur.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Big Coldwater Creek near Milton.\n\n* WHEN...From late tonig",
+      "source": "NWS Mobile AL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T07:19:00-06:00",
+      "startedAt": "2026-12-24T00:00:00-06:00",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-b6a8c64e8a04a40ccbe8021c0011",
+      "title": "Flood Warning — AL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AL",
+      "stateName": "Alabama",
+      "location": "Baldwin, AL,  Escambia, FL",
+      "lat": 30.67428571428572,
+      "lng": -87.49285714285715,
+      "summary": "Flood Warning issued December 23 at 7:19AM CST until December 25 at 3:00AM CST by NWS Mobile AL",
+      "details": "...The National Weather Service in Mobile has issued a Flood Warning\nfor the following river in Alabama...Florida...\n\nPerdido River Near Barrineau Park affecting Baldwin and Escambia\nCounties.\n\nFor the Perdido River...including Barrineau Park...Minor flooding is\nforecast.\n\nAdditional information is available at www.weather.gov/mob. Click on\nthe Rivers and Lakes menu for forecasts and observations.\n\nThe next statement will be issued when updates occur.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Perdido River near Barrineau Park.\n\n* WHEN...From this ",
+      "source": "NWS Mobile AL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T07:19:00-06:00",
+      "startedAt": "2026-12-23T15:36:00-06:00",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-4fbb9b1adb33cc00df98837f0011",
+      "title": "Flood Warning — AL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AL",
+      "stateName": "Alabama",
+      "location": "Baldwin, AL",
+      "lat": 30.548000000000002,
+      "lng": -87.80600000000001,
+      "summary": "Flood Warning issued December 23 at 7:18AM CST until December 24 at 4:00PM CST by NWS Mobile AL",
+      "details": "...The National Weather Service in Mobile has issued a Flood Warning\nfor the following river in Alabama...\n\nFish River Near Silverhill affecting Baldwin County.\n\nFor the Fish River...including Silverhill...Moderate flooding is\nforecast.\n\nAdditional information is available at www.weather.gov/mob. Click on\nthe Rivers and Lakes menu for forecasts and observations.\n\nThe next statement will be issued when updates occur.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Fish River near Silverhill.\n\n* WHEN...Until Thursday afternoon.\n\n* IMPACTS...At 13.0 fee",
+      "source": "NWS Mobile AL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T07:18:00-06:00",
+      "startedAt": "2026-12-23T09:00:00-06:00",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-eaa4d48e98e84dcf241a56570011",
+      "title": "Special Marine Warning — LA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "LA",
+      "stateName": "Louisiana",
+      "location": "Vermilion and West Cote Blanche Bays,  Atchafalaya and East Cote Blanche Bays",
+      "lat": 29.668333333333333,
+      "lng": -91.90055555555554,
+      "summary": "Special Marine Warning issued December 23 at 7:14AM CST until December 23 at 8:15AM CST by NWS Lake Charles LA",
+      "details": "SMWLCH\n\nThe National Weather Service in Lake Charles has issued a\n\n* Special Marine Warning for...\nVermilion and West Cote Blanche Bays...\nAtchafalaya and East Cote Blanche Bays...\nCoastal waters from Intracoastal City to Cameron LA out 20 NM...\nCoastal waters from Lower Atchafalaya River to Intracoastal City LA\nout 20 NM...\n\n* Until 815 AM CST.\n\n* At 714 AM CST, strong thunderstorms were located along a line from\n19 NM north of Vermilion Bay to 7 NM north of Vermilion 26, or\nalong a line from 19 NM north of Vermilion Bay to 9 NM southeast of\nWhite Lake,",
+      "source": "NWS Lake Charles LA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T07:14:00-06:00",
+      "startedAt": "2026-12-23T07:14:00-06:00",
+      "advisoryAction": "Move to safe harbor until hazardous weather passes.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-9e82348feb3a06b96548d8290011",
+      "title": "Flash Flood Warning — FL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "location": "Okaloosa, FL,  Santa Rosa, FL",
+      "lat": 30.432727272727274,
+      "lng": -86.50090909090909,
+      "summary": "Flash Flood Warning issued December 23 at 6:57AM CST until December 23 at 12:00PM CST by NWS Mobile AL",
+      "details": "FFWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Flash Flood Warning for...\nSouthern Okaloosa County in northwestern Florida...\nSoutheastern Santa Rosa County in northwestern Florida...\n\n* Until noon CST.\n\n* At 657 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 3 and 5 inches of rain\nhave fallen. The expected rainfall rate is 4 to 5 inches in 1 hour.\nAdditional rainfall amounts of 2 to 3 inches are possible in the\nwarned area. Flash flooding is ongoing or expected to begin\nshortly.\n\nHAZARD",
+      "source": "NWS Mobile AL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T06:57:00-06:00",
+      "startedAt": "2026-12-23T06:57:00-06:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-3f329ae57a1d5e5ca24718e10011",
       "title": "Special Marine Warning — AL",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "AL",
       "stateName": "Alabama",
-      "location": "Pensacola Bay Area including Santa Rosa Sound,  Coastal waters from Okaloosa-Walton County Line to Pensacola FL out 20 NM",
-      "lat": 30.332222222222224,
-      "lng": -86.78222222222223,
-      "summary": "Special Marine Warning issued December 23 at 6:26AM CST until December 23 at 7:15AM CST by NWS Mobile AL",
-      "details": "SMWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Special Marine Warning for...\nPensacola Bay Area including Santa Rosa Sound...\nCoastal waters from Okaloosa-Walton County Line to Pensacola FL out\n20 NM...\n\n* Until 715 AM CST.\n\n* At 626 AM CST, a severe thunderstorm capable of producing\nwaterspouts was located 8 NM north of Oriskany Reef, or 18 NM\nsoutheast of Pensacola Pass, moving east at 30 knots.\n\nHAZARD...Waterspouts and wind gusts to 34 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally",
-      "source": "NWS Mobile AL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T06:26:00-06:00",
-      "startedAt": "2026-12-23T06:26:00-06:00",
-      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nFrequent lightning is occurring with this storm. If caught on the\nopen water stay below deck if possible, keep away from ungrounded\nmetal objects.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create loca",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-4908eb91914dc141be28fca00011",
-      "title": "Special Marine Warning — FL",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "FL",
-      "stateName": "Florida",
-      "location": "Volusia-Brevard County Line to Sebastian Inlet 20-60 nm",
-      "lat": 28.758,
-      "lng": -79.90200000000002,
-      "summary": "Special Marine Warning issued December 23 at 7:26AM EST until December 23 at 8:15AM EST by NWS Melbourne FL",
-      "details": "SMWMLB\n\nThe National Weather Service in Melbourne has issued a\n\n* Special Marine Warning for...\nVolusia-Brevard County Line to Sebastian Inlet 20-60 nm...\n\n* Until 815 AM EST.\n\n* At 726 AM EST, a severe thunderstorm capable of producing\nwaterspouts was located 35 NM east of Playalinda Beach, moving\nnorth at 15 knots.\n\nHAZARD...Waterspouts and wind gusts to nearly 50 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly\nhigher winds and suddenly higher w",
-      "source": "NWS Melbourne FL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T07:26:00-05:00",
-      "startedAt": "2026-12-23T07:26:00-05:00",
-      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.\n\nReport severe weather to the Coast Guard or nearest law enforcement\nagency. They will relay your ",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-82b3d05cf4ee9a44900587140011",
-      "title": "Severe Thunderstorm Warning — LA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "LA",
-      "stateName": "Louisiana",
-      "location": "Concordia, LA,  Adams, MS",
-      "lat": 31.217142857142864,
-      "lng": -91.53333333333335,
-      "summary": "Severe Thunderstorm Warning issued December 23 at 6:18AM CST until December 23 at 7:15AM CST by NWS Jackson MS",
-      "details": "SVRJAN\n\nThe National Weather Service in Jackson has issued a\n\n* Severe Thunderstorm Warning for...\nSouth Central Concordia Parish in northeastern Louisiana...\nSouthern Adams County in southwestern Mississippi...\n\n* Until 715 AM CST.\n\n* At 618 AM CST, a severe thunderstorm was located 19 miles south of\nBlack Hawk, or 50 miles south of Vidalia, moving northeast at 55\nmph.\n\nHAZARD...60 mph wind gusts.\n\nSOURCE...Radar indicated.\n\nIMPACT...Expect damage to roofs, siding, and trees.\n\n* This severe thunderstorm will remain over mainly rural areas of\nSouth Centr",
-      "source": "NWS Jackson MS",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T06:18:00-06:00",
-      "startedAt": "2026-12-23T06:18:00-06:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-7c8e0fcdbde79aafe54ebaf20011",
-      "title": "Severe Thunderstorm Warning — LA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "LA",
-      "stateName": "Louisiana",
-      "location": "East Baton Rouge, LA,  East Feliciana, LA",
-      "lat": 30.99571428571429,
-      "lng": -91.51809523809523,
-      "summary": "Severe Thunderstorm Warning issued December 23 at 6:14AM CST until December 23 at 7:15AM CST by NWS New Orleans LA",
-      "details": "SVRLIX\n\nThe National Weather Service in New Orleans has issued a\n\n* Severe Thunderstorm Warning for...\nNorthwestern East Baton Rouge Parish in southeastern Louisiana...\nEast Feliciana Parish in southeastern Louisiana...\nPointe Coupee Parish in southeastern Louisiana...\nNorth Central West Baton Rouge Parish in southeastern Louisiana...\nWest Feliciana Parish in southeastern Louisiana...\nWestern Amite County in southern Mississippi...\nWilkinson County in southern Mississippi...\n\n* Until 715 AM CST.\n\n* At 614 AM CST, severe thunderstorms were located along a",
-      "source": "NWS New Orleans LA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T06:14:00-06:00",
-      "startedAt": "2026-12-23T06:14:00-06:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nContinuous cloud to ground lightning is occurring with these storms.\nLightning is one of nature's leading killers. Remember, if you can\nhear thunder, you are close enough to ",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-1c714778bb99072d7b1c755e0011",
-      "title": "Severe Thunderstorm Warning — FL",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "FL",
-      "stateName": "Florida",
-      "location": "Bay, FL,  Walton, FL",
-      "lat": 30.401,
-      "lng": -86.1235,
-      "summary": "Severe Thunderstorm Warning issued December 23 at 7:08AM EST until December 23 at 8:15AM EST by NWS Tallahassee FL",
-      "details": "SVRTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Severe Thunderstorm Warning for...\nNorthwestern Bay County in the panhandle of Florida...\nWalton County in the panhandle of Florida...\nSouthwestern Washington County in the panhandle of Florida...\n\n* Until 715 AM CST.\n\n* At 608 AM CST, severe thunderstorms were located along a line from\n11 miles southwest of Vernon to 18 miles southwest of Santa Rosa\nBeach, moving east at 30 mph.\n\nHAZARD...60 mph wind gusts.\n\nSOURCE...Radar indicated.\n\nIMPACT...Expect damage to roofs, siding, and trees.\n",
+      "location": "St. Andrews Bay Waterways,  Coastal waters from Okaloosa-Walton County Line to Mexico Beach out 20 NM",
+      "lat": 30.327999999999996,
+      "lng": -85.93950000000001,
+      "summary": "Special Marine Warning issued December 23 at 7:46AM EST until December 23 at 9:45AM EST by NWS Tallahassee FL",
+      "details": "SMWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Special Marine Warning for...\nSt. Andrews Bay Waterways...\nCoastal waters from Mexico Beach to Okaloosa Walton County Line FL\nout 20 NM...\n\n* Until 845 AM CST.\n\n* At 646 AM CST, severe thunderstorms capable of producing\nwaterspouts were located along a line from 23 NM northeast of\nPanama City Beach to 9 NM southwest of Santa Rosa Beach, moving\neast at 25 knots.\n\nHAZARD...Waterspouts and wind gusts to 40 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and",
       "source": "NWS Tallahassee FL",
       "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T07:08:00-05:00",
-      "startedAt": "2026-12-23T07:08:00-05:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nTornadoes can develop quickly from severe thunderstorms. Seek shelter\nimmediately in an interior room on the lowest floor of a well-built\nstructure.\n\nTorrential rainfall is a",
+      "updatedAt": "2026-12-23T07:46:00-05:00",
+      "startedAt": "2026-12-23T07:46:00-05:00",
+      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nMove to safe harbor immediately as gusty winds and high waves are\nexpected.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
       "metrics": {
-        "Certainty": "Observed",
+        "Certainty": "Likely",
         "Urgency": "Immediate",
         "Severity": "Severe"
       }
     },
     {
-      "id": "nws-69b028e8875e4fe5a06290a50021",
+      "id": "nws-ba1cca1d884ac6cb7f2643550011",
+      "title": "Special Marine Warning — AL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AL",
+      "stateName": "Alabama",
+      "location": "Pensacola Bay Area including Santa Rosa Sound,  Western Choctawhatchee Bay",
+      "lat": 30.419999999999998,
+      "lng": -86.340625,
+      "summary": "Special Marine Warning issued December 23 at 6:43AM CST until December 23 at 8:15AM CST by NWS Mobile AL",
+      "details": "SMWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Special Marine Warning for...\nPensacola Bay Area including Santa Rosa Sound...\nWestern Choctawhatchee Bay...\nEastern Choctawhatchee Bay...\nCoastal waters from Okaloosa-Walton County Line to Pensacola FL out\n20 NM...\n\n* Until 815 AM CST.\n\n* At 643 AM CST, a severe thunderstorm capable of producing\nwaterspouts was located 6 NM southeast of East Santa Rosa Sound, or\n8 NM southwest of Mary Esther, moving northeast at 35 knots.\n\nHAZARD...Waterspouts and wind gusts to 34 knots.\n\nSOURCE...Radar indi",
+      "source": "NWS Mobile AL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T06:43:00-06:00",
+      "startedAt": "2026-12-23T06:43:00-06:00",
+      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-0d8cf8a5a537d9e58237cb500011",
+      "title": "Flash Flood Warning — FL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "location": "Bay, FL,  Holmes, FL",
+      "lat": 30.55666666666667,
+      "lng": -85.59333333333332,
+      "summary": "Flash Flood Warning issued December 23 at 7:40AM EST until December 23 at 1:45PM EST by NWS Tallahassee FL",
+      "details": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nNorthern Bay County in the panhandle of Florida...\nSoutheastern Holmes County in the panhandle of Florida...\nJackson County in the panhandle of Florida...\nWashington County in the panhandle of Florida...\n\n* Until 1245 PM CST Wednesday.\n\n* At 640 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indica",
+      "source": "NWS Tallahassee FL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T07:40:00-05:00",
+      "startedAt": "2026-12-23T07:40:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeat",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-69b028e8875e4fe5a06290a50011",
       "title": "Freeze Watch — FL",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "FL",
       "stateName": "Florida",
-      "location": "Inland Nassau,  Union",
+      "location": "Suwannee,  Baker",
       "lat": 27.766279,
       "lng": -81.686783,
-      "summary": "Freeze Watch issued December 23 at 7:06AM EST until December 26 at 9:00AM EST by NWS Jacksonville FL",
-      "details": "* WHAT...Sub-freezing temperatures as low as 30 possible.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...From Friday evening through Saturday morning.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.",
+      "summary": "Freeze Watch issued December 23 at 7:06AM EST until December 25 at 8:00AM EST by NWS Jacksonville FL",
+      "details": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low\nas 30 possible, along with potential black ice. For the second\nFreeze Watch, sub-freezing temperatures as low as 25 possible,\nalong with a potential hard freeze.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...For the first Freeze Watch, from late Thursday night through\nFriday morning. For the second Freeze Watch, from Friday evening\nthrough Saturday morning.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor p",
       "source": "NWS Jacksonville FL",
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-23T07:06:00-05:00",
-      "startedAt": "2026-12-25T22:00:00-05:00",
+      "startedAt": "2026-12-25T04:00:00-05:00",
       "advisoryAction": "Take steps now to protect tender plants from the cold.\n\nTo prevent water pipes from freezing; wrap or drain or allow them to\ndrip slowly.",
       "metrics": {
         "Certainty": "Possible",
@@ -327,49 +418,26 @@
       }
     },
     {
-      "id": "nws-69b028e8875e4fe5a06290a50011",
+      "id": "nws-69b028e8875e4fe5a06290a50021",
       "title": "Freeze Watch — FL",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "FL",
       "stateName": "Florida",
-      "location": "Suwannee,  Baker",
+      "location": "Inland Nassau,  Union",
       "lat": 27.766279,
       "lng": -81.686783,
-      "summary": "Freeze Watch issued December 23 at 7:06AM EST until December 25 at 8:00AM EST by NWS Jacksonville FL",
-      "details": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low\nas 30 possible, along with potential black ice. For the second\nFreeze Watch, sub-freezing temperatures as low as 25 possible,\nalong with a potential hard freeze.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...For the first Freeze Watch, from late Thursday night through\nFriday morning. For the second Freeze Watch, from Friday evening\nthrough Saturday morning.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor p",
+      "summary": "Freeze Watch issued December 23 at 7:06AM EST until December 26 at 9:00AM EST by NWS Jacksonville FL",
+      "details": "* WHAT...Sub-freezing temperatures as low as 30 possible.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...From Friday evening through Saturday morning.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.",
       "source": "NWS Jacksonville FL",
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-23T07:06:00-05:00",
-      "startedAt": "2026-12-25T04:00:00-05:00",
+      "startedAt": "2026-12-25T22:00:00-05:00",
       "advisoryAction": "Take steps now to protect tender plants from the cold.\n\nTo prevent water pipes from freezing; wrap or drain or allow them to\ndrip slowly.",
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-82a45413b8729242ee32c25a0031",
-      "title": "Storm Warning — AK",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "Gulf of Alaska South of 57 Degrees North and East of 144 W",
-      "lat": 61.370716,
-      "lng": -152.404419,
-      "summary": "Storm Warning issued December 23 at 3:05AM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
-      "details": "Offshore waters forecast for Gulf of Alaska east of 144W\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TODAY...S wind 50 kt becoming SW 25 kt in the afternoon. Seas 23\nft.\n.TONIGHT...S wind 20 kt. Seas 17 ft. SW swell.\n.THU...S wind 15 kt. Seas 15 ft. SW swell.\n.THU NIGHT...S wind 15 kt. Seas 14 ft. SW swell.\n.FRI...SE wind 20 kt. Seas 13 ft.\n.SAT...E wind 30 kt. Seas 12 ft.\n.SUN...S wind 20 kt. Seas 14 ft.",
-      "source": "NWS Juneau AK",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T03:05:00-09:00",
-      "startedAt": "2026-12-23T05:00:00-09:00",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
         "Severity": "Severe"
       }
     },
@@ -390,6 +458,29 @@
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-23T03:05:00-09:00",
       "startedAt": "2026-12-23T03:00:00-09:00",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-82a45413b8729242ee32c25a0031",
+      "title": "Storm Warning — AK",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "Gulf of Alaska South of 57 Degrees North and East of 144 W",
+      "lat": 61.370716,
+      "lng": -152.404419,
+      "summary": "Storm Warning issued December 23 at 3:05AM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
+      "details": "Offshore waters forecast for Gulf of Alaska east of 144W\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TODAY...S wind 50 kt becoming SW 25 kt in the afternoon. Seas 23\nft.\n.TONIGHT...S wind 20 kt. Seas 17 ft. SW swell.\n.THU...S wind 15 kt. Seas 15 ft. SW swell.\n.THU NIGHT...S wind 15 kt. Seas 14 ft. SW swell.\n.FRI...SE wind 20 kt. Seas 13 ft.\n.SAT...E wind 30 kt. Seas 12 ft.\n.SUN...S wind 20 kt. Seas 14 ft.",
+      "source": "NWS Juneau AK",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-23T03:05:00-09:00",
+      "startedAt": "2026-12-23T05:00:00-09:00",
       "metrics": {
         "Certainty": "Observed",
         "Urgency": "Immediate",
@@ -516,30 +607,6 @@
       }
     },
     {
-      "id": "nws-3d6297563ff02102afb8ffc40011",
-      "title": "Special Marine Warning — AL",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AL",
-      "stateName": "Alabama",
-      "location": "St. Andrews Bay Waterways,  Coastal waters from Okaloosa-Walton County Line to Mexico Beach out 20 NM",
-      "lat": 30.249374999999997,
-      "lng": -85.991875,
-      "summary": "Special Marine Warning issued December 23 at 4:58AM EST until December 23 at 8:00AM EST by NWS Tallahassee FL",
-      "details": "SMWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Special Marine Warning for...\nSt. Andrews Bay Waterways...\nCoastal waters from Mexico Beach to Okaloosa Walton County Line FL\nout 20 NM...\nWaters from Mexico Beach to Okaloosa Walton County Line FL from 20\nto 60 NM...\n\n* Until 700 AM CST.\n\n* At 358 AM CST, severe thunderstorms capable of producing\nwaterspouts were located along a line from 22 NM west of Santa Rosa\nBeach to 35 NM southwest of Santa Rosa Beach, moving east at 25\nknots.\n\nHAZARD...Waterspouts and wind gusts to 34 knots.\n\nSOU",
-      "source": "NWS Tallahassee FL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T04:58:00-05:00",
-      "startedAt": "2026-12-23T04:58:00-05:00",
-      "advisoryAction": "Move to safe harbor until hazardous weather passes.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-2b39a45e36eb6abdf1cfb40d0011",
       "title": "Flash Flood Warning — FL",
       "category": "weather",
@@ -653,76 +720,6 @@
       "updatedAt": "2026-12-23T04:00:00-05:00",
       "startedAt": "2026-12-24T04:00:00-05:00",
       "advisoryAction": "Monitor the latest forecasts for updates on this situation.",
-      "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-691de61ceb271f4c08883e160021",
-      "title": "Storm Warning — AK",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "Gulf of Alaska North of 57 Degrees North and East of 144 W",
-      "lat": 61.370716,
-      "lng": -152.404419,
-      "summary": "Storm Warning issued December 22 at 11:50PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
-      "details": "Offshore waters forecast for Gulf of Alaska east of 144W\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TONIGHT...SE wind 50 kt. Seas 17 ft building to 24 ft late. Rain.\n.WED...S wind 45 kt diminishing to 30 kt in the afternoon.\nSeas 25 ft.\n.WED NIGHT...S wind 20 kt. Seas 17 ft. SW swell.\n.THU...S wind 20 kt. Seas 15 ft. SW swell.\n.THU NIGHT...SE wind 15 kt. Seas 13 ft. SW swell.\n.FRI...SE wind 20 kt. Seas 11 ft.\n.SAT...SE wind",
-      "source": "NWS Juneau AK",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T23:52:00-09:00",
-      "startedAt": "2026-12-22T17:00:00-09:00",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-691de61ceb271f4c08883e160031",
-      "title": "Storm Warning — AK",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "Gulf of Alaska South of 57 Degrees North and East of 144 W",
-      "lat": 61.370716,
-      "lng": -152.404419,
-      "summary": "Storm Warning issued December 22 at 11:50PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
-      "details": "Offshore waters forecast for Gulf of Alaska east of 144W\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TONIGHT...S wind 50 kt. Seas 15 ft building to 24 ft. Rain in the\nevening.\n.WED...S wind 40 kt becoming SW 25 kt in the afternoon.\nSeas 23 ft.\n.WED NIGHT...S wind 20 kt. Seas 17 ft. SW swell.\n.THU...S wind 15 kt. Seas 15 ft. SW swell.\n.THU NIGHT...S wind 15 kt. Seas 14 ft. SW swell.\n.FRI...SE wind 20 kt. Seas 13 ft.\n.SAT...SW",
-      "source": "NWS Juneau AK",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-22T23:52:00-09:00",
-      "startedAt": "2026-12-22T17:00:00-09:00",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-6ff5479b1381d42c6f7866db0011",
-      "title": "High Wind Watch — WY",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WY",
-      "stateName": "Wyoming",
-      "location": "Natrona County Lower Elevations",
-      "lat": 42.755966,
-      "lng": -107.30249,
-      "summary": "High Wind Watch issued December 23 at 1:44AM MST until December 25 at 9:00AM MST by NWS Riverton WY",
-      "details": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 70 mph\npossible. The strongest winds are expected on the south side of\nCasper along Outer Drive.\n\n* WHERE...Natrona County Lower Elevations.\n\n* WHEN...From Thursday evening through Friday morning.\n\n* IMPACTS...Travel could be difficult, especially for high profile\nvehicles.",
-      "source": "NWS Riverton WY",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-23T01:44:00-07:00",
-      "startedAt": "2026-12-24T18:00:00-07:00",
-      "advisoryAction": "Monitor the latest forecasts and warnings for updates.",
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
@@ -1074,7 +1071,7 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482216",
-      "updatedAt": "2026-12-23T12:32:34.086Z",
+      "updatedAt": "2026-12-23T13:18:14.432Z",
       "startedAt": "2026-12-22T23:23:33.440Z",
       "metrics": {
         "Magnitude": "M3.7",
@@ -1097,12 +1094,58 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482781",
-      "updatedAt": "2026-12-23T12:27:23.807Z",
+      "updatedAt": "2026-12-23T13:32:50.723Z",
       "startedAt": "2026-12-23T10:02:57.590Z",
       "metrics": {
         "Magnitude": "M3.4",
         "Depth": "9.4 km",
         "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-nc75482731",
+      "title": "M3.1 Earthquake — 3 km ENE of San Ramon, CA",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "3 km ENE of San Ramon, CA",
+      "lat": 37.7924995422363,
+      "lng": -121.952667236328,
+      "summary": "Magnitude 3.1 earthquake detected at 8.3 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482731",
+      "updatedAt": "2026-12-23T13:29:24.162Z",
+      "startedAt": "2026-12-23T08:41:53.840Z",
+      "metrics": {
+        "Magnitude": "M3.1",
+        "Depth": "8.3 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zinzdg",
+      "title": "M2.5 Earthquake — 48 km NNE of Chase, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "48 km NNE of Chase, Alaska",
+      "lat": 62.823,
+      "lng": -149.629,
+      "summary": "Magnitude 2.5 earthquake detected at 79.7 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zinzdg",
+      "updatedAt": "2026-12-23T13:08:35.979Z",
+      "startedAt": "2026-12-23T13:06:22.388Z",
+      "metrics": {
+        "Magnitude": "M2.5",
+        "Depth": "79.7 km",
+        "Status": "automatic"
       }
     },
     {
@@ -1149,29 +1192,6 @@
         "Magnitude": "M2.7",
         "Depth": "18.0 km",
         "Status": "automatic"
-      }
-    },
-    {
-      "id": "usgs-eq-nc75482731",
-      "title": "M3.1 Earthquake — 3 km ENE of San Ramon, CA",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "3 km ENE of San Ramon, CA",
-      "lat": 37.7924995422363,
-      "lng": -121.952667236328,
-      "summary": "Magnitude 3.1 earthquake detected at 8.3 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482731",
-      "updatedAt": "2026-12-23T11:50:38.237Z",
-      "startedAt": "2026-12-23T08:41:53.840Z",
-      "metrics": {
-        "Magnitude": "M3.1",
-        "Depth": "8.3 km",
-        "Status": "reviewed"
       }
     },
     {
@@ -1313,29 +1333,6 @@
       }
     },
     {
-      "id": "usgs-eq-aka2026zhiamk",
-      "title": "M3.2 Earthquake — 11 km W of Houston, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "11 km W of Houston, Alaska",
-      "lat": 61.627,
-      "lng": -150.029,
-      "summary": "Magnitude 3.2 earthquake detected at 54.9 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhiamk",
-      "updatedAt": "2026-12-23T04:35:27.608Z",
-      "startedAt": "2026-12-22T21:07:11.791Z",
-      "metrics": {
-        "Magnitude": "M3.2",
-        "Depth": "54.9 km",
-        "Status": "automatic"
-      }
-    },
-    {
       "id": "usgs-eq-nc75482491",
       "title": "M2.7 Earthquake — 16 km NW of Pinnacles, CA",
       "category": "seismic",
@@ -1392,10 +1389,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 961,
+      "latencyMs": 1374,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-23T12:35:22.136Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.073Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1410,10 +1407,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 753,
+      "latencyMs": 1169,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-23T12:35:22.136Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.073Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1428,10 +1425,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 841,
+      "latencyMs": 1249,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.137Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.074Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1446,12 +1443,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 939,
+      "latencyMs": 1370,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.137Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.074Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1486,18 +1483,20 @@
       "id": "akamai",
       "name": "Akamai CDN & Edge",
       "category": "cloud",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 6070,
+      "activeIncidentTitle": "Guardicore Service Update",
+      "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
+      "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.138Z",
-      "reachable": false,
-      "severityScore": 40,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:32.075Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -1512,7 +1511,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.138Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.075Z",
       "reachable": false,
       "severityScore": 40,
       "severityTier": "elevated",
@@ -1530,7 +1529,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.139Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.076Z",
       "reachable": false,
       "severityScore": 40,
       "severityTier": "elevated",
@@ -1549,7 +1548,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.139Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.076Z",
       "reachable": false,
       "severityScore": 54,
       "severityTier": "elevated",
@@ -1567,7 +1566,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.139Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.078Z",
       "reachable": false,
       "severityScore": 54,
       "severityTier": "elevated",
@@ -1577,19 +1576,19 @@
       "id": "netlify",
       "name": "Netlify",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "GCP"
       ],
-      "latencyMs": 4721,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.141Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-23T13:41:32.079Z",
+      "reachable": false,
+      "severityScore": 48,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1602,10 +1601,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1255,
+      "latencyMs": 1659,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.141Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.079Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1645,10 +1644,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 4599,
+      "latencyMs": 6276,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-23T12:35:22.142Z",
+      "lastCheckedAt": "2026-12-23T13:41:32.079Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1663,10 +1662,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 372,
+      "latencyMs": 361,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-23T12:35:29.142Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.079Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1686,7 +1685,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.143Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.080Z",
       "reachable": false,
       "severityScore": 48,
       "severityTier": "elevated",
@@ -1696,20 +1695,20 @@
       "id": "snowflake",
       "name": "Snowflake Data Cloud",
       "category": "cloud",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Azure",
         "GCP"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3239,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.143Z",
-      "reachable": false,
-      "severityScore": 48,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:39.081Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -1722,10 +1721,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 488,
+      "latencyMs": 445,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.143Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.081Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1758,38 +1757,38 @@
       "id": "npm",
       "name": "npm Registry",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 462,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-23T12:35:29.144Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-23T13:41:39.082Z",
+      "reachable": false,
+      "severityScore": 54,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
       "id": "sentry",
       "name": "Sentry",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 2905,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-23T12:35:29.144Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-23T13:41:39.082Z",
+      "reachable": false,
+      "severityScore": 54,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1805,7 +1804,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.145Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.082Z",
       "reachable": false,
       "severityScore": 48,
       "severityTier": "elevated",
@@ -1815,19 +1814,19 @@
       "id": "shopify",
       "name": "Shopify Storefronts & POS",
       "category": "cloud",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3444,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.145Z",
-      "reachable": false,
-      "severityScore": 54,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:39.083Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -1839,10 +1838,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 483,
+      "latencyMs": 640,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.146Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.083Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1857,10 +1856,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 623,
+      "latencyMs": 629,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.146Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.084Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1876,10 +1875,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 729,
+      "latencyMs": 683,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.147Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.084Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1897,7 +1896,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-23T12:35:29.147Z",
+      "lastCheckedAt": "2026-12-23T13:41:39.085Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -1933,7 +1932,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-23T12:35:36.148Z",
+      "lastCheckedAt": "2026-12-23T13:41:46.085Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -1965,54 +1964,54 @@
       "id": "dwolla",
       "name": "Dwolla ACH & RTP Payment Rails",
       "category": "banking",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 882,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.148Z",
-      "reachable": false,
-      "severityScore": 46,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:46.085Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
       "id": "marqeta",
       "name": "Marqeta Card Issuing Rails",
       "category": "banking",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 590,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.149Z",
-      "reachable": false,
-      "severityScore": 46,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:46.086Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
       "id": "cashapp",
       "name": "Cash App (Block)",
       "category": "banking",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 5438,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-23T12:35:36.149Z",
-      "reachable": false,
-      "severityScore": 46,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:46.086Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -2024,12 +2023,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 487,
+      "latencyMs": 514,
       "activeIncidentTitle": "Multiple Services Disruption",
       "activeIncidentStartedAt": "2026-12-10T00:52:31Z",
       "statusNote": "Partial System Degradation — Multiple Services Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.150Z",
+      "lastCheckedAt": "2026-12-23T13:41:46.087Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -2057,38 +2056,40 @@
       "id": "gusto",
       "name": "Gusto Payroll & 401(k) Benefits",
       "category": "banking",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 707,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.150Z",
-      "reachable": false,
-      "severityScore": 52,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:46.087Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
       "id": "rippling",
       "name": "Rippling Payroll & Benefits",
       "category": "banking",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 824,
+      "activeIncidentTitle": "Delayed device check-in updates in Device Management",
+      "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
+      "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.150Z",
-      "reachable": false,
-      "severityScore": 52,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:46.088Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": {
         "id": "diff-svc-note-rippling-1797971084417",
         "entityId": "rippling",
@@ -2116,18 +2117,18 @@
       "id": "check-payroll",
       "name": "Check Embedded Payroll Rails",
       "category": "banking",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1992,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.151Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-23T13:41:46.088Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -2140,10 +2141,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1926,
+      "latencyMs": 855,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.151Z",
+      "lastCheckedAt": "2026-12-23T13:41:46.089Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2158,10 +2159,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 5737,
+      "latencyMs": 5614,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.152Z",
+      "lastCheckedAt": "2026-12-23T13:41:46.089Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2180,7 +2181,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.152Z",
+      "lastCheckedAt": "2026-12-23T13:41:46.090Z",
       "reachable": false,
       "severityScore": 52,
       "severityTier": "elevated",
@@ -2198,7 +2199,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-23T12:35:36.153Z",
+      "lastCheckedAt": "2026-12-23T13:41:46.090Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -2214,10 +2215,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 5144,
+      "latencyMs": 511,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-23T12:35:43.153Z",
+      "lastCheckedAt": "2026-12-23T13:41:53.090Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2227,19 +2228,21 @@
       "id": "kraken",
       "name": "Kraken Exchange",
       "category": "banking",
-      "status": "unreachable",
+      "status": "degraded",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 2717,
+      "activeIncidentTitle": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+      "activeIncidentStartedAt": "2026-12-23T11:39:39.892Z",
+      "statusNote": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-23T12:35:43.154Z",
-      "reachable": false,
-      "severityScore": 52,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:53.091Z",
+      "reachable": true,
+      "severityScore": 66,
+      "severityTier": "high",
       "latestWordingDiff": {
         "id": "diff-svc-note-kraken-1798026603877",
         "entityId": "kraken",
@@ -2270,18 +2273,20 @@
       "id": "twilio",
       "name": "Twilio SMS & Voice Carrier",
       "category": "telecom",
-      "status": "unreachable",
+      "status": "degraded",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3316,
+      "activeIncidentTitle": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
+      "activeIncidentStartedAt": "2026-12-14T07:34:11.907-08:00",
+      "statusNote": "Partially Degraded Service — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-23T12:35:43.155Z",
-      "reachable": false,
-      "severityScore": 48,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:53.091Z",
+      "reachable": true,
+      "severityScore": 72,
+      "severityTier": "high",
       "latestWordingDiff": {
         "id": "diff-svc-note-twilio-1797986421787",
         "entityId": "twilio",
@@ -2309,10 +2314,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1063,
+      "latencyMs": 1152,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-23T12:35:43.155Z",
+      "lastCheckedAt": "2026-12-23T13:41:53.092Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2348,10 +2353,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 503,
+      "latencyMs": 435,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-23T12:35:43.155Z",
+      "lastCheckedAt": "2026-12-23T13:41:53.092Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2384,18 +2389,18 @@
       "id": "dialpad",
       "name": "Dialpad Cloud Telecom",
       "category": "telecom",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 953,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-23T12:35:43.156Z",
-      "reachable": false,
-      "severityScore": 40,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:53.093Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -2411,7 +2416,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-23T12:35:43.156Z",
+      "lastCheckedAt": "2026-12-23T13:41:53.093Z",
       "reachable": false,
       "severityScore": 54,
       "severityTier": "elevated",
@@ -2427,10 +2432,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 832,
+      "latencyMs": 842,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-23T12:35:43.157Z",
+      "lastCheckedAt": "2026-12-23T13:41:53.094Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2449,7 +2454,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-23T12:35:43.157Z",
+      "lastCheckedAt": "2026-12-23T13:41:53.094Z",
       "reachable": false,
       "severityScore": 54,
       "severityTier": "elevated",
@@ -2459,18 +2464,18 @@
       "id": "login-gov",
       "name": "Login.gov (Federal Identity)",
       "category": "government",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3386,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-23T12:35:43.157Z",
-      "reachable": false,
-      "severityScore": 45,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:41:53.095Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -2485,7 +2490,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-23T12:35:43.158Z",
+      "lastCheckedAt": "2026-12-23T13:41:53.095Z",
       "reachable": false,
       "severityScore": 45,
       "severityTier": "elevated",
@@ -2495,18 +2500,18 @@
       "id": "va-lighthouse",
       "name": "U.S. Dept. of Veterans Affairs APIs",
       "category": "government",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1149,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-23T12:35:43.158Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-23T13:41:53.096Z",
+      "reachable": false,
+      "severityScore": 45,
+      "severityTier": "elevated",
       "latestWordingDiff": {
         "id": "diff-svc-note-va-lighthouse-1798006307315",
         "entityId": "va-lighthouse",
@@ -2536,10 +2541,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1029,
+      "latencyMs": 3039,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.158Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.096Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2567,37 +2572,39 @@
       "id": "doxy-me",
       "name": "Doxy.me Telehealth",
       "category": "healthcare",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 1016,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-23T12:35:50.159Z",
-      "reachable": false,
-      "severityScore": 51,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:42:00.097Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
       "id": "redox-health",
       "name": "Redox Hospital Interoperability",
       "category": "healthcare",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3386,
+      "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
+      "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
+      "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.159Z",
-      "reachable": false,
-      "severityScore": 45,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:42:00.097Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
@@ -2612,7 +2619,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.160Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.098Z",
       "reachable": false,
       "severityScore": 37,
       "severityTier": "elevated",
@@ -2628,10 +2635,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 619,
+      "latencyMs": 728,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.160Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.098Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2668,10 +2675,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 467,
+      "latencyMs": 539,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.160Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.098Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2691,7 +2698,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.161Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.099Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -2707,10 +2714,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 703,
+      "latencyMs": 799,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.161Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.099Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2726,10 +2733,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 597,
+      "latencyMs": 660,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.161Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.100Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2745,10 +2752,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 705,
+      "latencyMs": 715,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-23T12:35:50.162Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2781,10 +2788,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 652,
+      "latencyMs": 679,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-23T12:35:50.162Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2801,10 +2808,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 1246,
+      "latencyMs": 5093,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-23T12:35:50.162Z",
+      "lastCheckedAt": "2026-12-23T13:42:00.102Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2819,10 +2826,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 221,
+      "latencyMs": 243,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.161Z",
+      "lastCheckedAt": "2026-12-23T13:42:07.099Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2839,10 +2846,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 163,
+      "latencyMs": 715,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-23T12:35:57.161Z",
+      "lastCheckedAt": "2026-12-23T13:42:07.100Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2857,10 +2864,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 105,
+      "latencyMs": 117,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-23T12:35:57.162Z",
+      "lastCheckedAt": "2026-12-23T13:42:07.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2875,10 +2882,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 176,
+      "latencyMs": 172,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.162Z",
+      "lastCheckedAt": "2026-12-23T13:42:07.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2888,19 +2895,19 @@
       "id": "atlassian",
       "name": "Atlassian (Jira, Confluence & Trello)",
       "category": "ai-social",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1037,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.163Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-23T13:42:07.102Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -2916,7 +2923,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.164Z",
+      "lastCheckedAt": "2026-12-23T13:42:07.102Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -2935,7 +2942,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.164Z",
+      "lastCheckedAt": "2026-12-23T13:42:07.103Z",
       "reachable": false,
       "severityScore": 40,
       "severityTier": "elevated",
@@ -2953,7 +2960,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-23T12:35:57.165Z",
+      "lastCheckedAt": "2026-12-23T13:42:07.103Z",
       "reachable": false,
       "severityScore": 40,
       "severityTier": "elevated",
@@ -2963,75 +2970,75 @@
       "id": "pinterest",
       "name": "Pinterest",
       "category": "ai-social",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3915,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.165Z",
-      "reachable": false,
-      "severityScore": 46,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:42:07.104Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
       "id": "vimeo",
       "name": "Vimeo",
       "category": "ai-social",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 5625,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.165Z",
-      "reachable": false,
-      "severityScore": 46,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:42:07.104Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
       "id": "medium",
       "name": "Medium",
       "category": "ai-social",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3981,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-23T12:35:57.166Z",
-      "reachable": false,
-      "severityScore": 46,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:42:07.105Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": null
     },
     {
       "id": "dropbox",
       "name": "Dropbox",
       "category": "ai-social",
-      "status": "unreachable",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": null,
-      "statusNote": "Official status feed timed out or unreachable",
+      "latencyMs": 3004,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-23T12:35:57.166Z",
-      "reachable": false,
-      "severityScore": 40,
-      "severityTier": "elevated",
+      "lastCheckedAt": "2026-12-23T13:42:07.106Z",
+      "reachable": true,
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": {
         "id": "diff-svc-note-dropbox-1797986421787",
         "entityId": "dropbox",
@@ -3062,12 +3069,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 303,
+      "latencyMs": 326,
       "activeIncidentTitle": "Confluence imports into Notion not working",
       "activeIncidentStartedAt": "2026-12-22T14:45:28Z",
       "statusNote": "Partial System Degradation — Confluence imports into Notion not working",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-23T12:36:04.167Z",
+      "lastCheckedAt": "2026-12-23T13:42:14.105Z",
       "reachable": true,
       "severityScore": 65,
       "severityTier": "high",
@@ -3109,7 +3116,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-23T12:36:04.167Z",
+      "lastCheckedAt": "2026-12-23T13:42:14.105Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -3119,20 +3126,20 @@
       "id": "hubspot",
       "name": "HubSpot",
       "category": "ai-social",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 2246,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-23T12:36:04.168Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-23T13:42:14.106Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -3148,7 +3155,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-23T12:36:04.168Z",
+      "lastCheckedAt": "2026-12-23T13:42:14.106Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -3167,7 +3174,7 @@
       "latencyMs": null,
       "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-23T12:36:04.169Z",
+      "lastCheckedAt": "2026-12-23T13:42:14.106Z",
       "reachable": false,
       "severityScore": 46,
       "severityTier": "elevated",
@@ -3187,13 +3194,19 @@
           "category": "cloud"
         },
         {
+          "id": "kraken",
+          "name": "Kraken Exchange",
+          "status": "degraded",
+          "category": "banking"
+        },
+        {
           "id": "notion",
           "name": "Notion",
           "status": "degraded",
           "category": "ai-social"
         }
       ],
-      "summary": "Cloudflare backbone is currently disrupted alongside 1 dependent service(s): Cloudflare Edge & DNS, Notion."
+      "summary": "Cloudflare backbone is currently disrupted alongside 2 dependent service(s): Cloudflare Edge & DNS, Kraken Exchange, Notion."
     },
     {
       "provider": "AWS",
@@ -3206,13 +3219,25 @@
           "category": "banking"
         },
         {
+          "id": "kraken",
+          "name": "Kraken Exchange",
+          "status": "degraded",
+          "category": "banking"
+        },
+        {
+          "id": "twilio",
+          "name": "Twilio SMS & Voice Carrier",
+          "status": "degraded",
+          "category": "telecom"
+        },
+        {
           "id": "notion",
           "name": "Notion",
           "status": "degraded",
           "category": "ai-social"
         }
       ],
-      "summary": "2 currently disrupted services share AWS as a documented upstream provider (Square POS & Payments, Notion). Verify AWS status before attributing cause."
+      "summary": "4 currently disrupted services share AWS as a documented upstream provider (Square POS & Payments, Kraken Exchange, Twilio SMS & Voice Carrier, Notion). Verify AWS status before attributing cause."
     }
   ],
   "newsroomIncidents": [
@@ -3245,8 +3270,8 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
-      "severityScore": 72,
+      "updatedAt": "2026-12-23T13:41:31.984Z",
+      "severityScore": 75,
       "severityTier": "high",
       "latestWordingDiff": {
         "id": "diff-svc-note-kraken-1798026603877",
@@ -3674,7 +3699,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 67,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -4498,7 +4523,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4797,7 +4822,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -5577,7 +5602,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6034,7 +6059,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6532,7 +6557,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8251,7 +8276,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 51,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -8353,7 +8378,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8386,7 +8411,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8480,7 +8505,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8508,7 +8533,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8554,7 +8579,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8678,7 +8703,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8711,7 +8736,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8831,7 +8856,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8859,7 +8884,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8887,7 +8912,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8915,7 +8940,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8943,7 +8968,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8976,7 +9001,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9009,7 +9034,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9037,7 +9062,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9100,7 +9125,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9128,7 +9153,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9156,7 +9181,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9184,7 +9209,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9212,7 +9237,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-23T12:35:22.039Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9246,7 +9271,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-23T11:50:03.877Z",
+      "updatedAt": "2026-12-23T13:41:31.984Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -11022,11 +11047,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 49939,
-      "capacityMw": 73751,
+      "demandMw": 52555,
+      "capacityMw": 73112,
       "forecastMw": null,
-      "reserveMarginPct": 32.3,
-      "observedAt": "2026-12-23 06:30:00-0600"
+      "reserveMarginPct": 28.1,
+      "observedAt": "2026-12-23 07:40:00-0600"
     },
     {
       "id": "caiso",
@@ -11042,11 +11067,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 23110,
+      "demandMw": 24518,
       "capacityMw": null,
-      "forecastMw": 22975,
+      "forecastMw": 24372,
       "reserveMarginPct": null,
-      "observedAt": "Today 04:25 PT"
+      "observedAt": "Today 05:30 PT"
     },
     {
       "id": "nyiso",
@@ -11061,11 +11086,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 17562,
+      "demandMw": 17830,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/23/2026 07:20:00 ET"
+      "observedAt": "12/23/2026 08:25:00 ET"
     },
     {
       "id": "spp",
@@ -11089,12 +11114,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 35214,
+      "demandMw": 37096,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 24,192 MW · Gas 5,275 MW · Coal 3,717 MW · Nuclear 2,036 MW",
-      "observedAt": "2026-12-23T12:35:00Z"
+      "fuelSummary": "Wind 24,961 MW · Gas 5,816 MW · Coal 3,800 MW · Nuclear 2,039 MW",
+      "observedAt": "2026-12-23T13:40:00Z"
     },
     {
       "id": "pjm",
@@ -11232,9 +11257,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 5310,
-      "gageHeightFt": 7.12,
-      "observedAt": "2026-12-23T12:00:00+00:00",
+      "dischargeCfs": 5260,
+      "gageHeightFt": 7.1,
+      "observedAt": "2026-12-23T13:00:00+00:00",
       "reachable": true
     },
     {
@@ -11246,9 +11271,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 9240,
-      "gageHeightFt": 102.97,
-      "observedAt": "2026-12-23T11:15:00+00:00",
+      "dischargeCfs": 6170,
+      "gageHeightFt": 103.59,
+      "observedAt": "2026-12-23T13:15:00+00:00",
       "reachable": true
     },
     {
@@ -11262,7 +11287,7 @@
       "lng": -77.127,
       "dischargeCfs": 9040,
       "gageHeightFt": 3.87,
-      "observedAt": "2026-12-23T11:50:00+00:00",
+      "observedAt": "2026-12-23T12:50:00+00:00",
       "reachable": true
     },
     {
@@ -11274,9 +11299,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/08074500/",
       "lat": 29.775,
       "lng": -95.397,
-      "dischargeCfs": 998,
-      "gageHeightFt": 12.9,
-      "observedAt": "2026-12-23T11:45:00+00:00",
+      "dischargeCfs": 960,
+      "gageHeightFt": 12.75,
+      "observedAt": "2026-12-23T12:45:00+00:00",
       "reachable": true
     },
     {
@@ -11288,9 +11313,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 103000,
-      "gageHeightFt": 75.72,
-      "observedAt": "2026-12-23T12:15:00+00:00",
+      "dischargeCfs": 107000,
+      "gageHeightFt": 75.86,
+      "observedAt": "2026-12-23T13:15:00+00:00",
       "reachable": true
     },
     {
@@ -11303,8 +11328,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 124000,
-      "gageHeightFt": 2.58,
-      "observedAt": "2026-12-23T12:30:00+00:00",
+      "gageHeightFt": 2.55,
+      "observedAt": "2026-12-23T13:30:00+00:00",
       "reachable": true
     },
     {
@@ -11316,9 +11341,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 12500,
+      "dischargeCfs": 13800,
       "gageHeightFt": 16.86,
-      "observedAt": "2026-12-23T12:15:00+00:00",
+      "observedAt": "2026-12-23T13:15:00+00:00",
       "reachable": true
     },
     {
@@ -11331,8 +11356,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.86,
-      "observedAt": "2026-12-23T12:15:00+00:00",
+      "gageHeightFt": 14.79,
+      "observedAt": "2026-12-23T13:30:00+00:00",
       "reachable": true
     }
   ],
@@ -11349,7 +11374,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "DFW",
@@ -11363,7 +11388,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "DEN",
@@ -11377,7 +11402,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "ORD",
@@ -11391,7 +11416,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "LAX",
@@ -11405,7 +11430,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "JFK",
@@ -11419,7 +11444,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "EWR",
@@ -11433,7 +11458,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "LGA",
@@ -11447,7 +11472,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "SFO",
@@ -11461,7 +11486,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "SEA",
@@ -11475,7 +11500,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "MIA",
@@ -11489,7 +11514,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "PHX",
@@ -11503,7 +11528,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "BOS",
@@ -11517,7 +11542,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "DCA",
@@ -11531,7 +11556,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "IAH",
@@ -11545,7 +11570,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "LAS",
@@ -11559,7 +11584,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "MSP",
@@ -11573,7 +11598,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     },
     {
       "code": "DTW",
@@ -11587,10 +11612,150 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-23T12:35:22.093Z"
+      "updatedAt": "2026-12-23T13:41:32.030Z"
     }
   ],
   "easBroadcasts": [
+    {
+      "id": "eas-nws-nws-ecdba0bf2a0c3df528f10cd00011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 23 at 7:21AM CST until December 25 at 9:00AM CST by NWS Mobile AL",
+      "originator": "NWS Mobile AL",
+      "severity": "high",
+      "stateCode": "AL",
+      "areaDesc": "Covington, AL,  Escambia, AL",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T07:21:00-06:00",
+      "expiresAt": "2026-12-23T19:30:00-06:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-6e4177d6ba67e08d95b9b3950011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 23 at 7:19AM CST until December 25 at 4:00AM CST by NWS Mobile AL",
+      "originator": "NWS Mobile AL",
+      "severity": "high",
+      "stateCode": "FL",
+      "areaDesc": "Okaloosa, FL,  Santa Rosa, FL",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T07:19:00-06:00",
+      "expiresAt": "2026-12-23T19:30:00-06:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-b6a8c64e8a04a40ccbe8021c0011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 23 at 7:19AM CST until December 25 at 3:00AM CST by NWS Mobile AL",
+      "originator": "NWS Mobile AL",
+      "severity": "high",
+      "stateCode": "AL",
+      "areaDesc": "Baldwin, AL,  Escambia, FL",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T07:19:00-06:00",
+      "expiresAt": "2026-12-23T19:30:00-06:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-4fbb9b1adb33cc00df98837f0011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 23 at 7:18AM CST until December 24 at 4:00PM CST by NWS Mobile AL",
+      "originator": "NWS Mobile AL",
+      "severity": "high",
+      "stateCode": "AL",
+      "areaDesc": "Baldwin, AL",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T07:18:00-06:00",
+      "expiresAt": "2026-12-23T19:30:00-06:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-eaa4d48e98e84dcf241a56570011",
+      "eventCode": "SVR",
+      "headline": "Special Marine Warning issued December 23 at 7:14AM CST until December 23 at 8:15AM CST by NWS Lake Charles LA",
+      "originator": "NWS Lake Charles LA",
+      "severity": "high",
+      "stateCode": "LA",
+      "areaDesc": "Vermilion and West Cote Blanche Bays,  Atchafalaya and East Cote Blanche Bays",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T07:14:00-06:00",
+      "expiresAt": "2026-12-23T08:15:00-06:00",
+      "instruction": "Move to safe harbor until hazardous weather passes.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-9e82348feb3a06b96548d8290011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued December 23 at 6:57AM CST until December 23 at 12:00PM CST by NWS Mobile AL",
+      "originator": "NWS Mobile AL",
+      "severity": "high",
+      "stateCode": "FL",
+      "areaDesc": "Okaloosa, FL,  Santa Rosa, FL",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T06:57:00-06:00",
+      "expiresAt": "2026-12-23T12:00:00-06:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can d",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-3f329ae57a1d5e5ca24718e10011",
+      "eventCode": "SVR",
+      "headline": "Special Marine Warning issued December 23 at 7:46AM EST until December 23 at 9:45AM EST by NWS Tallahassee FL",
+      "originator": "NWS Tallahassee FL",
+      "severity": "high",
+      "stateCode": "AL",
+      "areaDesc": "St. Andrews Bay Waterways,  Coastal waters from Okaloosa-Walton County Line to Mexico Beach out 20 NM",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T07:46:00-05:00",
+      "expiresAt": "2026-12-23T09:45:00-05:00",
+      "instruction": "Move to safe harbor until hazardous weather passes.\n\nMove to safe harbor immediately as gusty winds and high waves are\nexpected.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe h",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-ba1cca1d884ac6cb7f2643550011",
+      "eventCode": "SVR",
+      "headline": "Special Marine Warning issued December 23 at 6:43AM CST until December 23 at 8:15AM CST by NWS Mobile AL",
+      "originator": "NWS Mobile AL",
+      "severity": "high",
+      "stateCode": "AL",
+      "areaDesc": "Pensacola Bay Area including Santa Rosa Sound,  Western Choctawhatchee Bay",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T06:43:00-06:00",
+      "expiresAt": "2026-12-23T08:15:00-06:00",
+      "instruction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-0d8cf8a5a537d9e58237cb500011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued December 23 at 7:40AM EST until December 23 at 1:45PM EST by NWS Tallahassee FL",
+      "originator": "NWS Tallahassee FL",
+      "severity": "high",
+      "stateCode": "FL",
+      "areaDesc": "Bay, FL,  Holmes, FL",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T07:40:00-05:00",
+      "expiresAt": "2026-12-23T13:45:00-05:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pa",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-5cacb1f84c50f0148107a7410011",
+      "eventCode": "TOR",
+      "headline": "Tornado Watch issued December 23 at 6:36AM CST until December 23 at 1:00PM CST by NWS Mobile AL",
+      "originator": "NWS Mobile AL",
+      "severity": "critical",
+      "stateCode": "MS",
+      "areaDesc": "George, MS,  Greene, MS",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-23T06:36:00-06:00",
+      "expiresAt": "2026-12-23T13:00:00-06:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
     {
       "id": "eas-nws-nws-573e13c8c5cd36f9be3b078c0011",
       "eventCode": "TOR",
@@ -11620,97 +11785,13 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-cdb290b273dc1e744a90dbe90011",
-      "eventCode": "TOR",
-      "headline": "Tornado Warning issued December 23 at 7:26AM EST until December 23 at 8:00AM EST by NWS Tallahassee FL",
-      "originator": "NWS Tallahassee FL",
-      "severity": "critical",
-      "stateCode": "FL",
-      "areaDesc": "Bay, FL,  Walton, FL",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T07:26:00-05:00",
-      "expiresAt": "2026-12-23T08:00:00-05:00",
-      "instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.\n\nHeavy rainfall is hiding this tor",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-a4feb3a96a7b2918050d76da0011",
+      "id": "eas-nws-nws-69b028e8875e4fe5a06290a50011",
       "eventCode": "SVR",
-      "headline": "Special Marine Warning issued December 23 at 6:26AM CST until December 23 at 7:15AM CST by NWS Mobile AL",
-      "originator": "NWS Mobile AL",
-      "severity": "high",
-      "stateCode": "AL",
-      "areaDesc": "Pensacola Bay Area including Santa Rosa Sound,  Coastal waters from Okaloosa-Walton County Line to Pensacola FL out 20 NM",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T06:26:00-06:00",
-      "expiresAt": "2026-12-23T07:15:00-06:00",
-      "instruction": "Move to safe harbor until hazardous weather passes.\n\nFrequent lightning is occurring with this storm. If caught on the\nopen water stay below deck if possible, keep away from ungrounded\nmetal objects.\n\nThunderstorms can produce sudden waterspouts. Waterspouts c",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-4908eb91914dc141be28fca00011",
-      "eventCode": "SVR",
-      "headline": "Special Marine Warning issued December 23 at 7:26AM EST until December 23 at 8:15AM EST by NWS Melbourne FL",
-      "originator": "NWS Melbourne FL",
-      "severity": "high",
-      "stateCode": "FL",
-      "areaDesc": "Volusia-Brevard County Line to Sebastian Inlet 20-60 nm",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T07:26:00-05:00",
-      "expiresAt": "2026-12-23T08:15:00-05:00",
-      "instruction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.\n\nReport severe weather to the Coast Guard or nearest law e",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-82b3d05cf4ee9a44900587140011",
-      "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued December 23 at 6:18AM CST until December 23 at 7:15AM CST by NWS Jackson MS",
-      "originator": "NWS Jackson MS",
-      "severity": "high",
-      "stateCode": "LA",
-      "areaDesc": "Concordia, LA,  Adams, MS",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T06:18:00-06:00",
-      "expiresAt": "2026-12-23T07:15:00-06:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. This storm is capable of producing damaging winds.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-7c8e0fcdbde79aafe54ebaf20011",
-      "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued December 23 at 6:14AM CST until December 23 at 7:15AM CST by NWS New Orleans LA",
-      "originator": "NWS New Orleans LA",
-      "severity": "high",
-      "stateCode": "LA",
-      "areaDesc": "East Baton Rouge, LA,  East Feliciana, LA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T06:14:00-06:00",
-      "expiresAt": "2026-12-23T07:15:00-06:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nContinuous cloud to ground lightning is occurring with these storms.\nLightning is one of nature's leading killers. Remember, if you ca",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-1c714778bb99072d7b1c755e0011",
-      "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued December 23 at 7:08AM EST until December 23 at 8:15AM EST by NWS Tallahassee FL",
-      "originator": "NWS Tallahassee FL",
-      "severity": "high",
-      "stateCode": "FL",
-      "areaDesc": "Bay, FL,  Walton, FL",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T07:08:00-05:00",
-      "expiresAt": "2026-12-23T08:15:00-05:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nTornadoes can develop quickly from severe thunderstorms. Seek shelter\nimmediately in an interior room on the lowest floor of a well-bu",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-69b028e8875e4fe5a06290a50021",
-      "eventCode": "SVR",
-      "headline": "Freeze Watch issued December 23 at 7:06AM EST until December 26 at 9:00AM EST by NWS Jacksonville FL",
+      "headline": "Freeze Watch issued December 23 at 7:06AM EST until December 25 at 8:00AM EST by NWS Jacksonville FL",
       "originator": "NWS Jacksonville FL",
       "severity": "high",
       "stateCode": "FL",
-      "areaDesc": "Inland Nassau,  Union",
+      "areaDesc": "Suwannee,  Baker",
       "channel": "NOAA NWS / IPAWS CAP",
       "issuedAt": "2026-12-23T07:06:00-05:00",
       "expiresAt": "2026-12-24T04:00:00-05:00",
@@ -11730,66 +11811,10 @@
       "expiresAt": "2026-12-24T04:00:00-05:00",
       "instruction": "Take steps now to protect tender plants from the cold.\n\nTo prevent water pipes from freezing; wrap or drain or allow them to\ndrip slowly.",
       "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-69b028e8875e4fe5a06290a50011",
-      "eventCode": "SVR",
-      "headline": "Freeze Watch issued December 23 at 7:06AM EST until December 25 at 8:00AM EST by NWS Jacksonville FL",
-      "originator": "NWS Jacksonville FL",
-      "severity": "high",
-      "stateCode": "FL",
-      "areaDesc": "Suwannee,  Baker",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T07:06:00-05:00",
-      "expiresAt": "2026-12-24T04:00:00-05:00",
-      "instruction": "Take steps now to protect tender plants from the cold.\n\nTo prevent water pipes from freezing; wrap or drain or allow them to\ndrip slowly.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-82a45413b8729242ee32c25a0031",
-      "eventCode": "SVR",
-      "headline": "Storm Warning issued December 23 at 3:05AM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
-      "originator": "NWS Juneau AK",
-      "severity": "high",
-      "stateCode": "AK",
-      "areaDesc": "Gulf of Alaska South of 57 Degrees North and East of 144 W",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T03:05:00-09:00",
-      "expiresAt": "2026-12-23T21:15:00-09:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-82a45413b8729242ee32c25a0021",
-      "eventCode": "SVR",
-      "headline": "Storm Warning issued December 23 at 3:05AM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
-      "originator": "NWS Juneau AK",
-      "severity": "high",
-      "stateCode": "AK",
-      "areaDesc": "Gulf of Alaska North of 57 Degrees North and East of 144 W",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T03:05:00-09:00",
-      "expiresAt": "2026-12-23T21:15:00-09:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-9688589c7b2bedd53555f0710011",
-      "eventCode": "FFW",
-      "headline": "Flash Flood Warning issued December 23 at 5:42AM CST until December 23 at 8:45AM CST by NWS Mobile AL",
-      "originator": "NWS Mobile AL",
-      "severity": "high",
-      "stateCode": "AL",
-      "areaDesc": "Covington, AL,  Okaloosa, FL",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-23T05:42:00-06:00",
-      "expiresAt": "2026-12-23T08:45:00-06:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can d",
-      "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-23 12:33:00 UTC",
+    "observedAt": "2026-12-23 13:40:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
