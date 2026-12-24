@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T12:01:42.751Z",
+  "timestamp": "2026-12-24T12:57:35.397Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-24T12:01:42.898Z",
-      "startedAt": "2026-12-24T12:01:42.898Z",
+      "updatedAt": "2026-12-24T12:57:35.578Z",
+      "startedAt": "2026-12-24T12:57:35.578Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-24T12:01:42.898Z",
-      "startedAt": "2026-12-24T12:01:42.898Z",
+      "updatedAt": "2026-12-24T12:57:35.578Z",
+      "startedAt": "2026-12-24T12:57:35.578Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -66,26 +66,193 @@
       }
     },
     {
-      "id": "nws-95b75e49ee606aa787175c900011",
-      "title": "Severe Thunderstorm Warning — NY",
-      "category": "weather",
+      "id": "faa-lga-ground-delay",
+      "title": "LGA FAA Ground Delay Program",
+      "category": "airports",
       "severity": "high",
       "status": "active",
       "stateCode": "NY",
       "stateName": "New York",
-      "location": "Erie, NY,  Genesee, NY",
-      "lat": 42.98190476190475,
-      "lng": -78.91761904761903,
-      "summary": "Severe Thunderstorm Warning issued December 24 at 6:53AM EST until December 24 at 8:00AM EST by NWS Buffalo NY",
-      "details": "SVRBUF\n\nThe National Weather Service in Buffalo has issued a\n\n* Severe Thunderstorm Warning for...\nNorthwestern Wyoming County in western New York...\nErie County in western New York...\nNiagara County in western New York...\nOrleans County in western New York...\nGenesee County in western New York...\n\n* Until 800 AM EST.\n\n* At 653 AM EST, severe thunderstorms were located along a line\nextending from near Niagara Falls to near Erie Basin Marina to\nAngola, moving northeast at 45 mph.\n\nHAZARD...60 mph wind gusts.\n\nSOURCE...Radar indicated.\n\nIMPACT...Expect dam",
-      "source": "NWS Buffalo NY",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T06:53:00-05:00",
-      "startedAt": "2026-12-24T06:53:00-05:00",
-      "advisoryAction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+      "location": "LaGuardia Airport (LGA)",
+      "lat": 40.7769,
+      "lng": -73.874,
+      "summary": "Wind · Avg delay 34 min.",
+      "details": "Verified live FAA National Airspace System (NAS) advisory for LaGuardia Airport (LGA): FAA Ground Delay Program (34 min avg) · Wind.",
+      "source": "FAA NAS Status",
+      "sourceUrl": "https://nasstatus.faa.gov/",
+      "updatedAt": "2026-12-24T12:57:35.578Z",
+      "startedAt": "2026-12-24T12:57:35.578Z",
+      "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
-        "Certainty": "Observed",
+        "Airport": "LGA",
+        "Status": "GROUND DELAY",
+        "Avg Delay": "34 min"
+      }
+    },
+    {
+      "id": "nws-7d1e3efcf9b83b090037d8b00011",
+      "title": "Special Marine Warning — VA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "VA",
+      "stateName": "Virginia",
+      "location": "Waters from Cape Hatteras to Ocracoke Inlet NC from 20 to 60 NM",
+      "lat": 34.626,
+      "lng": -74.92,
+      "summary": "Special Marine Warning issued December 24 at 7:56AM EST until December 24 at 9:00AM EST by NWS Newport/Morehead City NC",
+      "details": "SMWMHX\n\nThe National Weather Service in Newport has issued a\n\n* Special Marine Warning for...\nWaters from Cape Hatteras to Ocracoke Inlet NC from 20 to 60 NM...\n\n* Until 900 AM EST.\n\n* At 756 AM EST, a severe thunderstorm capable of producing\nwaterspouts was located 43 nm southeast of Monitor Marine\nSanctuary, moving north at 35 knots.\n\nHAZARD...Waterspouts and wind gusts in excess of 50 knots.\n\nSOURCE...Radar.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Boats could suffer significant structural\ndamage in high winds",
+      "source": "NWS Newport/Morehead City NC",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T07:56:00-05:00",
+      "startedAt": "2026-12-24T07:56:00-05:00",
+      "advisoryAction": "Thunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+      "metrics": {
+        "Certainty": "Likely",
         "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-4b310fc18958cdc0ad5629790011",
+      "title": "Special Marine Warning — DE",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "DE",
+      "stateName": "Delaware",
+      "location": "Coastal waters from Cape May NJ to Cape Henlopen DE out 20 NM,  Coastal waters from Cape Henlopen to Fenwick Island DE out 20 NM",
+      "lat": 38.52499999999999,
+      "lng": -74.995,
+      "summary": "Special Marine Warning issued December 24 at 7:48AM EST until December 24 at 8:30AM EST by NWS Mount Holly NJ",
+      "details": "SMWPHI\n\nThe National Weather Service in Mount Holly has issued a\n\n* Special Marine Warning for...\nCoastal waters from Cape May NJ to Cape Henlopen DE out 20 NM...\nCoastal waters from Cape Henlopen to Fenwick Island DE out 20 NM...\nWaters from Cape May NJ to Fenwick Island DE from 20 to 60 NM...\n\n* Until 830 AM EST.\n\n* At 748 AM EST, a severe thunderstorm capable of producing\nwaterspouts was located near Fenwick Island, moving northeast at 30\nknots.\n\nHAZARD...Waterspouts and wind gusts to nearly 50 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts c",
+      "source": "NWS Mount Holly NJ",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T07:48:00-05:00",
+      "startedAt": "2026-12-24T07:48:00-05:00",
+      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-68c3c530c3a075b2a6c17b6d0011",
+      "title": "Special Marine Warning — NC",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NC",
+      "stateName": "North Carolina",
+      "location": "S of Ocracoke Inlet NC to Cape Lookout NC out to 20 NM,  S of Cape Lookout NC to Surf City NC out to 20 NM",
+      "lat": 34.232,
+      "lng": -76.612,
+      "summary": "Special Marine Warning issued December 24 at 7:43AM EST until December 24 at 9:15AM EST by NWS Newport/Morehead City NC",
+      "details": "SMWMHX\n\nThe National Weather Service in Newport has issued a\n\n* Special Marine Warning for...\nS of Cape Lookout NC to Surf City NC out to 20 NM...\nS of Ocracoke Inlet NC to Cape Lookout NC out to 20 NM...\nWaters from Cape Lookout  to Surf City NC from 20 to 60 NM...\nWaters from Ocracoke Inlet to Cape Lookout NC from 20 to 60 NM...\n\n* Until 915 AM EST.\n\n* At 743 AM EST, a severe thunderstorm capable of producing\nwaterspouts was located 15 nm southwest of Big Ten Fathom, moving\nnortheast at 30 knots.\n\nHAZARD...Waterspouts and wind gusts to nearly 50 knots.",
+      "source": "NWS Newport/Morehead City NC",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T07:43:00-05:00",
+      "startedAt": "2026-12-24T07:43:00-05:00",
+      "advisoryAction": "Boaters should seek safe harbor immediately until this storm passes.\nWind gusts to nearly 50 knots, high waves, dangerous lightning, and\nheavy rain are possible with this storm.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Se",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-fd878412c7dd349e50870e7b0011",
+      "title": "Flood Warning — CT",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CT",
+      "stateName": "Connecticut",
+      "location": "Hartford, CT",
+      "lat": 41.81,
+      "lng": -72.80000000000001,
+      "summary": "Flood Warning issued December 24 at 7:25AM EST until December 26 at 10:00AM EST by NWS Boston/Norton MA",
+      "details": "...The National Weather Service in Norton has issued a Flood Warning\nfor the following rivers in Connecticut...\n\nFarmington River At Simsbury affecting Hartford County.\n\nFor the Farmington River...including Unionville, Simsbury,\nTariffville...Minor flooding is forecast.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 730 PM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Farmington River at Simsbury.\n\n* WHEN...From Friday afternoon to Saturday morning.\n\n* ADDITIONAL DETAILS...\n- At 6:30 AM",
+      "source": "NWS Boston/Norton MA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T07:25:00-05:00",
+      "startedAt": "2026-12-25T16:25:00-05:00",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-cdb155a0b75e2267d2bb804f0011",
+      "title": "Flood Warning — NJ",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NJ",
+      "stateName": "New Jersey",
+      "location": "Mercer, NJ,  Middlesex, NJ",
+      "lat": 40.292142857142856,
+      "lng": -74.2807142857143,
+      "summary": "Flood Warning issued December 24 at 7:25AM EST until December 24 at 11:30AM EST by NWS Mount Holly NJ",
+      "details": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Eastern Mercer County in central New Jersey...\nMonmouth County in central New Jersey...\nSoutheastern Middlesex County in northern New Jersey...\nNorthern Ocean County in southern New Jersey...\n\n* WHEN...Until 1130 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Expect many\nareas of slow moving or standing water.\n\n* ADDITIONAL DETAILS...\n- At 724 AM EST, Doppler radar indicated heavy rain. Flooding is\nongo",
+      "source": "NWS Mount Holly NJ",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T07:25:00-05:00",
+      "startedAt": "2026-12-24T07:25:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-3fb0be8ea874733b271add8d0011",
+      "title": "Flash Flood Warning — MD",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "MD",
+      "stateName": "Maryland",
+      "location": "Wicomico, MD,  Worcester, MD",
+      "lat": 38.24636363636364,
+      "lng": -75.22909090909091,
+      "summary": "Flash Flood Warning issued December 24 at 7:24AM EST until December 24 at 10:30AM EST by NWS Wakefield VA",
+      "details": "FFWAKQ\n\nThe National Weather Service in Wakefield has issued a\n\n* Flash Flood Warning for...\nWicomico County in southeastern Maryland...\nWorcester County in southeastern Maryland...\nNorthern Accomack County in southeastern Virginia...\n\n* Until 1030 AM EST.\n\n* At 724 AM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 1 and 2 inches of rain\nhave fallen. The expected rainfall rate is 2 to 3 inches in 1 hour.\nAdditional rainfall amounts of 2 to 3 inches are possible in the\nwarned area. Flash flooding is ongoing",
+      "source": "NWS Wakefield VA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T07:24:00-05:00",
+      "startedAt": "2026-12-24T07:24:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report flooding by calling 757-899-2415, posting to the NWS\nWakefield Facebook page, or using X @NWSWAKEFIELDVA.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-b5180150471d3511cc4aeb170011",
+      "title": "Flood Warning — NJ",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NJ",
+      "stateName": "New Jersey",
+      "location": "Burlington, NJ,  Camden, NJ",
+      "lat": 39.97428571428571,
+      "lng": -74.89047619047619,
+      "summary": "Flood Warning issued December 24 at 7:21AM EST until December 24 at 11:15AM EST by NWS Mount Holly NJ",
+      "details": "* WHAT...Urban areas and small streams flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Northern Burlington County in southern New Jersey...\nCamden County in southern New Jersey...\nNorth Central Gloucester County in southern New Jersey...\n\n* WHEN...Until 1115 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 720 AM EST, Doppler radar indicated heavy rain. Flooding i",
+      "source": "NWS Mount Holly NJ",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T07:21:00-05:00",
+      "startedAt": "2026-12-24T07:21:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
         "Severity": "Severe"
       }
     },
@@ -107,30 +274,6 @@
       "updatedAt": "2026-12-24T06:52:00-05:00",
       "startedAt": "2026-12-24T06:52:00-05:00",
       "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nExcessive runoff from heavy rainfall will cause flooding of urban\nareas, highways, streets and underpasses as well as other drainage\nareas and low lying spots.\n\nIf you are in a basement, be prepared to mo",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-46391881a017298536b33f930011",
-      "title": "Special Marine Warning — NC",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "NC",
-      "stateName": "North Carolina",
-      "location": "S of Cape Lookout NC to Surf City NC out to 20 NM,  Waters from Cape Lookout  to Surf City NC from 20 to 60 NM",
-      "lat": 34.12,
-      "lng": -76.82000000000001,
-      "summary": "Special Marine Warning issued December 24 at 6:48AM EST until December 24 at 7:45AM EST by NWS Newport/Morehead City NC",
-      "details": "SMWMHX\n\nThe National Weather Service in Newport has issued a\n\n* Special Marine Warning for...\nS of Cape Lookout NC to Surf City NC out to 20 NM...\nWaters from Cape Lookout  to Surf City NC from 20 to 60 NM...\n\n* Until 745 AM EST.\n\n* At 647 AM EST, a severe thunderstorm capable of producing\nwaterspouts was located 28 nm east of Wr2, moving northeast at 30\nknots.\n\nHAZARD...Waterspouts and wind gusts to nearly 50 knots.\n\nSOURCE...Radar.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly",
-      "source": "NWS Newport/Morehead City NC",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T06:48:00-05:00",
-      "startedAt": "2026-12-24T06:48:00-05:00",
-      "advisoryAction": "Boaters should seek safe harbor immediately until this storm passes.\nWind gusts to nearly 50 knots, high waves, dangerous lightning, and\nheavy rain are possible with this storm.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Se",
       "metrics": {
         "Certainty": "Likely",
         "Urgency": "Immediate",
@@ -472,30 +615,6 @@
       }
     },
     {
-      "id": "nws-d187ca3bddb85e6263aaf9e30011",
-      "title": "Flash Flood Warning — NC",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "NC",
-      "stateName": "North Carolina",
-      "location": "Carteret, NC,  Onslow, NC",
-      "lat": 34.592499999999994,
-      "lng": -77.33833333333334,
-      "summary": "Flash Flood Warning issued December 24 at 5:00AM EST until December 24 at 8:00AM EST by NWS Newport/Morehead City NC",
-      "details": "FFWMHX\n\nThe National Weather Service in Newport/Morehead City has issued a\n\n* Flash Flood Warning for...\nSouthwestern Carteret County in eastern North Carolina...\nSoutheastern Onslow County in eastern North Carolina...\n\n* Until 800 AM EST.\n\n* At 500 AM EST, Doppler radar indicated heavy rain across the warned\narea. Between 1 and 3 inches of rain have fallen. Additional\nrainfall amounts of 1 to 2 inches are possible in the warned area.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar in",
-      "source": "NWS Newport/Morehead City NC",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T05:00:00-05:00",
-      "startedAt": "2026-12-24T05:00:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this informati",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-0a1578369ba60fff851d13b00011",
       "title": "Flood Warning — NJ",
       "category": "weather",
@@ -544,30 +663,6 @@
       }
     },
     {
-      "id": "nws-5340478d12c0dab1e0b6f4bd0011",
-      "title": "Flood Warning — NJ",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "NJ",
-      "stateName": "New Jersey",
-      "location": "Essex, NJ,  Morris, NJ",
-      "lat": 40.90428571428571,
-      "lng": -74.27285714285713,
-      "summary": "Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ",
-      "details": "...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nPassaic River Above Singac affecting Morris, Essex and Passaic\nCounties.\n\nPassaic River At Pine Brook affecting Morris, Essex and Passaic\nCounties.\n\nFor the Passaic River...including Pine Brook, Singac...Moderate\nflooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Passaic River above Singac.\n\n* WHEN...From late tonight until further notice.\n\n* IMPACTS...At 10.0 feet, Two Bridges Road in Fairfield begins to\nflood. Finns D",
-      "source": "NWS Mount Holly NJ",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T04:31:00-05:00",
-      "startedAt": "2026-12-25T01:00:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this info",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-5340478d12c0dab1e0b6f4bd0021",
       "title": "Flood Warning — NJ",
       "category": "weather",
@@ -584,6 +679,30 @@
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-24T04:31:00-05:00",
       "startedAt": "2026-12-25T04:00:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this info",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-5340478d12c0dab1e0b6f4bd0011",
+      "title": "Flood Warning — NJ",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NJ",
+      "stateName": "New Jersey",
+      "location": "Essex, NJ,  Morris, NJ",
+      "lat": 40.90428571428571,
+      "lng": -74.27285714285713,
+      "summary": "Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ",
+      "details": "...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nPassaic River Above Singac affecting Morris, Essex and Passaic\nCounties.\n\nPassaic River At Pine Brook affecting Morris, Essex and Passaic\nCounties.\n\nFor the Passaic River...including Pine Brook, Singac...Moderate\nflooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Passaic River above Singac.\n\n* WHEN...From late tonight until further notice.\n\n* IMPACTS...At 10.0 feet, Two Bridges Road in Fairfield begins to\nflood. Finns D",
+      "source": "NWS Mount Holly NJ",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-24T04:31:00-05:00",
+      "startedAt": "2026-12-25T01:00:00-05:00",
       "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this info",
       "metrics": {
         "Certainty": "Likely",
@@ -633,102 +752,6 @@
       "updatedAt": "2026-12-24T03:46:00-05:00",
       "startedAt": "2026-12-24T03:46:00-05:00",
       "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergenc",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-d99e412eb68b0e589b1029780011",
-      "title": "Flood Warning — GA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "GA",
-      "stateName": "Georgia",
-      "location": "Atkinson, GA,  Coffee, GA",
-      "lat": 31.49095238095238,
-      "lng": -83.04047619047618,
-      "summary": "Flood Warning issued December 24 at 3:45AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL",
-      "details": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northwestern Atkinson County in southeastern Georgia...\nCentral Coffee County in southeastern Georgia...\nSouthwestern Jeff Davis County in southeastern Georgia...\n\n* WHEN...Until 1245 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Numerous roads\nremain closed due to flooding. Expect many areas of slow moving or\nstanding water. It will take several hours for all the water from\nthese storms to wo",
-      "source": "NWS Jacksonville FL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T03:45:00-05:00",
-      "startedAt": "2026-12-24T03:45:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-3787ceaf6d9c43d62b121ecd0011",
-      "title": "Flood Warning — PA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "PA",
-      "stateName": "Pennsylvania",
-      "location": "Perry, PA",
-      "lat": 40.345,
-      "lng": -77.19166666666666,
-      "summary": "Flood Warning issued December 24 at 3:40AM EST until December 24 at 10:00PM EST by NWS State College PA",
-      "details": "...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSherman Creek at Shermans Dale affecting Perry County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Sherman Creek at Shermans Dale.\n\n* WHEN...Until this evening.\n\n* IMPACTS...At 9.0 feet, Several homes along Creek Road are affected\nby high water.\n\n* ADDITIONAL DETAILS...\n- At 3:15 AM EST Thursday the stage was 5.6 feet.\n- Forecast...The river is expected to rise above flood stage this\nmorning to a crest of 9.6 feet this afternoon. ",
-      "source": "NWS State College PA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T03:40:00-05:00",
-      "startedAt": "2026-12-24T03:40:00-05:00",
-      "advisoryAction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued by this afternoon.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-7f44ebc1026a6b5068008ca50011",
-      "title": "Flood Warning — PA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "PA",
-      "stateName": "Pennsylvania",
-      "location": "Dauphin, PA,  Lebanon, PA",
-      "lat": 40.31285714285714,
-      "lng": -76.65571428571427,
-      "summary": "Flood Warning issued December 24 at 3:36AM EST until December 26 at 4:00AM EST by NWS State College PA",
-      "details": "...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSwatara Creek near Hershey affecting Dauphin and Lebanon Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Swatara Creek near Hershey.\n\n* WHEN...From early this morning to late Friday night.\n\n* IMPACTS...At 8.0 feet, The right, or north bank overflows. Several\nroads are affected.\n\n* ADDITIONAL DETAILS...\n- At 2:45 AM EST Thursday the stage was 2.8 feet.\n- Forecast...The river is expected to rise above flood stage late\nthis aft",
-      "source": "NWS State College PA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T03:36:00-05:00",
-      "startedAt": "2026-12-24T03:36:00-05:00",
-      "advisoryAction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued by this afternoon.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-c88a67c117a9397ac8bf54a50011",
-      "title": "Flood Warning — PA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "PA",
-      "stateName": "Pennsylvania",
-      "location": "Lebanon, PA,  Schuylkill, PA",
-      "lat": 40.46,
-      "lng": -76.51714285714286,
-      "summary": "Flood Warning issued December 24 at 3:33AM EST until December 26 at 2:00AM EST by NWS State College PA",
-      "details": "...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSwatara Creek at Harper Tavern affecting Lebanon and Schuylkill\nCounties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Swatara Creek at Harper Tavern.\n\n* WHEN...From early this morning to late Friday night.\n\n* IMPACTS...At 12.0 feet, A number of secondary roads are closed,\nresulting in some evacuations. A few homes are flooded.\n\n* ADDITIONAL DETAILS...\n- At 3:15 AM EST Thursday the stage was 3.1 feet.\n- Forecast...The river is expe",
-      "source": "NWS State College PA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-24T03:33:00-05:00",
-      "startedAt": "2026-12-24T03:33:00-05:00",
-      "advisoryAction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued by this afternoon.",
       "metrics": {
         "Certainty": "Likely",
         "Urgency": "Expected",
@@ -1089,6 +1112,30 @@
       }
     },
     {
+      "id": "faa-lga-delays",
+      "title": "LGA FAA Flight Delays",
+      "category": "airports",
+      "severity": "elevated",
+      "status": "active",
+      "stateCode": "NY",
+      "stateName": "New York",
+      "location": "LaGuardia Airport (LGA)",
+      "lat": 40.7769,
+      "lng": -73.874,
+      "summary": "WX:Wind · Avg delay 16 min.",
+      "details": "Verified live FAA National Airspace System (NAS) advisory for LaGuardia Airport (LGA): Arrival/departure delays reported · WX:Wind.",
+      "source": "FAA NAS Status",
+      "sourceUrl": "https://nasstatus.faa.gov/",
+      "updatedAt": "2026-12-24T12:57:35.578Z",
+      "startedAt": "2026-12-24T12:57:35.578Z",
+      "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
+      "metrics": {
+        "Airport": "LGA",
+        "Status": "DELAYS",
+        "Avg Delay": "16 min"
+      }
+    },
+    {
       "id": "usgs-eq-aka2026zjycbx",
       "title": "M3.9 Earthquake — 44 km NNW of Juneau, Alaska",
       "category": "seismic",
@@ -1126,12 +1173,58 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88x",
-      "updatedAt": "2026-12-24T11:46:30.409Z",
+      "updatedAt": "2026-12-24T12:54:17.122Z",
       "startedAt": "2026-12-24T01:53:34.740Z",
       "metrics": {
         "Magnitude": "M3.0",
         "Depth": "2.6 km",
         "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-ci41379807",
+      "title": "M2.8 Earthquake — 20 km SSW of San Pedro, CA",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "20 km SSW of San Pedro, CA",
+      "lat": 33.563,
+      "lng": -118.35667,
+      "summary": "Magnitude 2.8 earthquake detected at 0.6 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379807",
+      "updatedAt": "2026-12-24T12:51:56.973Z",
+      "startedAt": "2026-12-24T12:48:29.880Z",
+      "metrics": {
+        "Magnitude": "M2.8",
+        "Depth": "0.6 km",
+        "Status": "automatic"
+      }
+    },
+    {
+      "id": "usgs-eq-nc75483186",
+      "title": "M2.9 Earthquake — 11 km S of South Lake Tahoe, CA",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "11 km S of South Lake Tahoe, CA",
+      "lat": 38.8296661376953,
+      "lng": -120.004165649414,
+      "summary": "Magnitude 2.9 earthquake detected at 7.4 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483186",
+      "updatedAt": "2026-12-24T12:07:07.796Z",
+      "startedAt": "2026-12-24T00:35:54.960Z",
+      "metrics": {
+        "Magnitude": "M2.9",
+        "Depth": "7.4 km",
+        "Status": "automatic"
       }
     },
     {
@@ -1250,29 +1343,6 @@
       }
     },
     {
-      "id": "usgs-eq-nc75483186",
-      "title": "M2.9 Earthquake — 11 km S of South Lake Tahoe, CA",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "11 km S of South Lake Tahoe, CA",
-      "lat": 38.8296661376953,
-      "lng": -120.004165649414,
-      "summary": "Magnitude 2.9 earthquake detected at 7.4 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483186",
-      "updatedAt": "2026-12-24T06:41:29.342Z",
-      "startedAt": "2026-12-24T00:35:54.960Z",
-      "metrics": {
-        "Magnitude": "M2.9",
-        "Depth": "7.4 km",
-        "Status": "automatic"
-      }
-    },
-    {
       "id": "usgs-eq-nc75483181",
       "title": "M2.7 Earthquake — 3 km NE of San Ramon, CA",
       "category": "seismic",
@@ -1386,29 +1456,6 @@
         "Depth": "5.4 km",
         "Status": "automatic"
       }
-    },
-    {
-      "id": "usgs-eq-aka2026zjdoxo",
-      "title": "M2.7 Earthquake — 9 km SSE of Susitna North, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "9 km SSE of Susitna North, Alaska",
-      "lat": 62.082,
-      "lng": -149.812,
-      "summary": "Magnitude 2.7 earthquake detected at 49.8 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjdoxo",
-      "updatedAt": "2026-12-23T20:55:28.248Z",
-      "startedAt": "2026-12-23T20:53:11.834Z",
-      "metrics": {
-        "Magnitude": "M2.7",
-        "Depth": "49.8 km",
-        "Status": "automatic"
-      }
     }
   ],
   "services": [
@@ -1421,10 +1468,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 839,
+      "latencyMs": 1113,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-24T12:01:43.244Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.095Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1439,10 +1486,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 613,
+      "latencyMs": 872,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-24T12:01:43.245Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.095Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1457,10 +1504,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 675,
+      "latencyMs": 906,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.246Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.096Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1475,12 +1522,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 791,
+      "latencyMs": 1137,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.247Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.096Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1520,12 +1567,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 999,
+      "latencyMs": 1354,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.247Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.097Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1540,12 +1587,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 974,
+      "latencyMs": 1242,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.250Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.098Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1560,10 +1607,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1084,
+      "latencyMs": 1369,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.251Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.099Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1579,10 +1626,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1085,
+      "latencyMs": 1327,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.251Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.100Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1597,10 +1644,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1082,
+      "latencyMs": 1367,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.252Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.100Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1616,10 +1663,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1199,
+      "latencyMs": 1513,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.253Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1635,10 +1682,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1173,
+      "latencyMs": 1508,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.253Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1655,10 +1702,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1332,
+      "latencyMs": 1677,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-24T12:01:43.254Z",
+      "lastCheckedAt": "2026-12-24T12:57:36.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1673,10 +1720,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 413,
+      "latencyMs": 450,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-24T12:01:44.587Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.778Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1693,12 +1740,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 812,
+      "latencyMs": 864,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.587Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.779Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1715,10 +1762,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 417,
+      "latencyMs": 452,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.588Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.780Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1734,10 +1781,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 445,
+      "latencyMs": 647,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.589Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.780Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1776,10 +1823,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 393,
+      "latencyMs": 509,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-24T12:01:44.589Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.781Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1795,10 +1842,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 516,
+      "latencyMs": 610,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-24T12:01:44.590Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.782Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1814,10 +1861,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 609,
+      "latencyMs": 754,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.590Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.782Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1833,10 +1880,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 581,
+      "latencyMs": 676,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.591Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.783Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1851,10 +1898,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 721,
+      "latencyMs": 555,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.591Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.783Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1869,10 +1916,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 650,
+      "latencyMs": 872,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.592Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.784Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1888,10 +1935,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 687,
+      "latencyMs": 888,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.592Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.785Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1901,37 +1948,47 @@
       "id": "treasury-prime",
       "name": "Treasury Prime Banking Rails",
       "category": "banking",
-      "status": "operational",
+      "status": "degraded",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 723,
-      "activeIncidentTitle": "Treasury Prime Production APIs Unavailable",
-      "activeIncidentStartedAt": "2026-12-21T19:46:03.540Z",
-      "statusNote": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+      "latencyMs": 972,
+      "activeIncidentTitle": "Specific Bank Partners Core Connectivity:  OMB and First Bank",
+      "activeIncidentStartedAt": "2026-12-24T12:50:43.139Z",
+      "statusNote": "Partially Degraded Service — Specific Bank Partners Core Connectivity:  OMB and First Bank",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-24T12:01:44.593Z",
+      "lastCheckedAt": "2026-12-24T12:57:37.786Z",
       "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "severityScore": 56,
+      "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-treasury-prime-1797981250713",
+        "id": "diff-svc-note-treasury-prime-1798117055397",
         "entityId": "treasury-prime",
         "entityName": "Treasury Prime Banking Rails",
         "field": "statusNote",
-        "previousText": "Partial System Outage — Treasury Prime Production APIs Unavailable",
-        "currentText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+        "previousText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+        "currentText": "Partially Degraded Service — Specific Bank Partners Core Connectivity: OMB and First Bank",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "specific",
+          "bank",
+          "partners",
+          "core",
+          "connectivity"
         ],
         "removedTerms": [
-          "partial",
-          "system",
-          "outage"
+          "systems",
+          "operational",
+          "treasury",
+          "prime",
+          "production",
+          "apis",
+          "unavailable"
         ],
-        "detectedAt": "2026-12-22T23:14:10.713Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.treasuryprime.com/"
       }
     },
@@ -1944,10 +2001,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 324,
+      "latencyMs": 356,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-24T12:01:45.399Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.759Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1984,10 +2041,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 284,
+      "latencyMs": 435,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.400Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.760Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2002,10 +2059,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 385,
+      "latencyMs": 504,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.401Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.761Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2020,10 +2077,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 406,
+      "latencyMs": 497,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-24T12:01:45.401Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.761Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2038,12 +2095,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 421,
+      "latencyMs": 601,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.402Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.762Z",
       "reachable": true,
       "severityScore": 65,
       "severityTier": "high",
@@ -2078,10 +2135,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 483,
+      "latencyMs": 589,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.402Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.762Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2097,12 +2154,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 667,
+      "latencyMs": 673,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.403Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.763Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2138,10 +2195,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 630,
+      "latencyMs": 715,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.403Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.763Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2157,10 +2214,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 617,
+      "latencyMs": 728,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.403Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.764Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2175,10 +2232,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 699,
+      "latencyMs": 799,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.404Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.764Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2194,10 +2251,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 712,
+      "latencyMs": 914,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.404Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.764Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2212,10 +2269,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 790,
+      "latencyMs": 867,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-24T12:01:45.405Z",
+      "lastCheckedAt": "2026-12-24T12:57:38.765Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2231,10 +2288,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 226,
+      "latencyMs": 265,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-24T12:01:46.196Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.678Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2250,12 +2307,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 261,
+      "latencyMs": 321,
       "activeIncidentTitle": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "activeIncidentStartedAt": "2026-12-23T11:39:39.892Z",
       "statusNote": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-24T12:01:46.196Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.679Z",
       "reachable": true,
       "severityScore": 76,
       "severityTier": "high",
@@ -2294,41 +2351,35 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 320,
-      "activeIncidentTitle": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
-      "activeIncidentStartedAt": "2026-12-14T07:34:11.907-08:00",
-      "statusNote": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "latencyMs": 469,
+      "activeIncidentTitle": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "activeIncidentStartedAt": "2026-12-24T04:48:16.105-08:00",
+      "statusNote": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-24T12:01:46.197Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.680Z",
       "reachable": true,
-      "severityScore": 72,
+      "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2342,12 +2393,12 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 403,
+      "latencyMs": 519,
       "activeIncidentTitle": "Bandwidth Local Market Impairment - 464 - Madisonville, KY",
       "activeIncidentStartedAt": "2026-12-23T16:34:41.732-05:00",
       "statusNote": "Partial System Outage — Bandwidth Local Market Impairment - 464 - Madisonville, KY",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-24T12:01:46.198Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.680Z",
       "reachable": true,
       "severityScore": 91,
       "severityTier": "critical",
@@ -2385,10 +2436,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 384,
+      "latencyMs": 533,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-24T12:01:46.198Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.681Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2403,10 +2454,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 480,
+      "latencyMs": 569,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-24T12:01:46.199Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.681Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2422,10 +2473,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 475,
+      "latencyMs": 601,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-24T12:01:46.199Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.682Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2441,10 +2492,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 802,
+      "latencyMs": 985,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-24T12:01:46.199Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.682Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2460,10 +2511,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 4483,
+      "latencyMs": 1074,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-24T12:01:46.200Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.682Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2478,10 +2529,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 584,
+      "latencyMs": 758,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-24T12:01:46.200Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.683Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2496,10 +2547,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 634,
+      "latencyMs": 688,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-24T12:01:46.200Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.683Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2514,10 +2565,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 591,
+      "latencyMs": 841,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-24T12:01:46.201Z",
+      "lastCheckedAt": "2026-12-24T12:57:39.684Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2550,10 +2601,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 330,
+      "latencyMs": 432,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.685Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.760Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2587,10 +2638,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 364,
+      "latencyMs": 424,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-24T12:01:50.686Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.761Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2605,12 +2656,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 468,
+      "latencyMs": 446,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.687Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.761Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2625,10 +2676,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 538,
+      "latencyMs": 649,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.687Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.762Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2644,10 +2695,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 607,
+      "latencyMs": 680,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.688Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.762Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2684,10 +2735,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 431,
+      "latencyMs": 649,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.688Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.763Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2704,10 +2755,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 830,
+      "latencyMs": 992,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.689Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.764Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2723,10 +2774,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 683,
+      "latencyMs": 720,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.689Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.764Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2742,10 +2793,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 591,
+      "latencyMs": 742,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.689Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.765Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2761,10 +2812,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 647,
+      "latencyMs": 747,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-24T12:01:50.690Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.765Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2797,10 +2848,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 706,
+      "latencyMs": 907,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-24T12:01:50.690Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.766Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2817,10 +2868,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 993,
+      "latencyMs": 783,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-24T12:01:50.690Z",
+      "lastCheckedAt": "2026-12-24T12:57:40.766Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2835,10 +2886,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 253,
+      "latencyMs": 346,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.684Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.757Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2855,10 +2906,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 131,
+      "latencyMs": 84,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-24T12:01:51.685Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.758Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2873,10 +2924,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 112,
+      "latencyMs": 93,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-24T12:01:51.685Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.758Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2891,10 +2942,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 159,
+      "latencyMs": 126,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.686Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.759Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2910,10 +2961,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 378,
+      "latencyMs": 459,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.686Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.759Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2929,10 +2980,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 518,
+      "latencyMs": 529,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.687Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.760Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2948,10 +2999,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 513,
+      "latencyMs": 714,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.687Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.760Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2966,10 +3017,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1131,
+      "latencyMs": 1105,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-24T12:01:51.687Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.761Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2985,10 +3036,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 873,
+      "latencyMs": 699,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.688Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.761Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3004,10 +3055,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 805,
+      "latencyMs": 692,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.688Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.762Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3023,10 +3074,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 641,
+      "latencyMs": 749,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-24T12:01:51.689Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.762Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3041,10 +3092,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 745,
+      "latencyMs": 741,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-24T12:01:51.689Z",
+      "lastCheckedAt": "2026-12-24T12:57:41.762Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3078,10 +3129,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 269,
+      "latencyMs": 431,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-24T12:01:52.819Z",
+      "lastCheckedAt": "2026-12-24T12:57:42.867Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3120,10 +3171,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 361,
+      "latencyMs": 384,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-24T12:01:52.819Z",
+      "lastCheckedAt": "2026-12-24T12:57:42.868Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3140,10 +3191,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 312,
+      "latencyMs": 443,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-24T12:01:52.820Z",
+      "lastCheckedAt": "2026-12-24T12:57:42.869Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3159,10 +3210,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 549,
+      "latencyMs": 708,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-24T12:01:52.821Z",
+      "lastCheckedAt": "2026-12-24T12:57:42.869Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3178,10 +3229,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 445,
+      "latencyMs": 1383,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-24T12:01:52.821Z",
+      "lastCheckedAt": "2026-12-24T12:57:42.870Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3214,6 +3265,12 @@
       "backboneDisrupted": false,
       "affectedServices": [
         {
+          "id": "treasury-prime",
+          "name": "Treasury Prime Banking Rails",
+          "status": "degraded",
+          "category": "banking"
+        },
+        {
           "id": "square",
           "name": "Square POS & Payments",
           "status": "degraded",
@@ -3238,10 +3295,125 @@
           "category": "telecom"
         }
       ],
-      "summary": "4 currently disrupted services share AWS as a documented upstream provider (Square POS & Payments, Kraken Exchange, Twilio SMS & Voice Carrier, Bandwidth U.S. VoIP & 911 Carrier). Verify AWS status before attributing cause."
+      "summary": "5 currently disrupted services share AWS as a documented upstream provider (Treasury Prime Banking Rails, Square POS & Payments, Kraken Exchange, Twilio SMS & Voice Carrier +1 more). Verify AWS status before attributing cause."
     }
   ],
   "newsroomIncidents": [
+    {
+      "id": "auto-treasury-prime-5y28cw40hwm7",
+      "serviceId": "treasury-prime",
+      "entityName": "Treasury Prime Banking Rails",
+      "title": "Specific Bank Partners Core Connectivity:  OMB and First Bank",
+      "category": "banking",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-24T12:50:43.139Z",
+      "acknowledgedAt": "2026-12-24T12:50:43.139Z",
+      "resolvedAt": null,
+      "blastRadius": "Bank Console",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Treasury Prime Banking Rails Status Page",
+          "url": "https://status.treasuryprime.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Treasury Prime Banking Rails Incident Notice",
+          "url": "https://stspg.io/yq6nr0qsn6kk",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-24T12:57:35.397Z",
+      "severityScore": 72,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-treasury-prime-1798117055397",
+        "entityId": "treasury-prime",
+        "entityName": "Treasury Prime Banking Rails",
+        "field": "statusNote",
+        "previousText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+        "currentText": "Partially Degraded Service — Specific Bank Partners Core Connectivity: OMB and First Bank",
+        "addedTerms": [
+          "partially",
+          "degraded",
+          "service",
+          "specific",
+          "bank",
+          "partners",
+          "core",
+          "connectivity"
+        ],
+        "removedTerms": [
+          "systems",
+          "operational",
+          "treasury",
+          "prime",
+          "production",
+          "apis",
+          "unavailable"
+        ],
+        "detectedAt": "2026-12-24T12:57:35.397Z",
+        "sourceUrl": "https://status.treasuryprime.com/"
+      }
+    },
+    {
+      "id": "auto-twilio-xdm09gdz2xhz",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-24T04:48:16.105-08:00",
+      "acknowledgedAt": "2026-12-24T04:48:16.105-08:00",
+      "resolvedAt": null,
+      "blastRadius": "Voice, Europe",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/qjfn95slsc02",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-24T12:57:35.397Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1798117055397",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+        "addedTerms": [
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
+          "audio",
+          "quality",
+          "degradation",
+          "between",
+          "subset",
+          "colombia"
+        ],
+        "detectedAt": "2026-12-24T12:57:35.397Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
     {
       "id": "auto-bandwidth-b94fgncfhbs8",
       "serviceId": "bandwidth",
@@ -3271,8 +3443,8 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
-      "severityScore": 80,
+      "updatedAt": "2026-12-24T12:57:35.397Z",
+      "severityScore": 83,
       "severityTier": "critical",
       "latestWordingDiff": {
         "id": "diff-svc-note-bandwidth-1798062270966",
@@ -3414,31 +3586,25 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3529,7 +3695,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 87,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3580,7 +3746,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 97,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3636,31 +3802,25 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3696,31 +3856,25 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3753,7 +3907,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4428,26 +4582,36 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
-      "severityScore": 60,
+      "updatedAt": "2026-12-24T12:57:35.397Z",
+      "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-treasury-prime-1797981250713",
+        "id": "diff-svc-note-treasury-prime-1798117055397",
         "entityId": "treasury-prime",
         "entityName": "Treasury Prime Banking Rails",
         "field": "statusNote",
-        "previousText": "Partial System Outage — Treasury Prime Production APIs Unavailable",
-        "currentText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+        "previousText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+        "currentText": "Partially Degraded Service — Specific Bank Partners Core Connectivity: OMB and First Bank",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "specific",
+          "bank",
+          "partners",
+          "core",
+          "connectivity"
         ],
         "removedTerms": [
-          "partial",
-          "system",
-          "outage"
+          "systems",
+          "operational",
+          "treasury",
+          "prime",
+          "production",
+          "apis",
+          "unavailable"
         ],
-        "detectedAt": "2026-12-22T23:14:10.713Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.treasuryprime.com/"
       }
     },
@@ -4479,26 +4643,36 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
-      "severityScore": 60,
+      "updatedAt": "2026-12-24T12:57:35.397Z",
+      "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-treasury-prime-1797981250713",
+        "id": "diff-svc-note-treasury-prime-1798117055397",
         "entityId": "treasury-prime",
         "entityName": "Treasury Prime Banking Rails",
         "field": "statusNote",
-        "previousText": "Partial System Outage — Treasury Prime Production APIs Unavailable",
-        "currentText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+        "previousText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+        "currentText": "Partially Degraded Service — Specific Bank Partners Core Connectivity: OMB and First Bank",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "specific",
+          "bank",
+          "partners",
+          "core",
+          "connectivity"
         ],
         "removedTerms": [
-          "partial",
-          "system",
-          "outage"
+          "systems",
+          "operational",
+          "treasury",
+          "prime",
+          "production",
+          "apis",
+          "unavailable"
         ],
-        "detectedAt": "2026-12-22T23:14:10.713Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.treasuryprime.com/"
       }
     },
@@ -4653,31 +4827,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4771,31 +4939,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4831,31 +4993,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4955,31 +5111,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5012,7 +5162,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -5199,31 +5349,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5323,7 +5467,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -5406,31 +5550,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5645,31 +5783,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5873,31 +6005,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5966,31 +6092,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6026,31 +6146,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6120,31 +6234,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6177,7 +6285,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6542,31 +6650,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6602,31 +6704,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6658,7 +6754,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6720,31 +6816,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6826,31 +6916,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7006,31 +7090,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7172,7 +7250,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7242,31 +7320,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7745,31 +7817,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7805,31 +7871,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7865,31 +7925,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8617,31 +8671,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8677,31 +8725,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8800,31 +8842,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8941,7 +8977,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 51,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -8999,31 +9035,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9055,7 +9085,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9088,35 +9118,29 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798097608823",
+        "id": "diff-svc-note-twilio-1798117055397",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Zain Saudi Arabia",
-        "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
         "addedTerms": [
-          "voice",
-          "call",
+          "failures",
+          "bulgaria"
+        ],
+        "removedTerms": [
           "audio",
           "quality",
           "degradation",
           "between",
           "subset",
-          "phone"
+          "colombia"
         ],
-        "removedTerms": [
-          "sms",
-          "delivery",
-          "delays",
-          "zain",
-          "saudi",
-          "arabia"
-        ],
-        "detectedAt": "2026-12-24T07:33:28.823Z",
+        "detectedAt": "2026-12-24T12:57:35.397Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9195,7 +9219,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9223,7 +9247,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9270,7 +9294,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9394,7 +9418,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9427,7 +9451,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9519,7 +9543,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 41,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9547,7 +9571,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9575,7 +9599,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9603,7 +9627,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9631,7 +9655,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9659,7 +9683,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9692,7 +9716,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9725,7 +9749,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9753,7 +9777,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9788,7 +9812,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9816,7 +9840,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9844,7 +9868,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9872,7 +9896,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9900,7 +9924,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9928,7 +9952,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9962,7 +9986,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-24T12:01:42.751Z",
+      "updatedAt": "2026-12-24T12:57:35.397Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9993,6 +10017,105 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-treasury-prime-1798117055397",
+      "entityId": "treasury-prime",
+      "entityName": "Treasury Prime Banking Rails",
+      "field": "statusNote",
+      "previousText": "All Systems Operational — Treasury Prime Production APIs Unavailable",
+      "currentText": "Partially Degraded Service — Specific Bank Partners Core Connectivity: OMB and First Bank",
+      "addedTerms": [
+        "partially",
+        "degraded",
+        "service",
+        "specific",
+        "bank",
+        "partners",
+        "core",
+        "connectivity"
+      ],
+      "removedTerms": [
+        "systems",
+        "operational",
+        "treasury",
+        "prime",
+        "production",
+        "apis",
+        "unavailable"
+      ],
+      "detectedAt": "2026-12-24T12:57:35.397Z",
+      "sourceUrl": "https://status.treasuryprime.com/"
+    },
+    {
+      "id": "diff-svc-title-treasury-prime-1798117055397",
+      "entityId": "treasury-prime",
+      "entityName": "Treasury Prime Banking Rails",
+      "field": "incidentTitle",
+      "previousText": "Treasury Prime Production APIs Unavailable",
+      "currentText": "Specific Bank Partners Core Connectivity: OMB and First Bank",
+      "addedTerms": [
+        "specific",
+        "bank",
+        "partners",
+        "core",
+        "connectivity",
+        "omb",
+        "first"
+      ],
+      "removedTerms": [
+        "treasury",
+        "prime",
+        "production",
+        "apis",
+        "unavailable"
+      ],
+      "detectedAt": "2026-12-24T12:57:35.397Z",
+      "sourceUrl": "https://status.treasuryprime.com/"
+    },
+    {
+      "id": "diff-svc-note-twilio-1798117055397",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "currentText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "addedTerms": [
+        "failures",
+        "bulgaria"
+      ],
+      "removedTerms": [
+        "audio",
+        "quality",
+        "degradation",
+        "between",
+        "subset",
+        "colombia"
+      ],
+      "detectedAt": "2026-12-24T12:57:35.397Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1798117055397",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "currentText": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "addedTerms": [
+        "failures",
+        "bulgaria"
+      ],
+      "removedTerms": [
+        "audio",
+        "quality",
+        "degradation",
+        "between",
+        "subset",
+        "colombia"
+      ],
+      "detectedAt": "2026-12-24T12:57:35.397Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
     {
       "id": "diff-svc-note-cloudflare-1798107658216",
       "entityId": "cloudflare",
@@ -11302,86 +11425,6 @@
       ],
       "detectedAt": "2026-12-22T19:35:44.873Z",
       "sourceUrl": "https://status.unit.co/"
-    },
-    {
-      "id": "diff-svc-note-square-1797968144873",
-      "entityId": "square",
-      "entityName": "Square POS & Payments",
-      "field": "statusNote",
-      "previousText": "Partial System Degradation — Square Credit Card Disruption",
-      "currentText": "Partial System Degradation — Multiple Services Disruption",
-      "addedTerms": [
-        "multiple",
-        "services"
-      ],
-      "removedTerms": [
-        "square",
-        "credit",
-        "card"
-      ],
-      "detectedAt": "2026-12-22T19:35:44.873Z",
-      "sourceUrl": "https://www.issquareup.com/"
-    },
-    {
-      "id": "diff-svc-title-square-1797968144873",
-      "entityId": "square",
-      "entityName": "Square POS & Payments",
-      "field": "incidentTitle",
-      "previousText": "Square Credit Card Disruption",
-      "currentText": "Multiple Services Disruption",
-      "addedTerms": [
-        "multiple",
-        "services"
-      ],
-      "removedTerms": [
-        "square",
-        "credit",
-        "card"
-      ],
-      "detectedAt": "2026-12-22T19:35:44.873Z",
-      "sourceUrl": "https://www.issquareup.com/"
-    },
-    {
-      "id": "diff-svc-note-elevenlabs-1797968144873",
-      "entityId": "elevenlabs",
-      "entityName": "ElevenLabs Voice AI",
-      "field": "statusNote",
-      "previousText": "Partial System Degradation — Intermittent high TTS latency",
-      "currentText": "Partial System Degradation — Elevated Latency and Error Rate for ElevenCreative",
-      "addedTerms": [
-        "elevated",
-        "error",
-        "rate",
-        "elevencreative"
-      ],
-      "removedTerms": [
-        "intermittent",
-        "high",
-        "tts"
-      ],
-      "detectedAt": "2026-12-22T19:35:44.873Z",
-      "sourceUrl": "https://status.elevenlabs.io/"
-    },
-    {
-      "id": "diff-svc-title-elevenlabs-1797968144873",
-      "entityId": "elevenlabs",
-      "entityName": "ElevenLabs Voice AI",
-      "field": "incidentTitle",
-      "previousText": "Intermittent high TTS latency",
-      "currentText": "Elevated Latency and Error Rate for ElevenCreative",
-      "addedTerms": [
-        "elevated",
-        "error",
-        "rate",
-        "elevencreative"
-      ],
-      "removedTerms": [
-        "intermittent",
-        "high",
-        "tts"
-      ],
-      "detectedAt": "2026-12-22T19:35:44.873Z",
-      "sourceUrl": "https://status.elevenlabs.io/"
     }
   ],
   "secFilings": [
@@ -11774,11 +11817,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 60783,
-      "capacityMw": 78624,
+      "demandMw": 62896,
+      "capacityMw": 78169,
       "forecastMw": null,
-      "reserveMarginPct": 22.7,
-      "observedAt": "2026-12-24 05:55:00-0600"
+      "reserveMarginPct": 19.5,
+      "observedAt": "2026-12-24 06:55:00-0600"
     },
     {
       "id": "caiso",
@@ -11794,11 +11837,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 22644,
+      "demandMw": 22890,
       "capacityMw": null,
-      "forecastMw": 22426,
+      "forecastMw": 22721,
       "reserveMarginPct": null,
-      "observedAt": "Today 03:50 PT"
+      "observedAt": "Today 04:40 PT"
     },
     {
       "id": "nyiso",
@@ -11813,11 +11856,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 14569,
+      "demandMw": 15554,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/24/2026 06:45:00 ET"
+      "observedAt": "12/24/2026 07:40:00 ET"
     },
     {
       "id": "spp",
@@ -11841,12 +11884,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 38462,
+      "demandMw": 39424,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 20,656 MW · Gas 8,946 MW · Coal 6,720 MW · Nuclear 2,039 MW",
-      "observedAt": "2026-12-24T12:00:00Z"
+      "fuelSummary": "Wind 19,858 MW · Gas 9,454 MW · Coal 6,491 MW · Nuclear 2,041 MW",
+      "observedAt": "2026-12-24T12:55:00Z"
     },
     {
       "id": "pjm",
@@ -11984,9 +12027,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 5340,
-      "gageHeightFt": 7.13,
-      "observedAt": "2026-12-24T11:00:00+00:00",
+      "dischargeCfs": 5290,
+      "gageHeightFt": 7.11,
+      "observedAt": "2026-12-24T12:00:00+00:00",
       "reachable": true
     },
     {
@@ -11998,9 +12041,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 12000,
-      "gageHeightFt": 102.75,
-      "observedAt": "2026-12-24T11:15:00+00:00",
+      "dischargeCfs": 9030,
+      "gageHeightFt": 103.01,
+      "observedAt": "2026-12-24T12:15:00+00:00",
       "reachable": true
     },
     {
@@ -12012,9 +12055,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01646500/",
       "lat": 38.949,
       "lng": -77.127,
-      "dischargeCfs": 10100,
-      "gageHeightFt": 3.98,
-      "observedAt": "2026-12-24T11:50:00+00:00",
+      "dischargeCfs": 10200,
+      "gageHeightFt": 3.99,
+      "observedAt": "2026-12-24T12:50:00+00:00",
       "reachable": true
     },
     {
@@ -12026,9 +12069,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/08074500/",
       "lat": 29.775,
       "lng": -95.397,
-      "dischargeCfs": 230,
-      "gageHeightFt": 9.08,
-      "observedAt": "2026-12-24T11:45:00+00:00",
+      "dischargeCfs": 227,
+      "gageHeightFt": 9.06,
+      "observedAt": "2026-12-24T12:45:00+00:00",
       "reachable": true
     },
     {
@@ -12040,9 +12083,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 98100,
-      "gageHeightFt": 75.44,
-      "observedAt": "2026-12-24T11:15:00+00:00",
+      "dischargeCfs": 101000,
+      "gageHeightFt": 75.58,
+      "observedAt": "2026-12-24T12:15:00+00:00",
       "reachable": true
     },
     {
@@ -12055,8 +12098,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 128000,
-      "gageHeightFt": 2.93,
-      "observedAt": "2026-12-24T11:30:00+00:00",
+      "gageHeightFt": 2.99,
+      "observedAt": "2026-12-24T12:30:00+00:00",
       "reachable": true
     },
     {
@@ -12068,9 +12111,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 16100,
-      "gageHeightFt": 16.8,
-      "observedAt": "2026-12-24T11:15:00+00:00",
+      "dischargeCfs": 16800,
+      "gageHeightFt": 16.85,
+      "observedAt": "2026-12-24T12:15:00+00:00",
       "reachable": true
     },
     {
@@ -12083,8 +12126,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.86,
-      "observedAt": "2026-12-24T11:45:00+00:00",
+      "gageHeightFt": 14.83,
+      "observedAt": "2026-12-24T12:45:00+00:00",
       "reachable": true
     }
   ],
@@ -12101,7 +12144,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "DFW",
@@ -12115,7 +12158,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "DEN",
@@ -12129,7 +12172,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "ORD",
@@ -12143,7 +12186,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "LAX",
@@ -12157,7 +12200,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "JFK",
@@ -12171,7 +12214,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "EWR",
@@ -12185,7 +12228,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "LGA",
@@ -12195,11 +12238,11 @@
       "sourceUrl": "https://nasstatus.faa.gov/",
       "lat": 40.7769,
       "lng": -73.874,
-      "status": "open",
-      "avgDelayMinutes": 0,
-      "reason": "Normal NAS operations",
-      "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "status": "ground-delay",
+      "avgDelayMinutes": 34,
+      "reason": "Wind",
+      "runwayNotes": "FAA Ground Delay Program (34 min avg) · Wind",
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "SFO",
@@ -12213,7 +12256,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "SEA",
@@ -12227,7 +12270,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "MIA",
@@ -12241,7 +12284,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "PHX",
@@ -12255,7 +12298,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "BOS",
@@ -12269,7 +12312,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "DCA",
@@ -12283,7 +12326,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "IAH",
@@ -12297,7 +12340,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "LAS",
@@ -12311,7 +12354,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "MSP",
@@ -12325,7 +12368,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     },
     {
       "code": "DTW",
@@ -12339,22 +12382,106 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-24T12:01:42.898Z"
+      "updatedAt": "2026-12-24T12:57:35.578Z"
     }
   ],
   "easBroadcasts": [
     {
-      "id": "eas-nws-nws-95b75e49ee606aa787175c900011",
+      "id": "eas-nws-nws-7d1e3efcf9b83b090037d8b00011",
       "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued December 24 at 6:53AM EST until December 24 at 8:00AM EST by NWS Buffalo NY",
-      "originator": "NWS Buffalo NY",
+      "headline": "Special Marine Warning issued December 24 at 7:56AM EST until December 24 at 9:00AM EST by NWS Newport/Morehead City NC",
+      "originator": "NWS Newport/Morehead City NC",
       "severity": "high",
-      "stateCode": "NY",
-      "areaDesc": "Erie, NY,  Genesee, NY",
+      "stateCode": "VA",
+      "areaDesc": "Waters from Cape Hatteras to Ocracoke Inlet NC from 20 to 60 NM",
       "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-24T06:53:00-05:00",
-      "expiresAt": "2026-12-24T08:00:00-05:00",
-      "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+      "issuedAt": "2026-12-24T07:56:00-05:00",
+      "expiresAt": "2026-12-24T09:00:00-05:00",
+      "instruction": "Thunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-4b310fc18958cdc0ad5629790011",
+      "eventCode": "SVR",
+      "headline": "Special Marine Warning issued December 24 at 7:48AM EST until December 24 at 8:30AM EST by NWS Mount Holly NJ",
+      "originator": "NWS Mount Holly NJ",
+      "severity": "high",
+      "stateCode": "DE",
+      "areaDesc": "Coastal waters from Cape May NJ to Cape Henlopen DE out 20 NM,  Coastal waters from Cape Henlopen to Fenwick Island DE out 20 NM",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-24T07:48:00-05:00",
+      "expiresAt": "2026-12-24T08:30:00-05:00",
+      "instruction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-68c3c530c3a075b2a6c17b6d0011",
+      "eventCode": "SVR",
+      "headline": "Special Marine Warning issued December 24 at 7:43AM EST until December 24 at 9:15AM EST by NWS Newport/Morehead City NC",
+      "originator": "NWS Newport/Morehead City NC",
+      "severity": "high",
+      "stateCode": "NC",
+      "areaDesc": "S of Ocracoke Inlet NC to Cape Lookout NC out to 20 NM,  S of Cape Lookout NC to Surf City NC out to 20 NM",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-24T07:43:00-05:00",
+      "expiresAt": "2026-12-24T09:15:00-05:00",
+      "instruction": "Boaters should seek safe harbor immediately until this storm passes.\nWind gusts to nearly 50 knots, high waves, dangerous lightning, and\nheavy rain are possible with this storm.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boa",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-fd878412c7dd349e50870e7b0011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 24 at 7:25AM EST until December 26 at 10:00AM EST by NWS Boston/Norton MA",
+      "originator": "NWS Boston/Norton MA",
+      "severity": "high",
+      "stateCode": "CT",
+      "areaDesc": "Hartford, CT",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-24T07:25:00-05:00",
+      "expiresAt": "2026-12-24T19:30:00-05:00",
+      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-cdb155a0b75e2267d2bb804f0011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 24 at 7:25AM EST until December 24 at 11:30AM EST by NWS Mount Holly NJ",
+      "originator": "NWS Mount Holly NJ",
+      "severity": "high",
+      "stateCode": "NJ",
+      "areaDesc": "Mercer, NJ,  Middlesex, NJ",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-24T07:25:00-05:00",
+      "expiresAt": "2026-12-24T11:30:00-05:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-3fb0be8ea874733b271add8d0011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued December 24 at 7:24AM EST until December 24 at 10:30AM EST by NWS Wakefield VA",
+      "originator": "NWS Wakefield VA",
+      "severity": "high",
+      "stateCode": "MD",
+      "areaDesc": "Wicomico, MD,  Worcester, MD",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-24T07:24:00-05:00",
+      "expiresAt": "2026-12-24T10:30:00-05:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report flooding by calling 757-899-2415, posting to the NWS\nWakefield Facebook page, or using X @NWSWAKEFIELDVA.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-b5180150471d3511cc4aeb170011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 24 at 7:21AM EST until December 24 at 11:15AM EST by NWS Mount Holly NJ",
+      "originator": "NWS Mount Holly NJ",
+      "severity": "high",
+      "stateCode": "NJ",
+      "areaDesc": "Burlington, NJ,  Camden, NJ",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-24T07:21:00-05:00",
+      "expiresAt": "2026-12-24T11:15:00-05:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
       "sourceUrl": "http://www.weather.gov"
     },
     {
@@ -12369,20 +12496,6 @@
       "issuedAt": "2026-12-24T06:52:00-05:00",
       "expiresAt": "2026-12-24T09:45:00-05:00",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nExcessive runoff from heavy rainfall will cause flooding of urban\nareas, highways, streets and underpasses as well as other drainage\nareas and low lying spots.\n\nIf ",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-46391881a017298536b33f930011",
-      "eventCode": "SVR",
-      "headline": "Special Marine Warning issued December 24 at 6:48AM EST until December 24 at 7:45AM EST by NWS Newport/Morehead City NC",
-      "originator": "NWS Newport/Morehead City NC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "S of Cape Lookout NC to Surf City NC out to 20 NM,  Waters from Cape Lookout  to Surf City NC from 20 to 60 NM",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-24T06:48:00-05:00",
-      "expiresAt": "2026-12-24T07:45:00-05:00",
-      "instruction": "Boaters should seek safe harbor immediately until this storm passes.\nWind gusts to nearly 50 knots, high waves, dangerous lightning, and\nheavy rain are possible with this storm.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boa",
       "sourceUrl": "http://www.weather.gov"
     },
     {
@@ -12468,80 +12581,10 @@
       "expiresAt": "2026-12-24T17:45:00-05:00",
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pa",
       "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-31675fdec13c39a6092bee450011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 24 at 5:41AM EST until December 26 at 5:00PM EST by NWS Upton NY",
-      "originator": "NWS Upton NY",
-      "severity": "high",
-      "stateCode": "CT",
-      "areaDesc": "New London, CT",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-24T05:41:00-05:00",
-      "expiresAt": "2026-12-24T17:45:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can d",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-b3c378ff0a125c73bd972df90011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 24 at 5:34AM EST by NWS Mount Holly NJ",
-      "originator": "NWS Mount Holly NJ",
-      "severity": "high",
-      "stateCode": "NJ",
-      "areaDesc": "Morris, NJ",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-24T05:34:00-05:00",
-      "expiresAt": "2026-12-24T17:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nPlease report observed flooding to local emergency services or law\nenf",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-d4510299115e8fffddbdf8900011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 24 at 5:31AM EST by NWS Jacksonville FL",
-      "originator": "NWS Jacksonville FL",
-      "severity": "high",
-      "stateCode": "GA",
-      "areaDesc": "Appling, GA,  Tattnall, GA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-24T05:31:00-05:00",
-      "expiresAt": "2026-12-25T05:45:00-05:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-62f5c776246df313b7dbb7d20011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 24 at 5:23AM EST until December 26 at 7:00AM EST by NWS Upton NY",
-      "originator": "NWS Upton NY",
-      "severity": "high",
-      "stateCode": "NJ",
-      "areaDesc": "Bergen, NJ,  Passaic, NJ",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-24T05:23:00-05:00",
-      "expiresAt": "2026-12-24T17:30:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can d",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-98eaf44cb7ba790ee2e136d10011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 24 at 5:19AM EST until December 26 at 1:00PM EST by NWS Caribou ME",
-      "originator": "NWS Caribou ME",
-      "severity": "high",
-      "stateCode": "ME",
-      "areaDesc": "Piscataquis, ME",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-24T05:19:00-05:00",
-      "expiresAt": "2026-12-24T23:30:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can d",
-      "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-24 12:00:00 UTC",
+    "observedAt": "2026-12-24 12:56:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
