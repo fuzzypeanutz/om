@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-25T14:16:47.327Z",
+  "timestamp": "2026-12-25T15:01:40.034Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
     "nws": true,
     "faa": true,
-    "eonet": true,
+    "eonet": false,
     "usgsWater": true,
     "usgsQuakes": true,
     "ioda": true,
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-25T14:16:47.440Z",
-      "startedAt": "2026-12-25T14:16:47.440Z",
+      "updatedAt": "2026-12-25T15:01:40.066Z",
+      "startedAt": "2026-12-25T15:01:40.066Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,13 +56,37 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-25T14:16:47.440Z",
-      "startedAt": "2026-12-25T14:16:47.440Z",
+      "updatedAt": "2026-12-25T15:01:40.066Z",
+      "startedAt": "2026-12-25T15:01:40.066Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
         "Status": "CLOSED",
         "Avg Delay": "Per NOTAM"
+      }
+    },
+    {
+      "id": "nws-22d3e1525620a081936e62a60011",
+      "title": "Flood Warning — ME",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "ME",
+      "stateName": "Maine",
+      "location": "Cumberland, ME,  Oxford, ME",
+      "lat": 43.99,
+      "lng": -70.99428571428571,
+      "summary": "Flood Warning issued December 25 at 10:00AM EST until December 26 at 12:04PM EST by NWS Gray ME",
+      "details": "...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nSaco River At Conway affecting Carroll, Cumberland and Oxford\nCounties.\n\n* WHAT...Moderate flooding is occurring.\n\n* WHERE...Saco River at Conway.\n\n* WHEN...Until Saturday afternoon.\n\n* IMPACTS...At 13.0 feet, Flooding occurs on West Side Road in two\nsections, cutting off access to hundreds of homes. River Road\nflooded on the west bank impacting agricultural lands. Floodwaters\ninundate first floors of properties in Transvale Acres. This is a\ndangerous situation at rivers",
+      "source": "NWS Gray ME",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-25T10:00:00-05:00",
+      "startedAt": "2026-12-25T10:00:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nAdditional information is available at www.weather.gov/gray.\n\nThe next statement will be issued this evening at 100",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
       }
     },
     {
@@ -306,30 +330,6 @@
       }
     },
     {
-      "id": "nws-6683f8588ebb7e56ac176d380011",
-      "title": "Flood Warning — WV",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WV",
-      "stateName": "West Virginia",
-      "location": "Morgan, WV",
-      "lat": 39.53375,
-      "lng": -78.35125,
-      "summary": "Flood Warning issued December 25 at 7:49AM EST until December 25 at 7:00PM EST by NWS Baltimore MD/Washington DC",
-      "details": "...The National Weather Service in Baltimore MD/Washington has issued\na Flood Warning for the following rivers in Virginia...West\nVirginia...\n\nRappahannock River at Remington affecting Culpeper and Fauquier\nCounties.\n\nCacapon River near Great Cacapon affecting Morgan County.\n\nFor the Rappahannock River...including Remington...Minor flooding is\nforecast.\nFor the Cacapon River...including Great Cacapon...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Cacapon River near Great Cacapon.\n\n* WHEN...F",
-      "source": "NWS Baltimore MD/Washington DC",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-25T07:49:00-05:00",
-      "startedAt": "2026-12-25T07:49:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nAdditional information is available at www.weather.gov/washington or\nwww.weather.gov/baltimore.\n\nThe next statement will be issued this evening at 700 PM EST.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-6683f8588ebb7e56ac176d380021",
       "title": "Flood Warning — VA",
       "category": "weather",
@@ -346,6 +346,30 @@
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-25T07:49:00-05:00",
       "startedAt": "2026-12-25T13:00:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nAdditional information is available at www.weather.gov/washington or\nwww.weather.gov/baltimore.\n\nThe next statement will be issued this evening at 700 PM EST.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-6683f8588ebb7e56ac176d380011",
+      "title": "Flood Warning — WV",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WV",
+      "stateName": "West Virginia",
+      "location": "Morgan, WV",
+      "lat": 39.53375,
+      "lng": -78.35125,
+      "summary": "Flood Warning issued December 25 at 7:49AM EST until December 25 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+      "details": "...The National Weather Service in Baltimore MD/Washington has issued\na Flood Warning for the following rivers in Virginia...West\nVirginia...\n\nRappahannock River at Remington affecting Culpeper and Fauquier\nCounties.\n\nCacapon River near Great Cacapon affecting Morgan County.\n\nFor the Rappahannock River...including Remington...Minor flooding is\nforecast.\nFor the Cacapon River...including Great Cacapon...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Cacapon River near Great Cacapon.\n\n* WHEN...F",
+      "source": "NWS Baltimore MD/Washington DC",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-25T07:49:00-05:00",
+      "startedAt": "2026-12-25T07:49:00-05:00",
       "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nAdditional information is available at www.weather.gov/washington or\nwww.weather.gov/baltimore.\n\nThe next statement will be issued this evening at 700 PM EST.",
       "metrics": {
         "Certainty": "Likely",
@@ -590,30 +614,6 @@
       }
     },
     {
-      "id": "nws-b1ba692447d2aeefc975da4d0011",
-      "title": "Flood Warning — NY",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "NY",
-      "stateName": "New York",
-      "location": "Essex, NY",
-      "lat": 44.26809523809524,
-      "lng": -73.4757142857143,
-      "summary": "Flood Warning issued December 25 at 4:29AM EST until December 25 at 10:00AM EST by NWS Burlington VT",
-      "details": "...The National Weather Service in Burlington has issued a Flood\nWarning for the following rivers in New York...\n\nBouquet River At Willsboro affecting Essex County.\n\nFor the Bouquet River...including Willsboro...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Bouquet River at Willsboro.\n\n* WHEN...Until this morning.\n\n* IMPACTS...At 8.0 feet, Minor lowland flooding of fields and poor\ndrainage areas along the river is expected in portions of\nWillsboro, Essex, Westport and Elizabethtown. High water will\napproach Decker and Merri",
-      "source": "NWS Burlington VT",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-25T04:29:00-05:00",
-      "startedAt": "2026-12-25T05:00:00-05:00",
-      "advisoryAction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this morning at 1000 AM EST.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-7f6eb6b6439d29c599da92790011",
       "title": "Flood Warning — ME",
       "category": "weather",
@@ -686,30 +686,6 @@
       }
     },
     {
-      "id": "nws-fac4535492984ee9a29c25070021",
-      "title": "Flood Warning — CT",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CT",
-      "stateName": "Connecticut",
-      "location": "Middlesex, CT",
-      "lat": 41.49399999999999,
-      "lng": -72.52,
-      "summary": "Flood Warning issued December 25 at 1:47AM EST until December 27 at 12:00AM EST by NWS Boston/Norton MA",
-      "details": "...The National Weather Service in Norton has issued a Flood Warning\nfor the following rivers in Connecticut...Massachusetts...\n\nConnecticut River At Middle Haddam affecting Middlesex County.\n\nAssabet River At Maynard affecting Worcester and Middlesex\nCounties.\n\nFor the Connecticut River...including Montague, Northampton, Holyoke\nDam, Holyoke, Springfield, Thompsonville, Hartford, Middle Haddam...\nMinor flooding is forecast.\nFor the Assabet River...including Maynard...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Connecticu",
-      "source": "NWS Boston/Norton MA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-25T01:47:00-05:00",
-      "startedAt": "2026-12-26T06:00:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this afternoon at 2",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-fac4535492984ee9a29c25070011",
       "title": "Flood Warning — MA",
       "category": "weather",
@@ -734,333 +710,27 @@
       }
     },
     {
-      "id": "eonet-EONET_27375",
-      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
-      "category": "fires",
+      "id": "nws-fac4535492984ee9a29c25070021",
+      "title": "Flood Warning — CT",
+      "category": "weather",
       "severity": "high",
       "status": "active",
-      "stateCode": "LA",
-      "stateName": "Louisiana",
-      "location": "Louisiana (31.12°N, 93.79°W)",
-      "lat": 31.12416667,
-      "lng": -93.79166667,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Louisiana.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27375).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510",
-      "updatedAt": "2026-12-19T11:11:00Z",
-      "startedAt": "2026-12-19T11:11:00Z",
+      "stateCode": "CT",
+      "stateName": "Connecticut",
+      "location": "Middlesex, CT",
+      "lat": 41.49399999999999,
+      "lng": -72.52,
+      "summary": "Flood Warning issued December 25 at 1:47AM EST until December 27 at 12:00AM EST by NWS Boston/Norton MA",
+      "details": "...The National Weather Service in Norton has issued a Flood Warning\nfor the following rivers in Connecticut...Massachusetts...\n\nConnecticut River At Middle Haddam affecting Middlesex County.\n\nAssabet River At Maynard affecting Worcester and Middlesex\nCounties.\n\nFor the Connecticut River...including Montague, Northampton, Holyoke\nDam, Holyoke, Springfield, Thompsonville, Hartford, Middle Haddam...\nMinor flooding is forecast.\nFor the Assabet River...including Maynard...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Connecticu",
+      "source": "NWS Boston/Norton MA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-25T01:47:00-05:00",
+      "startedAt": "2026-12-26T06:00:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this afternoon at 2",
       "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "31.12, -93.79"
-      }
-    },
-    {
-      "id": "eonet-EONET_27297",
-      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "LA",
-      "stateName": "Louisiana",
-      "location": "Louisiana (29.69°N, 93.94°W)",
-      "lat": 29.692123,
-      "lng": -93.939825,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Louisiana.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27297).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061",
-      "updatedAt": "2026-12-15T16:30:00Z",
-      "startedAt": "2026-12-15T16:30:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.69, -93.94"
-      }
-    },
-    {
-      "id": "eonet-EONET_27298",
-      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (28.91°N, 95.57°W)",
-      "lat": 28.91415,
-      "lng": -95.566083,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27298).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011",
-      "updatedAt": "2026-12-15T13:49:00Z",
-      "startedAt": "2026-12-15T13:49:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "28.91, -95.57"
-      }
-    },
-    {
-      "id": "eonet-EONET_27299",
-      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (28.76°N, 95.82°W)",
-      "lat": 28.761167,
-      "lng": -95.822778,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27299).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020",
-      "updatedAt": "2026-12-15T13:49:00Z",
-      "startedAt": "2026-12-15T13:49:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "28.76, -95.82"
-      }
-    },
-    {
-      "id": "eonet-EONET_27300",
-      "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (29.10°N, 95.27°W)",
-      "lat": 29.098483,
-      "lng": -95.271117,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27300).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000040",
-      "updatedAt": "2026-12-15T13:48:00Z",
-      "startedAt": "2026-12-15T13:48:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.10, -95.27"
-      }
-    },
-    {
-      "id": "eonet-EONET_27421",
-      "title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CO",
-      "stateName": "Colorado",
-      "location": "Colorado (38.00°N, 106.52°W)",
-      "lat": 38.001956,
-      "lng": -106.524031,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27421).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001976",
-      "updatedAt": "2026-12-15T10:30:00Z",
-      "startedAt": "2026-12-15T10:30:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "38.00, -106.52"
-      }
-    },
-    {
-      "id": "eonet-EONET_27422",
-      "title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CO",
-      "stateName": "Colorado",
-      "location": "Colorado (38.03°N, 106.37°W)",
-      "lat": 38.032249,
-      "lng": -106.37187,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27422).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001975",
-      "updatedAt": "2026-12-14T12:10:00Z",
-      "startedAt": "2026-12-14T12:10:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "38.03, -106.37"
-      }
-    },
-    {
-      "id": "eonet-EONET_27140",
-      "title": "Wildfire Marsh 2, Yuma, Arizona",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AZ",
-      "stateName": "Arizona",
-      "location": "Arizona (32.87°N, 114.46°W)",
-      "lat": 32.871133,
-      "lng": -114.455283,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Arizona.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27140).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
-      "updatedAt": "2026-12-11T07:03:00Z",
-      "startedAt": "2026-12-11T07:03:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "32.87, -114.46"
-      }
-    },
-    {
-      "id": "eonet-EONET_27141",
-      "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.42°N, 117.21°W)",
-      "lat": 48.41652,
-      "lng": -117.206955,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27141).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001073",
-      "updatedAt": "2026-12-10T11:47:00Z",
-      "startedAt": "2026-12-10T11:47:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.42, -117.21"
-      }
-    },
-    {
-      "id": "eonet-EONET_27005",
-      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.81°N, 117.53°W)",
-      "lat": 48.808126,
-      "lng": -117.531232,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27005).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077",
-      "updatedAt": "2026-12-08T12:38:00Z",
-      "startedAt": "2026-12-08T12:38:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.81, -117.53"
-      }
-    },
-    {
-      "id": "eonet-EONET_27142",
-      "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CO",
-      "stateName": "Colorado",
-      "location": "Colorado (37.51°N, 106.60°W)",
-      "lat": 37.509806,
-      "lng": -106.603477,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27142).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001966",
-      "updatedAt": "2026-12-08T11:07:00Z",
-      "startedAt": "2026-12-08T11:07:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "37.51, -106.60"
-      }
-    },
-    {
-      "id": "eonet-EONET_27006",
-      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (29.15°N, 95.26°W)",
-      "lat": 29.15425,
-      "lng": -95.2637,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27006).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444",
-      "updatedAt": "2026-12-07T09:39:00Z",
-      "startedAt": "2026-12-07T09:39:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.15, -95.26"
-      }
-    },
-    {
-      "id": "eonet-EONET_27295",
-      "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "ID",
-      "stateName": "Idaho",
-      "location": "Idaho (44.14°N, 116.19°W)",
-      "lat": 44.140261,
-      "lng": -116.191438,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Idaho.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27295).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366",
-      "updatedAt": "2026-12-07T09:36:00Z",
-      "startedAt": "2026-12-07T09:36:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "44.14, -116.19"
-      }
-    },
-    {
-      "id": "eonet-EONET_27008",
-      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.45°N, 117.21°W)",
-      "lat": 48.44989,
-      "lng": -117.212877,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27008).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072",
-      "updatedAt": "2026-12-03T12:56:00Z",
-      "startedAt": "2026-12-03T12:56:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.45, -117.21"
-      }
-    },
-    {
-      "id": "eonet-EONET_27009",
-      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "KY",
-      "stateName": "Kentucky",
-      "location": "Kentucky (37.09°N, 83.51°W)",
-      "lat": 37.0913,
-      "lng": -83.505467,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Kentucky.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27009).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340",
-      "updatedAt": "2026-12-02T16:21:00Z",
-      "startedAt": "2026-12-02T16:21:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "37.09, -83.51"
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
       }
     },
     {
@@ -1130,6 +800,29 @@
         "Magnitude": "M3.6",
         "Depth": "9.8 km",
         "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zmioau",
+      "title": "M2.7 Earthquake — 77 km E of Chiniak, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "77 km E of Chiniak, Alaska",
+      "lat": 57.634,
+      "lng": -150.989,
+      "summary": "Magnitude 2.7 earthquake detected at 12.3 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmioau",
+      "updatedAt": "2026-12-25T14:27:24.765Z",
+      "startedAt": "2026-12-25T14:21:04.987Z",
+      "metrics": {
+        "Magnitude": "M2.7",
+        "Depth": "12.3 km",
+        "Status": "automatic"
       }
     },
     {
@@ -1315,29 +1008,6 @@
         "Depth": "5.0 km",
         "Status": "automatic"
       }
-    },
-    {
-      "id": "usgs-eq-aka2026zkmzcl",
-      "title": "M2.6 Earthquake — 29 km N of Chickaloon, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "29 km N of Chickaloon, Alaska",
-      "lat": 62.063,
-      "lng": -148.428,
-      "summary": "Magnitude 2.6 earthquake detected at 21.2 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkmzcl",
-      "updatedAt": "2026-12-24T14:37:33.238Z",
-      "startedAt": "2026-12-24T14:35:14.716Z",
-      "metrics": {
-        "Magnitude": "M2.6",
-        "Depth": "21.2 km",
-        "Status": "automatic"
-      }
     }
   ],
   "services": [
@@ -1350,10 +1020,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1061,
+      "latencyMs": 1460,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-25T14:16:47.671Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.098Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1368,10 +1038,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1012,
+      "latencyMs": 1337,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-25T14:16:47.671Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.098Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1386,10 +1056,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 1011,
+      "latencyMs": 1405,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.671Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.099Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1404,12 +1074,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1095,
+      "latencyMs": 1568,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.672Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.099Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1449,12 +1119,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1359,
+      "latencyMs": 1724,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.672Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.099Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1469,12 +1139,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1284,
+      "latencyMs": 1716,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.673Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.100Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1489,10 +1159,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1326,
+      "latencyMs": 1813,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.674Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1508,10 +1178,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1351,
+      "latencyMs": 1845,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.674Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1526,10 +1196,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1363,
+      "latencyMs": 1832,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.675Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.102Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1545,10 +1215,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1421,
+      "latencyMs": 1958,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.675Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.102Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1564,10 +1234,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1493,
+      "latencyMs": 1883,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.676Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.102Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1584,10 +1254,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1437,
+      "latencyMs": 2040,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-25T14:16:47.676Z",
+      "lastCheckedAt": "2026-12-25T15:01:40.102Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1602,10 +1272,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 357,
+      "latencyMs": 279,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-25T14:16:49.176Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.143Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1622,12 +1292,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 750,
+      "latencyMs": 748,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.177Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.144Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1644,10 +1314,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 402,
+      "latencyMs": 241,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.177Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.144Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1663,10 +1333,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 481,
+      "latencyMs": 250,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.178Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.145Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1682,10 +1352,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 434,
+      "latencyMs": 472,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-25T14:16:49.178Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.146Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1701,10 +1371,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 498,
+      "latencyMs": 451,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-25T14:16:49.179Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.146Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1720,10 +1390,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 629,
+      "latencyMs": 494,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.179Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.146Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1739,10 +1409,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 564,
+      "latencyMs": 537,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.179Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.147Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1757,10 +1427,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 446,
+      "latencyMs": 440,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.180Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.147Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1775,10 +1445,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 840,
+      "latencyMs": 575,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.180Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.147Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1794,10 +1464,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 668,
+      "latencyMs": 637,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.181Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.148Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1812,12 +1482,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 774,
+      "latencyMs": 731,
       "activeIncidentTitle": "Treasury Prime Sandbox Unavailable",
       "activeIncidentStartedAt": "2026-12-21T16:58:24.836Z",
       "statusNote": "All Systems Operational — Treasury Prime Sandbox Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-25T14:16:49.181Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.148Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1848,10 +1518,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 280,
+      "latencyMs": 316,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-25T14:16:50.021Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.892Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1866,10 +1536,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 379,
+      "latencyMs": 403,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.022Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.893Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1884,10 +1554,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 342,
+      "latencyMs": 448,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.022Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.893Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1902,10 +1572,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 346,
+      "latencyMs": 533,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-25T14:16:50.023Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.894Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1920,12 +1590,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 459,
+      "latencyMs": 549,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.023Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.894Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1960,10 +1630,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 388,
+      "latencyMs": 627,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.024Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.894Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1979,12 +1649,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 565,
+      "latencyMs": 729,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.024Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.895Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1999,10 +1669,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 471,
+      "latencyMs": 786,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.025Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.895Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2018,10 +1688,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 512,
+      "latencyMs": 746,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.025Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.895Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2036,10 +1706,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 628,
+      "latencyMs": 832,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.025Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.896Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2055,10 +1725,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 590,
+      "latencyMs": 864,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.026Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.896Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2073,10 +1743,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 595,
+      "latencyMs": 995,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.026Z",
+      "lastCheckedAt": "2026-12-25T15:01:42.896Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2092,12 +1762,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 166,
+      "latencyMs": 205,
       "activeIncidentTitle": "Disabled Sends/Receives - SEIEVM Network",
       "activeIncidentStartedAt": "2026-12-24T17:01:55.883-08:00",
       "statusNote": "All Systems Operational — Disabled Sends/Receives - SEIEVM Network",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.653Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.891Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2139,12 +1809,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 258,
+      "latencyMs": 257,
       "activeIncidentTitle": "Onyx (XCN) deposits degraded performance.",
       "activeIncidentStartedAt": "2026-12-24T13:48:50.576Z",
       "statusNote": "Partially Degraded Service — Onyx (XCN) deposits degraded performance.",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.654Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.892Z",
       "reachable": true,
       "severityScore": 76,
       "severityTier": "high",
@@ -2179,36 +1849,35 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 279,
-      "activeIncidentTitle": "SMS Delivery Delays from Twilio to Mobile Oman",
-      "activeIncidentStartedAt": "2026-12-25T00:59:53.382-08:00",
-      "statusNote": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+      "latencyMs": 256,
+      "activeIncidentTitle": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+      "activeIncidentStartedAt": "2026-12-25T06:56:50.639-08:00",
+      "statusNote": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.654Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.892Z",
       "reachable": true,
-      "severityScore": 62,
+      "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2222,10 +1891,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 338,
+      "latencyMs": 344,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.655Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.893Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2259,10 +1928,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 344,
+      "latencyMs": 342,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.655Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.893Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2277,10 +1946,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 386,
+      "latencyMs": 490,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.656Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.893Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2296,10 +1965,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 398,
+      "latencyMs": 468,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-25T14:16:50.656Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.894Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2315,10 +1984,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 605,
+      "latencyMs": 775,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-25T14:16:50.657Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.894Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2334,10 +2003,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 703,
+      "latencyMs": 1012,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-25T14:16:50.657Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.894Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2352,10 +2021,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 445,
+      "latencyMs": 654,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-25T14:16:50.657Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.895Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2370,10 +2039,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 456,
+      "latencyMs": 577,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-25T14:16:50.658Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.895Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2383,19 +2052,37 @@
       "id": "va-lighthouse",
       "name": "U.S. Dept. of Veterans Affairs APIs",
       "category": "government",
-      "status": "operational",
+      "status": "maintenance",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 449,
-      "statusNote": "All Systems Operational",
+      "latencyMs": 653,
+      "statusNote": "Service Under Maintenance",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-25T14:16:50.658Z",
+      "lastCheckedAt": "2026-12-25T15:01:43.895Z",
       "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
-      "latestWordingDiff": null
+      "severityScore": 35,
+      "severityTier": "elevated",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-va-lighthouse-1798210900034",
+        "entityId": "va-lighthouse",
+        "entityName": "U.S. Dept. of Veterans Affairs APIs",
+        "field": "statusNote",
+        "previousText": "All Systems Operational",
+        "currentText": "Service Under Maintenance",
+        "addedTerms": [
+          "service",
+          "under",
+          "maintenance"
+        ],
+        "removedTerms": [
+          "systems",
+          "operational"
+        ],
+        "detectedAt": "2026-12-25T15:01:40.034Z",
+        "sourceUrl": "https://valighthouse.statuspage.io/"
+      }
     },
     {
       "id": "drchrono",
@@ -2406,10 +2093,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 336,
+      "latencyMs": 316,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.363Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.909Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2425,10 +2112,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 332,
+      "latencyMs": 632,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-25T14:16:51.364Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.909Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2443,12 +2130,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 334,
+      "latencyMs": 423,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.364Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.910Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2463,10 +2150,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 447,
+      "latencyMs": 587,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.365Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.910Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2482,10 +2169,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 476,
+      "latencyMs": 703,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.365Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.911Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2501,10 +2188,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 431,
+      "latencyMs": 604,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.366Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.911Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2521,10 +2208,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 613,
+      "latencyMs": 902,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.366Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.911Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2540,10 +2227,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 452,
+      "latencyMs": 839,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.366Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.912Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2559,10 +2246,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 514,
+      "latencyMs": 740,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.367Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.912Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2578,10 +2265,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 508,
+      "latencyMs": 754,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-25T14:16:51.367Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.912Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2597,10 +2284,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 572,
+      "latencyMs": 844,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.367Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.912Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2617,10 +2304,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 552,
+      "latencyMs": 965,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-25T14:16:51.368Z",
+      "lastCheckedAt": "2026-12-25T15:01:44.913Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2635,10 +2322,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 320,
+      "latencyMs": 204,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.980Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.879Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2655,10 +2342,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 93,
+      "latencyMs": 116,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-25T14:16:51.981Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.879Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2673,10 +2360,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 91,
+      "latencyMs": 132,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-25T14:16:51.981Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.880Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2691,10 +2378,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 156,
+      "latencyMs": 190,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.982Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.880Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2710,10 +2397,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 328,
+      "latencyMs": 343,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.982Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.880Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2729,10 +2416,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 398,
+      "latencyMs": 588,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.982Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.881Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2748,10 +2435,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 459,
+      "latencyMs": 512,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.983Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.881Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2766,10 +2453,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 733,
+      "latencyMs": 857,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-25T14:16:51.983Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.881Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2785,10 +2472,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 546,
+      "latencyMs": 743,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.983Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.882Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2804,10 +2491,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 629,
+      "latencyMs": 704,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.984Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.882Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2823,10 +2510,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 595,
+      "latencyMs": 718,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-25T14:16:51.984Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.882Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2841,10 +2528,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 639,
+      "latencyMs": 846,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-25T14:16:51.984Z",
+      "lastCheckedAt": "2026-12-25T15:01:45.883Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2860,10 +2547,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 328,
+      "latencyMs": 178,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-25T14:16:52.717Z",
+      "lastCheckedAt": "2026-12-25T15:01:46.739Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2902,10 +2589,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 256,
+      "latencyMs": 265,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-25T14:16:52.717Z",
+      "lastCheckedAt": "2026-12-25T15:01:46.739Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2922,10 +2609,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 326,
+      "latencyMs": 227,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-25T14:16:52.718Z",
+      "lastCheckedAt": "2026-12-25T15:01:46.740Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2941,10 +2628,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 542,
+      "latencyMs": 454,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-25T14:16:52.718Z",
+      "lastCheckedAt": "2026-12-25T15:01:46.740Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2960,10 +2647,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 376,
+      "latencyMs": 304,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-25T14:16:52.719Z",
+      "lastCheckedAt": "2026-12-25T15:01:46.740Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3018,6 +2705,114 @@
     }
   ],
   "newsroomIncidents": [
+    {
+      "id": "auto-twilio-pcr1xbv1w34w",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-25T06:56:50.639-08:00",
+      "acknowledgedAt": "2026-12-25T06:56:50.639-08:00",
+      "resolvedAt": null,
+      "blastRadius": "SMS, Latin America",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/gnqxmdhmt2xb",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-25T15:01:40.034Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1798210900034",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+        "addedTerms": [
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
+        ],
+        "removedTerms": [
+          "oman"
+        ],
+        "detectedAt": "2026-12-25T15:01:40.034Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
+    {
+      "id": "auto-twilio-j3bvkkyg8h03",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-25T06:39:26.674-08:00",
+      "acknowledgedAt": "2026-12-25T06:39:26.674-08:00",
+      "resolvedAt": null,
+      "blastRadius": "SMS, Middle East & Africa",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/7xnv8f2rkzw0",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-25T15:01:40.034Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1798210900034",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+        "addedTerms": [
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
+        ],
+        "removedTerms": [
+          "oman"
+        ],
+        "detectedAt": "2026-12-25T15:01:40.034Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
     {
       "id": "auto-coinbase-tzf8cpj42534",
       "serviceId": "coinbase",
@@ -3106,30 +2901,29 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
-      "severityScore": 77,
-      "severityTier": "high",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
+      "severityScore": 81,
+      "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3216,7 +3010,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3332,26 +3126,25 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3384,7 +3177,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3486,30 +3279,29 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3681,26 +3473,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3838,7 +3629,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3894,26 +3685,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3949,26 +3739,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4001,7 +3790,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4570,7 +4359,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -4619,7 +4408,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -4787,26 +4576,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4900,26 +4688,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4955,26 +4742,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5074,26 +4860,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5126,7 +4911,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -5305,26 +5090,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5424,7 +5208,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -5455,7 +5239,25 @@
       "updatedAt": "2026-12-20T20:48:08.297Z",
       "severityScore": 55,
       "severityTier": "high",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-va-lighthouse-1798210900034",
+        "entityId": "va-lighthouse",
+        "entityName": "U.S. Dept. of Veterans Affairs APIs",
+        "field": "statusNote",
+        "previousText": "All Systems Operational",
+        "currentText": "Service Under Maintenance",
+        "addedTerms": [
+          "service",
+          "under",
+          "maintenance"
+        ],
+        "removedTerms": [
+          "systems",
+          "operational"
+        ],
+        "detectedAt": "2026-12-25T15:01:40.034Z",
+        "sourceUrl": "https://valighthouse.statuspage.io/"
+      }
     },
     {
       "id": "auto-twilio-x23b19jqz34g",
@@ -5489,26 +5291,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5719,26 +5520,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5915,26 +5715,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6003,26 +5802,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6058,26 +5856,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6147,26 +5944,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6199,7 +5995,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6564,26 +6360,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6619,26 +6414,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6670,7 +6464,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6732,26 +6526,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6781,7 +6574,25 @@
       "updatedAt": "2026-12-18T03:05:20.005Z",
       "severityScore": 48,
       "severityTier": "elevated",
-      "latestWordingDiff": null
+      "latestWordingDiff": {
+        "id": "diff-svc-note-va-lighthouse-1798210900034",
+        "entityId": "va-lighthouse",
+        "entityName": "U.S. Dept. of Veterans Affairs APIs",
+        "field": "statusNote",
+        "previousText": "All Systems Operational",
+        "currentText": "Service Under Maintenance",
+        "addedTerms": [
+          "service",
+          "under",
+          "maintenance"
+        ],
+        "removedTerms": [
+          "systems",
+          "operational"
+        ],
+        "detectedAt": "2026-12-25T15:01:40.034Z",
+        "sourceUrl": "https://valighthouse.statuspage.io/"
+      }
     },
     {
       "id": "auto-twilio-63cnwf7b411l",
@@ -6815,26 +6626,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6986,26 +6796,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7147,7 +6956,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7217,26 +7026,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7703,26 +7511,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7758,26 +7565,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7813,26 +7619,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8514,26 +8319,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8569,26 +8373,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8687,26 +8490,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8801,7 +8603,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 51,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8838,26 +8640,25 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8889,7 +8690,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8922,30 +8723,29 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798190673362",
+        "id": "diff-svc-note-twilio-1798210900034",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
-        "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+        "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
         "addedTerms": [
-          "delays",
-          "mobile",
-          "oman"
+          "receipt",
+          "subset",
+          "long",
+          "codes",
+          "liberty",
+          "puerto",
+          "rico"
         ],
         "removedTerms": [
-          "failures",
-          "network",
-          "subscribers",
-          "sweden",
-          "phone",
-          "numbers"
+          "oman"
         ],
-        "detectedAt": "2026-12-25T09:24:33.362Z",
+        "detectedAt": "2026-12-25T15:01:40.034Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9024,7 +8824,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9052,7 +8852,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9099,7 +8899,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9219,7 +9019,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9252,7 +9052,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9370,7 +9170,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 41,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9398,7 +9198,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9426,7 +9226,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9454,7 +9254,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9482,7 +9282,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9510,7 +9310,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9543,7 +9343,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9576,7 +9376,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9604,7 +9404,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9639,7 +9439,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9667,7 +9467,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9695,7 +9495,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9723,7 +9523,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9751,7 +9551,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9779,7 +9579,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9813,7 +9613,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-25T14:16:47.327Z",
+      "updatedAt": "2026-12-25T15:01:40.034Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9840,6 +9640,69 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-twilio-1798210900034",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Mobile Oman",
+      "currentText": "Partially Degraded Service — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+      "addedTerms": [
+        "receipt",
+        "subset",
+        "long",
+        "codes",
+        "liberty",
+        "puerto",
+        "rico"
+      ],
+      "removedTerms": [
+        "oman"
+      ],
+      "detectedAt": "2026-12-25T15:01:40.034Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1798210900034",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "SMS Delivery Delays from Twilio to Mobile Oman",
+      "currentText": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+      "addedTerms": [
+        "receipt",
+        "subset",
+        "long",
+        "codes",
+        "liberty",
+        "puerto",
+        "rico"
+      ],
+      "removedTerms": [
+        "oman"
+      ],
+      "detectedAt": "2026-12-25T15:01:40.034Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-note-va-lighthouse-1798210900034",
+      "entityId": "va-lighthouse",
+      "entityName": "U.S. Dept. of Veterans Affairs APIs",
+      "field": "statusNote",
+      "previousText": "All Systems Operational",
+      "currentText": "Service Under Maintenance",
+      "addedTerms": [
+        "service",
+        "under",
+        "maintenance"
+      ],
+      "removedTerms": [
+        "systems",
+        "operational"
+      ],
+      "detectedAt": "2026-12-25T15:01:40.034Z",
+      "sourceUrl": "https://valighthouse.statuspage.io/"
+    },
     {
       "id": "diff-svc-note-coinbase-1798196501318",
       "entityId": "coinbase",
@@ -11167,83 +11030,6 @@
       ],
       "detectedAt": "2026-12-23T14:35:11.060Z",
       "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-title-twilio-1798036511060",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "incidentTitle",
-      "previousText": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
-      "currentText": "SMS Delivery Delays from Twilio to CTBC Brazil",
-      "addedTerms": [
-        "sms",
-        "delivery",
-        "delays",
-        "ctbc",
-        "brazil"
-      ],
-      "removedTerms": [
-        "voice",
-        "call",
-        "audio",
-        "quality",
-        "degradation",
-        "between",
-        "phone",
-        "numbers"
-      ],
-      "detectedAt": "2026-12-23T14:35:11.060Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-kraken-1798026603877",
-      "entityId": "kraken",
-      "entityName": "Kraken Exchange",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Gala Games (GALA) Funding Delays",
-      "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
-      "addedTerms": [
-        "brazilian",
-        "real",
-        "brl",
-        "mexican",
-        "peso",
-        "mxn",
-        "argentine",
-        "ars"
-      ],
-      "removedTerms": [
-        "gala",
-        "games",
-        "delays"
-      ],
-      "detectedAt": "2026-12-23T11:50:03.877Z",
-      "sourceUrl": "https://status.kraken.com/"
-    },
-    {
-      "id": "diff-svc-title-kraken-1798026603877",
-      "entityId": "kraken",
-      "entityName": "Kraken Exchange",
-      "field": "incidentTitle",
-      "previousText": "Gala Games (GALA) Funding Delays",
-      "currentText": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
-      "addedTerms": [
-        "brazilian",
-        "real",
-        "brl",
-        "mexican",
-        "peso",
-        "mxn",
-        "argentine",
-        "ars"
-      ],
-      "removedTerms": [
-        "gala",
-        "games",
-        "delays"
-      ],
-      "detectedAt": "2026-12-23T11:50:03.877Z",
-      "sourceUrl": "https://status.kraken.com/"
     }
   ],
   "secFilings": [
@@ -11636,11 +11422,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 62847,
-      "capacityMw": 83912,
+      "demandMw": 60794,
+      "capacityMw": 96536,
       "forecastMw": null,
-      "reserveMarginPct": 25.1,
-      "observedAt": "2026-12-25 08:15:00-0600"
+      "reserveMarginPct": 37,
+      "observedAt": "2026-12-25 09:00:00-0600"
     },
     {
       "id": "caiso",
@@ -11656,11 +11442,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 21710,
+      "demandMw": 22385,
       "capacityMw": null,
-      "forecastMw": 21612,
+      "forecastMw": 22404,
       "reserveMarginPct": null,
-      "observedAt": "Today 06:00 PT"
+      "observedAt": "Today 06:50 PT"
     },
     {
       "id": "nyiso",
@@ -11675,11 +11461,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 15810,
+      "demandMw": 16159,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/25/2026 09:00:00 ET"
+      "observedAt": "12/25/2026 09:45:00 ET"
     },
     {
       "id": "spp",
@@ -11703,12 +11489,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 37062,
+      "demandMw": 36337,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 18,817 MW · Gas 6,761 MW · Coal 8,326 MW · Nuclear 2,041 MW",
-      "observedAt": "2026-12-25T14:15:00Z"
+      "fuelSummary": "Wind 18,259 MW · Gas 5,944 MW · Coal 7,332 MW · Nuclear 2,039 MW",
+      "observedAt": "2026-12-25T15:00:00Z"
     },
     {
       "id": "pjm",
@@ -11860,9 +11646,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 7070,
-      "gageHeightFt": 103.65,
-      "observedAt": "2026-12-25T13:15:00+00:00",
+      "dischargeCfs": 5820,
+      "gageHeightFt": 103.97,
+      "observedAt": "2026-12-25T14:15:00+00:00",
       "reachable": true
     },
     {
@@ -11874,9 +11660,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01646500/",
       "lat": 38.949,
       "lng": -77.127,
-      "dischargeCfs": 31700,
-      "gageHeightFt": 5.8,
-      "observedAt": "2026-12-25T13:50:00+00:00",
+      "dischargeCfs": 32700,
+      "gageHeightFt": 5.87,
+      "observedAt": "2026-12-25T14:50:00+00:00",
       "reachable": true
     },
     {
@@ -11888,9 +11674,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/08074500/",
       "lat": 29.775,
       "lng": -95.397,
-      "dischargeCfs": 119,
-      "gageHeightFt": 8.4,
-      "observedAt": "2026-12-25T13:45:00+00:00",
+      "dischargeCfs": 112,
+      "gageHeightFt": 8.37,
+      "observedAt": "2026-12-25T14:45:00+00:00",
       "reachable": true
     },
     {
@@ -11902,9 +11688,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 115000,
-      "gageHeightFt": 76.43,
-      "observedAt": "2026-12-25T13:15:00+00:00",
+      "dischargeCfs": 111000,
+      "gageHeightFt": 76.61,
+      "observedAt": "2026-12-25T14:15:00+00:00",
       "reachable": true
     },
     {
@@ -11918,7 +11704,7 @@
       "lng": -90.18,
       "dischargeCfs": 122000,
       "gageHeightFt": 2.31,
-      "observedAt": "2026-12-25T14:00:00+00:00",
+      "observedAt": "2026-12-25T14:30:00+00:00",
       "reachable": true
     },
     {
@@ -11930,9 +11716,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 51400,
-      "gageHeightFt": 20.04,
-      "observedAt": "2026-12-25T13:15:00+00:00",
+      "dischargeCfs": 55100,
+      "gageHeightFt": 20.32,
+      "observedAt": "2026-12-25T14:15:00+00:00",
       "reachable": true
     },
     {
@@ -11945,8 +11731,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.79,
-      "observedAt": "2026-12-25T14:00:00+00:00",
+      "gageHeightFt": 14.82,
+      "observedAt": "2026-12-25T14:45:00+00:00",
       "reachable": true
     }
   ],
@@ -11963,7 +11749,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "DFW",
@@ -11977,7 +11763,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "DEN",
@@ -11991,7 +11777,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "ORD",
@@ -12005,7 +11791,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "LAX",
@@ -12019,7 +11805,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "JFK",
@@ -12033,7 +11819,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "EWR",
@@ -12047,7 +11833,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "LGA",
@@ -12061,7 +11847,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "SFO",
@@ -12075,7 +11861,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "SEA",
@@ -12089,7 +11875,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "MIA",
@@ -12103,7 +11889,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "PHX",
@@ -12117,7 +11903,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "BOS",
@@ -12131,7 +11917,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "DCA",
@@ -12145,7 +11931,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "IAH",
@@ -12159,7 +11945,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "LAS",
@@ -12173,7 +11959,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "MSP",
@@ -12187,7 +11973,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     },
     {
       "code": "DTW",
@@ -12201,10 +11987,24 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-25T14:16:47.440Z"
+      "updatedAt": "2026-12-25T15:01:40.066Z"
     }
   ],
   "easBroadcasts": [
+    {
+      "id": "eas-nws-nws-22d3e1525620a081936e62a60011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 25 at 10:00AM EST until December 26 at 12:04PM EST by NWS Gray ME",
+      "originator": "NWS Gray ME",
+      "severity": "high",
+      "stateCode": "ME",
+      "areaDesc": "Cumberland, ME,  Oxford, ME",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-25T10:00:00-05:00",
+      "expiresAt": "2026-12-25T22:00:00-05:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nAdditional information is available at www.weather.gov/gray.\n\nThe next stat",
+      "sourceUrl": "http://www.weather.gov"
+    },
     {
       "id": "eas-nws-nws-7b781b1891b61f2b4cf6cc7e0011",
       "eventCode": "FFW",
@@ -12346,20 +12146,6 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-6683f8588ebb7e56ac176d380011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 25 at 7:49AM EST until December 25 at 7:00PM EST by NWS Baltimore MD/Washington DC",
-      "originator": "NWS Baltimore MD/Washington DC",
-      "severity": "high",
-      "stateCode": "WV",
-      "areaDesc": "Morgan, WV",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-25T07:49:00-05:00",
-      "expiresAt": "2026-12-25T19:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nAdditional information is available at www.weather.gov/washington or\nwww.weather.gov/baltimore.\n\nThe next statement will be issued this evening at 700 PM EST.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
       "id": "eas-nws-nws-6683f8588ebb7e56ac176d380021",
       "eventCode": "FFW",
       "headline": "Flood Warning issued December 25 at 7:49AM EST until December 25 at 7:00PM EST by NWS Baltimore MD/Washington DC",
@@ -12367,6 +12153,20 @@
       "severity": "high",
       "stateCode": "VA",
       "areaDesc": "Culpeper, VA,  Fauquier, VA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-25T07:49:00-05:00",
+      "expiresAt": "2026-12-25T19:00:00-05:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nAdditional information is available at www.weather.gov/washington or\nwww.weather.gov/baltimore.\n\nThe next statement will be issued this evening at 700 PM EST.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-6683f8588ebb7e56ac176d380011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 25 at 7:49AM EST until December 25 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+      "originator": "NWS Baltimore MD/Washington DC",
+      "severity": "high",
+      "stateCode": "WV",
+      "areaDesc": "Morgan, WV",
       "channel": "NOAA NWS / IPAWS CAP",
       "issuedAt": "2026-12-25T07:49:00-05:00",
       "expiresAt": "2026-12-25T19:00:00-05:00",
@@ -12386,24 +12186,10 @@
       "expiresAt": "2026-12-25T19:45:00-05:00",
       "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
       "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-412c5fb363a5d383af6b4c920011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 25 at 7:20AM EST until December 25 at 2:00PM EST by NWS Baltimore MD/Washington DC",
-      "originator": "NWS Baltimore MD/Washington DC",
-      "severity": "high",
-      "stateCode": "VA",
-      "areaDesc": "Spotsylvania, VA,  Stafford, VA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-25T07:20:00-05:00",
-      "expiresAt": "2026-12-25T14:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nAdditional information is available at www.weather.gov/washington or\nwww.weather.gov/baltimore.\n\nThe next statement will be issued this afternoon at 200 PM EST.",
-      "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-25 14:15:00 UTC",
+    "observedAt": "2026-12-25 15:00:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
