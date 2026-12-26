@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T17:12:16.455Z",
+  "timestamp": "2026-12-26T17:47:03.846Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -8,12 +8,12 @@
     "eonet": true,
     "usgsWater": true,
     "usgsQuakes": true,
-    "ioda": true,
+    "ioda": false,
     "swpc": true,
     "secEdgar": true,
     "liveGridsReachable": 4,
     "liveGridsTotal": 4,
-    "servicesReachable": 77,
+    "servicesReachable": 58,
     "servicesTotal": 77
   },
   "incidents": [
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-26T17:12:16.604Z",
-      "startedAt": "2026-12-26T17:12:16.604Z",
+      "updatedAt": "2026-12-26T17:47:03.880Z",
+      "startedAt": "2026-12-26T17:47:03.880Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-26T17:12:16.604Z",
-      "startedAt": "2026-12-26T17:12:16.604Z",
+      "updatedAt": "2026-12-26T17:47:03.880Z",
+      "startedAt": "2026-12-26T17:47:03.880Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -80,13 +80,61 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for San Francisco Intl (SFO): FAA Ground Delay Program (107 min avg) · Other.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-26T17:12:16.604Z",
-      "startedAt": "2026-12-26T17:12:16.604Z",
+      "updatedAt": "2026-12-26T17:47:03.880Z",
+      "startedAt": "2026-12-26T17:47:03.880Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "SFO",
         "Status": "GROUND DELAY",
         "Avg Delay": "107 min"
+      }
+    },
+    {
+      "id": "nws-23ce78f98b883c84c562908a0011",
+      "title": "High Wind Watch — DC",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "DC",
+      "stateName": "District of Columbia",
+      "location": "District of Columbia,  Frederick",
+      "lat": 38.897438,
+      "lng": -77.026817,
+      "summary": "High Wind Watch issued December 26 at 12:45PM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
+      "details": "* WHAT...Northwest winds 20 to 30 mph with gusts up to 60 mph\npossible.\n\n* WHERE...The greater Baltimore/Washington region, as well as\nRappahannock County in Virginia, and southern Maryland.\n\n* WHEN...Monday. Peak wind gusts are most likely mid morning through\nmid afternoon.\n\n* IMPACTS...Damaging winds could blow down trees and power lines,\nespecially given saturated ground. Widespread power outages are\npossible. Travel could be difficult, especially for high profile\nvehicles.\n\n* ADDITIONAL DETAILS...There is uncertainty in the exact location and\nmagnitu",
+      "source": "NWS Baltimore MD/Washington DC",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-26T12:45:00-05:00",
+      "startedAt": "2026-12-28T06:00:00-05:00",
+      "advisoryAction": "Monitor the latest forecasts and warnings for updates.\n\nFasten loose objects or shelter objects in a safe location prior to\nthe onset of winds.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-77d9b6229045fd182b8f6c3f0011",
+      "title": "Flood Warning — IN",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "IN",
+      "stateName": "Indiana",
+      "location": "Jackson, IN,  Lawrence, IN",
+      "lat": 38.93,
+      "lng": -85.98428571428572,
+      "summary": "Flood Warning issued December 26 at 12:15PM EST until December 28 at 3:00PM EST by NWS Indianapolis IN",
+      "details": "...The Flood Warning continues for the following rivers in Indiana...\n\nEast Fork White River at Seymour.\n\n.Widespread rainfall in recent days has pushed the East Fork White\nRiver at Seymour into minor flood stage.  The river is expected to\nrise until it reaches a crest of 15.1 feet Saturday morning.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...East Fork White River at Seymour.\n\n* WHEN...Until Monday afternoon.\n\n* IMPACTS...At 15.0 feet, Lowland agricultural flooding in progress.\nCounty Road 725 N near Rockford floods. ",
+      "source": "NWS Indianapolis IN",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-26T12:15:00-05:00",
+      "startedAt": "2026-12-26T12:15:00-05:00",
+      "advisoryAction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nAdditional information is available at www.weather.gov/ind.\n\nThe next statement will be issued before 1215 AM EST lat",
+      "metrics": {
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
       }
     },
     {
@@ -208,6 +256,30 @@
       }
     },
     {
+      "id": "nws-241558badb964401be65a8760011",
+      "title": "High Wind Watch — WY",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WY",
+      "stateName": "Wyoming",
+      "location": "North Snowy Range Foothills",
+      "lat": 42.755966,
+      "lng": -107.30249,
+      "summary": "High Wind Watch issued December 26 at 2:18AM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
+      "details": "* WHAT...For the first High Wind Watch, west winds 20 to 25 mph with\ngusts up to 65 mph possible. For the second High Wind Watch, west\nwinds 30 to 40 mph with gusts up to 65 mph possible.\n\n* WHERE...North Snowy Range Foothills including Arlington and Elk\nMountain along Interstate 80.\n\n* WHEN...For the first High Wind Watch, until noon MST today. For the\nsecond High Wind Watch, from late tonight through Sunday evening.\n\n* IMPACTS...Mainly to transportation. Strong cross winds will be\nhazardous to light weight or high profile vehicles, including\ncampers an",
+      "source": "NWS Cheyenne WY",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-26T02:18:00-07:00",
+      "startedAt": "2026-12-27T02:00:00-07:00",
+      "advisoryAction": "A High Wind Watch means there is the potential for a hazardous high\nwind event. Sustained wind speeds of at least 40 MPH or gusts of 58\nMPH or stronger may occur. Continue to monitor the latest forecasts.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
       "id": "nws-241558badb964401be65a8760021",
       "title": "High Wind Watch — WY",
       "category": "weather",
@@ -249,30 +321,6 @@
       "updatedAt": "2026-12-26T02:18:00-07:00",
       "startedAt": "2026-12-27T02:00:00-07:00",
       "advisoryAction": "A High Wind Warning means a hazardous high wind event is expected or\noccurring. Sustained wind speeds of at least 40 MPH or gusts of 58\nMPH or stronger can lead to property damage.",
-      "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-241558badb964401be65a8760011",
-      "title": "High Wind Watch — WY",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WY",
-      "stateName": "Wyoming",
-      "location": "North Snowy Range Foothills",
-      "lat": 42.755966,
-      "lng": -107.30249,
-      "summary": "High Wind Watch issued December 26 at 2:18AM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
-      "details": "* WHAT...For the first High Wind Watch, west winds 20 to 25 mph with\ngusts up to 65 mph possible. For the second High Wind Watch, west\nwinds 30 to 40 mph with gusts up to 65 mph possible.\n\n* WHERE...North Snowy Range Foothills including Arlington and Elk\nMountain along Interstate 80.\n\n* WHEN...For the first High Wind Watch, until noon MST today. For the\nsecond High Wind Watch, from late tonight through Sunday evening.\n\n* IMPACTS...Mainly to transportation. Strong cross winds will be\nhazardous to light weight or high profile vehicles, including\ncampers an",
-      "source": "NWS Cheyenne WY",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-26T02:18:00-07:00",
-      "startedAt": "2026-12-27T02:00:00-07:00",
-      "advisoryAction": "A High Wind Watch means there is the potential for a hazardous high\nwind event. Sustained wind speeds of at least 40 MPH or gusts of 58\nMPH or stronger may occur. Continue to monitor the latest forecasts.",
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
@@ -352,30 +400,6 @@
       }
     },
     {
-      "id": "nws-92cd4995c50ab6416ba138eb0011",
-      "title": "Winter Storm Watch — NY",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "NY",
-      "stateName": "New York",
-      "location": "Northern Herkimer,  Hamilton",
-      "lat": 42.165726,
-      "lng": -74.948051,
-      "summary": "Winter Storm Watch issued December 26 at 1:59AM EST until December 29 at 1:00PM EST by NWS Albany NY",
-      "details": "* WHAT...Heavy snow possible. Total snow accumulations of 7 or more\ninches possible. Winds could gust between 35 and 45 mph.\n\n* WHERE...The southern Adirondacks, eastern Catskills and Schoharie\nCounty in eastern New York and the southern Green Mountains in\nVermont.\n\n* WHEN...From late Sunday night through Tuesday afternoon.\n\n* IMPACTS...Travel could be very difficult to impossible. The strong\nwinds and weight of snow on tree limbs may down power lines and\ncould cause sporadic power outages.",
-      "source": "NWS Albany NY",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-26T01:59:00-05:00",
-      "startedAt": "2026-12-28T01:00:00-05:00",
-      "advisoryAction": "Monitor the latest forecasts for updates on this situation.",
-      "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-7498a78119a96150d97c21ad0011",
       "title": "Winter Storm Watch — NY",
       "category": "weather",
@@ -400,30 +424,6 @@
       }
     },
     {
-      "id": "nws-37bba052fd578de45a556e270011",
-      "title": "Flood Watch — PA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "PA",
-      "stateName": "Pennsylvania",
-      "location": "Dauphin,  Schuylkill",
-      "lat": 40.590752,
-      "lng": -77.209755,
-      "summary": "Flood Watch issued December 26 at 1:53AM EST until December 29 at 1:00AM EST by NWS State College PA",
-      "details": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of central Pennsylvania, including the following\ncounties, Dauphin, Lancaster, Lebanon, Schuylkill and York.\n\n* WHEN...From late Sunday night through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- A strong area of low pressure will move northward near",
-      "source": "NWS State College PA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-26T01:53:00-05:00",
-      "startedAt": "2026-12-28T01:00:00-05:00",
-      "advisoryAction": "Please monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-      "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-bb9e557926164829dff99ac00011",
       "title": "Flood Watch — CT",
       "category": "weather",
@@ -441,6 +441,30 @@
       "updatedAt": "2026-12-26T01:53:00-05:00",
       "startedAt": "2026-12-28T01:00:00-05:00",
       "advisoryAction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-37bba052fd578de45a556e270011",
+      "title": "Flood Watch — PA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "PA",
+      "stateName": "Pennsylvania",
+      "location": "Dauphin,  Schuylkill",
+      "lat": 40.590752,
+      "lng": -77.209755,
+      "summary": "Flood Watch issued December 26 at 1:53AM EST until December 29 at 1:00AM EST by NWS State College PA",
+      "details": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of central Pennsylvania, including the following\ncounties, Dauphin, Lancaster, Lebanon, Schuylkill and York.\n\n* WHEN...From late Sunday night through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- A strong area of low pressure will move northward near",
+      "source": "NWS State College PA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-26T01:53:00-05:00",
+      "startedAt": "2026-12-28T01:00:00-05:00",
+      "advisoryAction": "Please monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
@@ -496,30 +520,6 @@
       }
     },
     {
-      "id": "nws-7e6930db4dfe1af5f4b13d6c0011",
-      "title": "Flood Warning — ME",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "ME",
-      "stateName": "Maine",
-      "location": "Kennebec, ME",
-      "lat": 44.342,
-      "lng": -69.74,
-      "summary": "Flood Warning issued December 26 at 1:17AM EST until December 27 at 3:20PM EST by NWS Gray ME",
-      "details": "...The Flood Warning continues for the following rivers in Maine...\n\nKennebec River At Augusta affecting Kennebec County.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Kennebec River at Augusta.\n\n* WHEN...Until Sunday afternoon.\n\n* IMPACTS...At 20.0 feet, Flood comparable to May of 2023.\n\n* ADDITIONAL DETAILS...\n- At 1:06 AM EST Saturday the stage was 19.9 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 1:06 AM EST Saturday was 20.0 feet.\n- Forecast...The river will remain above flood stage with a maximum\nvalue of 19.4 f",
-      "source": "NWS Gray ME",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-26T01:17:00-05:00",
-      "startedAt": "2026-12-26T01:17:00-05:00",
-      "advisoryAction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov/gray.\n\nThe next statement will be issued this afternoon at 130 PM EST.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-c956fe0a8e4446d8302652260021",
       "title": "High Wind Watch — MT",
       "category": "weather",
@@ -537,30 +537,6 @@
       "updatedAt": "2026-12-25T23:06:00-07:00",
       "startedAt": "2026-12-26T18:00:00-07:00",
       "advisoryAction": "Monitor the latest forecasts and warnings for updates.",
-      "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-f870bfd8036f127eaa503f130011",
-      "title": "Flood Watch — CT",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CT",
-      "stateName": "Connecticut",
-      "location": "Northern Litchfield,  Southern Litchfield",
-      "lat": 41.597782,
-      "lng": -72.755371,
-      "summary": "Flood Watch issued December 26 at 12:37AM EST until December 29 at 7:00AM EST by NWS Albany NY",
-      "details": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Berkshire County in western Massachusetts, Litchfield\nCounty in northwestern Connecticut, and Dutchess County in eastern\nNew York.\n\n* WHEN...From Monday morning through Tuesday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nArea creeks and streams are running high and could flood with more\nheavy rain.\n\n* ADDITIONAL DETAILS...\n- A widespread additional 1 to 2 inches of rain is expected late\nSunday",
-      "source": "NWS Albany NY",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-26T00:37:00-05:00",
-      "startedAt": "2026-12-28T07:00:00-05:00",
-      "advisoryAction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
       "metrics": {
         "Certainty": "Possible",
         "Urgency": "Future",
@@ -1004,17 +980,17 @@
       "location": "Miami International (MIA)",
       "lat": 25.7959,
       "lng": -80.287,
-      "summary": "TM Initiatives:MIT:VOL · Avg delay 46 min.",
+      "summary": "TM Initiatives:MIT:VOL · Avg delay 15 min.",
       "details": "Verified live FAA National Airspace System (NAS) advisory for Miami International (MIA): Arrival/departure delays reported · TM Initiatives:MIT:VOL.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-26T17:12:16.604Z",
-      "startedAt": "2026-12-26T17:12:16.604Z",
+      "updatedAt": "2026-12-26T17:47:03.880Z",
+      "startedAt": "2026-12-26T17:47:03.880Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "MIA",
         "Status": "DELAYS",
-        "Avg Delay": "46 min"
+        "Avg Delay": "15 min"
       }
     },
     {
@@ -1032,7 +1008,7 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736",
-      "updatedAt": "2026-12-26T16:59:55.900Z",
+      "updatedAt": "2026-12-26T17:40:18.651Z",
       "startedAt": "2026-12-26T10:10:51.190Z",
       "metrics": {
         "Magnitude": "M3.7",
@@ -1350,10 +1326,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 896,
+      "latencyMs": 1138,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-26T17:12:17.017Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.914Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1368,10 +1344,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 832,
+      "latencyMs": 972,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-26T17:12:17.017Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.914Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1386,10 +1362,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 810,
+      "latencyMs": 989,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.018Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.915Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1404,12 +1380,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 921,
+      "latencyMs": 1128,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.018Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.915Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1424,12 +1400,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1123,
+      "latencyMs": 5695,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.018Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.915Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1439,20 +1415,18 @@
       "id": "linode",
       "name": "Akamai Linode Cloud",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1095,
-      "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
-      "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
-      "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.020Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:03.916Z",
+      "reachable": false,
+      "severityScore": 40,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1464,10 +1438,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1083,
+      "latencyMs": 1406,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.020Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.916Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1477,19 +1451,19 @@
       "id": "vercel",
       "name": "Vercel Edge Network",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1290,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.021Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:03.916Z",
+      "reachable": false,
+      "severityScore": 54,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1501,10 +1475,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1027,
+      "latencyMs": 1450,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.021Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.918Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1514,19 +1488,19 @@
       "id": "netlify",
       "name": "Netlify",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1263,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.021Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:03.918Z",
+      "reachable": false,
+      "severityScore": 48,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1539,10 +1513,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1205,
+      "latencyMs": 1518,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.022Z",
+      "lastCheckedAt": "2026-12-26T17:47:03.918Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1552,20 +1526,20 @@
       "id": "render",
       "name": "Render Cloud",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1287,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-26T17:12:17.022Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:03.919Z",
+      "reachable": false,
+      "severityScore": 54,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1577,10 +1551,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 311,
+      "latencyMs": 435,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-26T17:12:18.312Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.919Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1590,42 +1564,40 @@
       "id": "mongodb",
       "name": "MongoDB Atlas",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "GCP",
         "Azure"
       ],
-      "latencyMs": 629,
-      "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
-      "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
-      "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.312Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:10.919Z",
+      "reachable": false,
+      "severityScore": 48,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
       "id": "snowflake",
       "name": "Snowflake Data Cloud",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Azure",
         "GCP"
       ],
-      "latencyMs": 323,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.313Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:10.919Z",
+      "reachable": false,
+      "severityScore": 48,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1638,10 +1610,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 412,
+      "latencyMs": 512,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.313Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.920Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1657,10 +1629,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 427,
+      "latencyMs": 583,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-26T17:12:18.314Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.920Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1676,10 +1648,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 593,
+      "latencyMs": 4624,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-26T17:12:18.314Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.920Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1689,38 +1661,38 @@
       "id": "newrelic",
       "name": "New Relic",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Azure"
       ],
-      "latencyMs": 593,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.314Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:10.920Z",
+      "reachable": false,
+      "severityScore": 48,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
       "id": "shopify",
       "name": "Shopify Storefronts & POS",
       "category": "cloud",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 493,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.315Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:10.921Z",
+      "reachable": false,
+      "severityScore": 54,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1732,10 +1704,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 422,
+      "latencyMs": 449,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.315Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.921Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1750,10 +1722,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 592,
+      "latencyMs": 694,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.316Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.921Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1769,10 +1741,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 633,
+      "latencyMs": 651,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.316Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.922Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1787,12 +1759,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 670,
+      "latencyMs": 1022,
       "activeIncidentTitle": "Treasury Prime Sandbox Unavailable",
       "activeIncidentStartedAt": "2026-12-21T16:58:24.836Z",
       "statusNote": "All Systems Operational — Treasury Prime Sandbox Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.316Z",
+      "lastCheckedAt": "2026-12-26T17:47:10.922Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1802,18 +1774,18 @@
       "id": "unit-banking",
       "name": "Unit Banking-as-a-Service",
       "category": "banking",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 289,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-26T17:12:18.987Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:17.921Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1825,10 +1797,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 316,
+      "latencyMs": 513,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.988Z",
+      "lastCheckedAt": "2026-12-26T17:47:17.921Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1843,10 +1815,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 348,
+      "latencyMs": 1461,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.988Z",
+      "lastCheckedAt": "2026-12-26T17:47:17.922Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1856,18 +1828,18 @@
       "id": "cashapp",
       "name": "Cash App (Block)",
       "category": "banking",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 402,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-26T17:12:18.989Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:17.922Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1879,12 +1851,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 494,
+      "latencyMs": 532,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.989Z",
+      "lastCheckedAt": "2026-12-26T17:47:17.922Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1894,19 +1866,19 @@
       "id": "gusto",
       "name": "Gusto Payroll & 401(k) Benefits",
       "category": "banking",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 503,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.990Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:17.923Z",
+      "reachable": false,
+      "severityScore": 52,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1919,12 +1891,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 487,
+      "latencyMs": 659,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.990Z",
+      "lastCheckedAt": "2026-12-26T17:47:17.923Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1934,37 +1906,37 @@
       "id": "check-payroll",
       "name": "Check Embedded Payroll Rails",
       "category": "banking",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 474,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.990Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:17.923Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
       "id": "carta",
       "name": "Carta Equity & Retirement Admin",
       "category": "banking",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 496,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.991Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:17.923Z",
+      "reachable": false,
+      "severityScore": 52,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -1976,10 +1948,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 536,
+      "latencyMs": 4919,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.991Z",
+      "lastCheckedAt": "2026-12-26T17:47:17.924Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1995,10 +1967,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 656,
+      "latencyMs": 894,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.991Z",
+      "lastCheckedAt": "2026-12-26T17:47:17.924Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2013,10 +1985,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 571,
+      "latencyMs": 2325,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-26T17:12:18.992Z",
+      "lastCheckedAt": "2026-12-26T17:47:17.924Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2032,12 +2004,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 352,
+      "latencyMs": 878,
       "activeIncidentTitle": "Disabled Sends/Receives - SEIEVM Network",
       "activeIncidentStartedAt": "2026-12-24T17:01:55.883-08:00",
       "statusNote": "All Systems Operational — Disabled Sends/Receives - SEIEVM Network",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-26T17:12:19.648Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.924Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2079,12 +2051,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 283,
+      "latencyMs": 3028,
       "activeIncidentTitle": "Gno.land (GNOT) Funding Delays",
       "activeIncidentStartedAt": "2026-12-26T13:17:37.983Z",
       "statusNote": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-26T17:12:19.649Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.924Z",
       "reachable": true,
       "severityScore": 66,
       "severityTier": "high",
@@ -2121,36 +2093,37 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 350,
-      "activeIncidentTitle": "SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
-      "activeIncidentStartedAt": "2026-12-26T05:25:20.233-08:00",
-      "statusNote": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+      "latencyMs": 381,
+      "activeIncidentTitle": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+      "activeIncidentStartedAt": "2026-12-26T09:46:20.982-08:00",
+      "statusNote": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-26T17:12:19.649Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.925Z",
       "reachable": true,
-      "severityScore": 62,
+      "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2158,21 +2131,19 @@
       "id": "bandwidth",
       "name": "Bandwidth U.S. VoIP & 911 Carrier",
       "category": "telecom",
-      "status": "outage",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "GCP"
       ],
-      "latencyMs": 328,
-      "activeIncidentTitle": "Bandwidth Local Market Impairment - 668 - Tucson, AZ",
-      "activeIncidentStartedAt": "2026-12-25T21:48:48.803-05:00",
-      "statusNote": "Partial System Outage — Bandwidth Local Market Impairment - 668 - Tucson, AZ",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-26T17:12:19.649Z",
-      "reachable": true,
-      "severityScore": 91,
-      "severityTier": "critical",
+      "lastCheckedAt": "2026-12-26T17:47:24.925Z",
+      "reachable": false,
+      "severityScore": 48,
+      "severityTier": "elevated",
       "latestWordingDiff": {
         "id": "diff-svc-note-bandwidth-1798255026518",
         "entityId": "bandwidth",
@@ -2207,10 +2178,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 354,
+      "latencyMs": 429,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-26T17:12:19.650Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.925Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2225,10 +2196,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 604,
+      "latencyMs": 4138,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-26T17:12:19.650Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.926Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2238,19 +2209,19 @@
       "id": "nextiva",
       "name": "Nextiva Business VoIP",
       "category": "telecom",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 412,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-26T17:12:19.650Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:24.926Z",
+      "reachable": false,
+      "severityScore": 54,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -2263,10 +2234,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 612,
+      "latencyMs": 985,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-26T17:12:19.651Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.926Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2282,10 +2253,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 845,
+      "latencyMs": 1197,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-26T17:12:19.651Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.926Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2295,18 +2266,18 @@
       "id": "login-gov",
       "name": "Login.gov (Federal Identity)",
       "category": "government",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 500,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-26T17:12:19.651Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:24.927Z",
+      "reachable": false,
+      "severityScore": 45,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -2318,10 +2289,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 432,
+      "latencyMs": 6553,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-26T17:12:19.652Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.927Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2336,10 +2307,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 446,
+      "latencyMs": 754,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-26T17:12:19.652Z",
+      "lastCheckedAt": "2026-12-26T17:47:24.927Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2372,10 +2343,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 293,
+      "latencyMs": 335,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.498Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.927Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2391,10 +2362,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 290,
+      "latencyMs": 572,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-26T17:12:20.499Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2409,12 +2380,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 331,
+      "latencyMs": 415,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.499Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2429,10 +2400,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 373,
+      "latencyMs": 565,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.499Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2448,10 +2419,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 418,
+      "latencyMs": 638,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.500Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.930Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2467,10 +2438,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 426,
+      "latencyMs": 504,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.500Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.930Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2487,10 +2458,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 548,
+      "latencyMs": 3155,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.501Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.930Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2506,10 +2477,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 395,
+      "latencyMs": 616,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.501Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.930Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2525,10 +2496,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 494,
+      "latencyMs": 592,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.501Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.931Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2544,10 +2515,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 463,
+      "latencyMs": 690,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-26T17:12:20.502Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.931Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2563,10 +2534,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 502,
+      "latencyMs": 711,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-26T17:12:20.502Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.931Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2583,10 +2554,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 507,
+      "latencyMs": 3077,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-26T17:12:20.503Z",
+      "lastCheckedAt": "2026-12-26T17:47:31.931Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2601,10 +2572,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 319,
+      "latencyMs": 295,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.050Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.087Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2621,10 +2592,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 61,
+      "latencyMs": 105,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-26T17:12:21.050Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.088Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2639,10 +2610,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 47,
+      "latencyMs": 104,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-26T17:12:21.051Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.088Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2657,10 +2628,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 115,
+      "latencyMs": 197,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.051Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.089Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2676,10 +2647,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 304,
+      "latencyMs": 2165,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.052Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.089Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2689,19 +2660,19 @@
       "id": "discord",
       "name": "Discord",
       "category": "ai-social",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 368,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.052Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:35.089Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -2714,10 +2685,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 361,
+      "latencyMs": 4522,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.053Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.090Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2732,10 +2703,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 802,
+      "latencyMs": 847,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-26T17:12:21.053Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.090Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2751,10 +2722,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 467,
+      "latencyMs": 2170,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.053Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.091Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2770,10 +2741,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 473,
+      "latencyMs": 801,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.054Z",
+      "lastCheckedAt": "2026-12-26T17:47:35.091Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2783,37 +2754,37 @@
       "id": "medium",
       "name": "Medium",
       "category": "ai-social",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 554,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-26T17:12:21.054Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:35.091Z",
+      "reachable": false,
+      "severityScore": 46,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
       "id": "dropbox",
       "name": "Dropbox",
       "category": "ai-social",
-      "status": "operational",
+      "status": "unreachable",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 424,
-      "statusNote": "All Systems Operational",
+      "latencyMs": null,
+      "statusNote": "Official status feed timed out or unreachable",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.054Z",
-      "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "lastCheckedAt": "2026-12-26T17:47:35.091Z",
+      "reachable": false,
+      "severityScore": 40,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -2826,10 +2797,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 305,
+      "latencyMs": 294,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.856Z",
+      "lastCheckedAt": "2026-12-26T17:47:42.091Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2845,10 +2816,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 321,
+      "latencyMs": 328,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.856Z",
+      "lastCheckedAt": "2026-12-26T17:47:42.092Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2865,10 +2836,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 299,
+      "latencyMs": 360,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.857Z",
+      "lastCheckedAt": "2026-12-26T17:47:42.092Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2884,10 +2855,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 573,
+      "latencyMs": 581,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.857Z",
+      "lastCheckedAt": "2026-12-26T17:47:42.093Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2903,10 +2874,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 325,
+      "latencyMs": 2749,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-26T17:12:21.858Z",
+      "lastCheckedAt": "2026-12-26T17:47:42.093Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2955,18 +2926,68 @@
           "name": "Twilio SMS & Voice Carrier",
           "status": "degraded",
           "category": "telecom"
-        },
-        {
-          "id": "bandwidth",
-          "name": "Bandwidth U.S. VoIP & 911 Carrier",
-          "status": "outage",
-          "category": "telecom"
         }
       ],
-      "summary": "4 currently disrupted services share AWS as a documented upstream provider (Square POS & Payments, Kraken Exchange, Twilio SMS & Voice Carrier, Bandwidth U.S. VoIP & 911 Carrier). Verify AWS status before attributing cause."
+      "summary": "3 currently disrupted services share AWS as a documented upstream provider (Square POS & Payments, Kraken Exchange, Twilio SMS & Voice Carrier). Verify AWS status before attributing cause."
     }
   ],
   "newsroomIncidents": [
+    {
+      "id": "auto-twilio-zsn23gqw4f5n",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-26T09:46:20.982-08:00",
+      "acknowledgedAt": "2026-12-26T09:46:20.982-08:00",
+      "resolvedAt": null,
+      "blastRadius": "SMS Long Code, North America, MMS Long Code, North America, SMS Short Code, North America, MMS Short Code, North America, SMS Toll-Free, North America, MMS Toll-Free, North America",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/6xkf3m9r5y4z",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-26T17:47:03.846Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1798307223846",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+        "addedTerms": [
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
+          "longcodes",
+          "wind",
+          "tre",
+          "italy"
+        ],
+        "detectedAt": "2026-12-26T17:47:03.846Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
     {
       "id": "auto-twilio-2t9lbcs0s4mt",
       "serviceId": "twilio",
@@ -2995,30 +3016,31 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3050,30 +3072,31 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3106,7 +3129,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 75,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3222,26 +3245,27 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3277,26 +3301,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3332,26 +3357,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3443,30 +3469,31 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3555,7 +3582,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3675,26 +3702,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3727,7 +3755,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3815,30 +3843,31 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3989,26 +4018,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4125,7 +4155,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -4162,26 +4192,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4217,26 +4248,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4269,7 +4301,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4748,7 +4780,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -4781,7 +4813,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -4937,26 +4969,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5025,26 +5058,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5080,26 +5114,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5199,26 +5234,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5251,7 +5287,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -5434,26 +5470,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5553,7 +5590,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -5636,26 +5673,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5845,26 +5883,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6018,26 +6057,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6106,26 +6146,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6161,26 +6202,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6250,26 +6292,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6302,7 +6345,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6671,26 +6714,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6726,26 +6770,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6777,7 +6822,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -6814,26 +6859,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6915,26 +6961,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7090,26 +7137,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7232,7 +7280,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -7302,26 +7350,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7746,26 +7795,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7801,26 +7851,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7856,26 +7907,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8506,26 +8558,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8561,26 +8614,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8679,26 +8733,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8793,7 +8848,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 51,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8830,26 +8885,27 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8881,7 +8937,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8914,30 +8970,31 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798305136455",
+        "id": "diff-svc-note-twilio-1798307223846",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
-        "currentText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
         "addedTerms": [
-          "failures",
+          "delays",
+          "mms",
+          "t-mobile",
+          "united",
+          "states"
+        ],
+        "removedTerms": [
+          "subset",
           "longcodes",
           "wind",
           "tre",
           "italy"
         ],
-        "removedTerms": [
-          "delays",
-          "long",
-          "codes",
-          "mexico"
-        ],
-        "detectedAt": "2026-12-26T17:12:16.455Z",
+        "detectedAt": "2026-12-26T17:47:03.846Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8997,7 +9054,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9025,7 +9082,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -9053,7 +9110,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9175,7 +9232,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9208,7 +9265,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -9329,7 +9386,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9357,7 +9414,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9385,7 +9442,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9413,7 +9470,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9441,7 +9498,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9474,7 +9531,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9507,7 +9564,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 40,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9535,7 +9592,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9598,7 +9655,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9626,7 +9683,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9654,7 +9711,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9682,7 +9739,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9710,7 +9767,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9744,7 +9801,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-26T17:12:16.455Z",
+      "updatedAt": "2026-12-26T17:47:03.846Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9773,6 +9830,54 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-twilio-1798307223846",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+      "currentText": "Partially Degraded Service — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+      "addedTerms": [
+        "delays",
+        "mms",
+        "t-mobile",
+        "united",
+        "states"
+      ],
+      "removedTerms": [
+        "subset",
+        "longcodes",
+        "wind",
+        "tre",
+        "italy"
+      ],
+      "detectedAt": "2026-12-26T17:47:03.846Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1798307223846",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+      "currentText": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+      "addedTerms": [
+        "delays",
+        "mms",
+        "t-mobile",
+        "united",
+        "states"
+      ],
+      "removedTerms": [
+        "subset",
+        "longcodes",
+        "wind",
+        "tre",
+        "italy"
+      ],
+      "detectedAt": "2026-12-26T17:47:03.846Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
     {
       "id": "diff-svc-note-twilio-1798305136455",
       "entityId": "twilio",
@@ -11127,49 +11232,6 @@
       ],
       "detectedAt": "2026-12-25T08:33:56.181Z",
       "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-kraken-1798176246578",
-      "entityId": "kraken",
-      "entityName": "Kraken Exchange",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Superform (UP) Funding Delays",
-      "currentText": "Partially Degraded Service — Onyx (XCN) deposits degraded performance.",
-      "addedTerms": [
-        "onyx",
-        "xcn",
-        "deposits",
-        "performance"
-      ],
-      "removedTerms": [
-        "superform",
-        "funding",
-        "delays"
-      ],
-      "detectedAt": "2026-12-25T05:24:06.578Z",
-      "sourceUrl": "https://status.kraken.com/"
-    },
-    {
-      "id": "diff-svc-title-kraken-1798176246578",
-      "entityId": "kraken",
-      "entityName": "Kraken Exchange",
-      "field": "incidentTitle",
-      "previousText": "Superform (UP) Funding Delays",
-      "currentText": "Onyx (XCN) deposits degraded performance.",
-      "addedTerms": [
-        "onyx",
-        "xcn",
-        "deposits",
-        "degraded",
-        "performance"
-      ],
-      "removedTerms": [
-        "superform",
-        "funding",
-        "delays"
-      ],
-      "detectedAt": "2026-12-25T05:24:06.578Z",
-      "sourceUrl": "https://status.kraken.com/"
     }
   ],
   "secFilings": [
@@ -11562,11 +11624,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 50575,
-      "capacityMw": 96768,
+      "demandMw": 50097,
+      "capacityMw": 97742,
       "forecastMw": null,
-      "reserveMarginPct": 47.7,
-      "observedAt": "2026-12-26 11:10:00-0600"
+      "reserveMarginPct": 48.7,
+      "observedAt": "2026-12-26 11:45:00-0600"
     },
     {
       "id": "caiso",
@@ -11582,11 +11644,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 21194,
+      "demandMw": 20650,
       "capacityMw": null,
-      "forecastMw": 21147,
+      "forecastMw": 20628,
       "reserveMarginPct": null,
-      "observedAt": "Today 09:00 PT"
+      "observedAt": "Today 09:30 PT"
     },
     {
       "id": "nyiso",
@@ -11601,11 +11663,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 15542,
+      "demandMw": 15490,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/26/2026 11:50:00 ET"
+      "observedAt": "12/26/2026 12:30:00 ET"
     },
     {
       "id": "spp",
@@ -11629,12 +11691,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 33600,
+      "demandMw": 33148,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 16,780 MW · Gas 5,520 MW · Coal 6,238 MW · Nuclear 2,040 MW",
-      "observedAt": "2026-12-26T17:10:00Z"
+      "fuelSummary": "Wind 16,956 MW · Gas 5,463 MW · Coal 5,839 MW · Nuclear 2,041 MW",
+      "observedAt": "2026-12-26T17:45:00Z"
     },
     {
       "id": "pjm",
@@ -11772,9 +11834,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 5310,
-      "gageHeightFt": 7.12,
-      "observedAt": "2026-12-26T16:00:00+00:00",
+      "dischargeCfs": 5920,
+      "gageHeightFt": 7.34,
+      "observedAt": "2026-12-26T17:00:00+00:00",
       "reachable": true
     },
     {
@@ -11786,9 +11848,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 5430,
-      "gageHeightFt": 104.31,
-      "observedAt": "2026-12-26T16:15:00+00:00",
+      "dischargeCfs": 6800,
+      "gageHeightFt": 104.43,
+      "observedAt": "2026-12-26T17:15:00+00:00",
       "reachable": true
     },
     {
@@ -11828,9 +11890,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 151000,
-      "gageHeightFt": 76.15,
-      "observedAt": "2026-12-26T16:15:00+00:00",
+      "dischargeCfs": 125000,
+      "gageHeightFt": 76.11,
+      "observedAt": "2026-12-26T17:15:00+00:00",
       "reachable": true
     },
     {
@@ -11842,9 +11904,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/07010000/",
       "lat": 38.629,
       "lng": -90.18,
-      "dischargeCfs": 126000,
-      "gageHeightFt": 2.79,
-      "observedAt": "2026-12-26T17:00:00+00:00",
+      "dischargeCfs": 127000,
+      "gageHeightFt": 2.85,
+      "observedAt": "2026-12-26T17:30:00+00:00",
       "reachable": true
     },
     {
@@ -11856,9 +11918,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 67500,
-      "gageHeightFt": 20.9,
-      "observedAt": "2026-12-26T16:15:00+00:00",
+      "dischargeCfs": 65100,
+      "gageHeightFt": 20.84,
+      "observedAt": "2026-12-26T17:15:00+00:00",
       "reachable": true
     },
     {
@@ -11871,8 +11933,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.74,
-      "observedAt": "2026-12-26T17:00:00+00:00",
+      "gageHeightFt": 14.78,
+      "observedAt": "2026-12-26T17:30:00+00:00",
       "reachable": true
     }
   ],
@@ -11889,7 +11951,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "DFW",
@@ -11903,7 +11965,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "DEN",
@@ -11917,7 +11979,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "ORD",
@@ -11931,7 +11993,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "LAX",
@@ -11945,7 +12007,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "JFK",
@@ -11959,7 +12021,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "EWR",
@@ -11973,7 +12035,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "LGA",
@@ -11987,7 +12049,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "SFO",
@@ -12001,7 +12063,7 @@
       "avgDelayMinutes": 107,
       "reason": "Other",
       "runwayNotes": "FAA Ground Delay Program (107 min avg) · Other",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "SEA",
@@ -12015,7 +12077,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "MIA",
@@ -12026,10 +12088,10 @@
       "lat": 25.7959,
       "lng": -80.287,
       "status": "delays",
-      "avgDelayMinutes": 46,
+      "avgDelayMinutes": 15,
       "reason": "TM Initiatives:MIT:VOL",
       "runwayNotes": "Arrival/departure delays reported · TM Initiatives:MIT:VOL",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "PHX",
@@ -12043,7 +12105,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "BOS",
@@ -12057,7 +12119,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "DCA",
@@ -12071,7 +12133,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "IAH",
@@ -12085,7 +12147,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "LAS",
@@ -12099,7 +12161,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "MSP",
@@ -12113,7 +12175,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     },
     {
       "code": "DTW",
@@ -12127,10 +12189,38 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-26T17:12:16.604Z"
+      "updatedAt": "2026-12-26T17:47:03.880Z"
     }
   ],
   "easBroadcasts": [
+    {
+      "id": "eas-nws-nws-23ce78f98b883c84c562908a0011",
+      "eventCode": "SVR",
+      "headline": "High Wind Watch issued December 26 at 12:45PM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
+      "originator": "NWS Baltimore MD/Washington DC",
+      "severity": "high",
+      "stateCode": "DC",
+      "areaDesc": "District of Columbia,  Frederick",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-26T12:45:00-05:00",
+      "expiresAt": "2026-12-26T20:45:00-05:00",
+      "instruction": "Monitor the latest forecasts and warnings for updates.\n\nFasten loose objects or shelter objects in a safe location prior to\nthe onset of winds.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-77d9b6229045fd182b8f6c3f0011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 26 at 12:15PM EST until December 28 at 3:00PM EST by NWS Indianapolis IN",
+      "originator": "NWS Indianapolis IN",
+      "severity": "high",
+      "stateCode": "IN",
+      "areaDesc": "Jackson, IN,  Lawrence, IN",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-26T12:15:00-05:00",
+      "expiresAt": "2026-12-27T00:15:00-05:00",
+      "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nAdditional information is available at www.weather.gov/ind.\n\nThe next stateme",
+      "sourceUrl": "http://www.weather.gov"
+    },
     {
       "id": "eas-nws-nws-64ef8b94288bfa0ee148c5ee0011",
       "eventCode": "FFW",
@@ -12202,6 +12292,20 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
+      "id": "eas-nws-nws-241558badb964401be65a8760011",
+      "eventCode": "SVR",
+      "headline": "High Wind Watch issued December 26 at 2:18AM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
+      "originator": "NWS Cheyenne WY",
+      "severity": "high",
+      "stateCode": "WY",
+      "areaDesc": "North Snowy Range Foothills",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-26T02:18:00-07:00",
+      "expiresAt": "2026-12-26T17:00:00-07:00",
+      "instruction": "A High Wind Watch means there is the potential for a hazardous high\nwind event. Sustained wind speeds of at least 40 MPH or gusts of 58\nMPH or stronger may occur. Continue to monitor the latest forecasts.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
       "id": "eas-nws-nws-241558badb964401be65a8760021",
       "eventCode": "SVR",
       "headline": "High Wind Watch issued December 26 at 2:18AM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
@@ -12227,20 +12331,6 @@
       "issuedAt": "2026-12-26T02:18:00-07:00",
       "expiresAt": "2026-12-26T17:00:00-07:00",
       "instruction": "A High Wind Warning means a hazardous high wind event is expected or\noccurring. Sustained wind speeds of at least 40 MPH or gusts of 58\nMPH or stronger can lead to property damage.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-241558badb964401be65a8760011",
-      "eventCode": "SVR",
-      "headline": "High Wind Watch issued December 26 at 2:18AM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
-      "originator": "NWS Cheyenne WY",
-      "severity": "high",
-      "stateCode": "WY",
-      "areaDesc": "North Snowy Range Foothills",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-26T02:18:00-07:00",
-      "expiresAt": "2026-12-26T17:00:00-07:00",
-      "instruction": "A High Wind Watch means there is the potential for a hazardous high\nwind event. Sustained wind speeds of at least 40 MPH or gusts of 58\nMPH or stronger may occur. Continue to monitor the latest forecasts.",
       "sourceUrl": "http://www.weather.gov"
     },
     {
@@ -12286,20 +12376,6 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-92cd4995c50ab6416ba138eb0011",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Watch issued December 26 at 1:59AM EST until December 29 at 1:00PM EST by NWS Albany NY",
-      "originator": "NWS Albany NY",
-      "severity": "high",
-      "stateCode": "NY",
-      "areaDesc": "Northern Herkimer,  Hamilton",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-26T01:59:00-05:00",
-      "expiresAt": "2026-12-26T15:00:00-05:00",
-      "instruction": "Monitor the latest forecasts for updates on this situation.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
       "id": "eas-nws-nws-7498a78119a96150d97c21ad0011",
       "eventCode": "WSW",
       "headline": "Winter Storm Watch issued December 26 at 1:55AM EST until December 29 at 1:00PM EST by NWS Burlington VT",
@@ -12312,24 +12388,10 @@
       "expiresAt": "2026-12-26T15:00:00-05:00",
       "instruction": "Monitor the latest forecasts for updates on this situation.",
       "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-37bba052fd578de45a556e270011",
-      "eventCode": "FFW",
-      "headline": "Flood Watch issued December 26 at 1:53AM EST until December 29 at 1:00AM EST by NWS State College PA",
-      "originator": "NWS State College PA",
-      "severity": "high",
-      "stateCode": "PA",
-      "areaDesc": "Dauphin,  Schuylkill",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-26T01:53:00-05:00",
-      "expiresAt": "2026-12-26T17:00:00-05:00",
-      "instruction": "Please monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-      "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-26 17:09:00 UTC",
+    "observedAt": "2026-12-26 17:45:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
