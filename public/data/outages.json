@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T18:24:48.693Z",
+  "timestamp": "2026-12-29T19:26:52.955Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -8,7 +8,7 @@
     "eonet": true,
     "usgsWater": true,
     "usgsQuakes": true,
-    "ioda": true,
+    "ioda": false,
     "swpc": true,
     "secEdgar": true,
     "liveGridsReachable": 4,
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-29T18:24:48.807Z",
-      "startedAt": "2026-12-29T18:24:48.807Z",
+      "updatedAt": "2026-12-29T19:26:52.994Z",
+      "startedAt": "2026-12-29T19:26:52.994Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-29T18:24:48.807Z",
-      "startedAt": "2026-12-29T18:24:48.807Z",
+      "updatedAt": "2026-12-29T19:26:52.994Z",
+      "startedAt": "2026-12-29T19:26:52.994Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -80,13 +80,253 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for San Francisco Intl (SFO): FAA Ground Delay Program (199 min avg) · Wind.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-29T18:24:48.807Z",
-      "startedAt": "2026-12-29T18:24:48.807Z",
+      "updatedAt": "2026-12-29T19:26:52.994Z",
+      "startedAt": "2026-12-29T19:26:52.994Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "SFO",
         "Status": "GROUND DELAY",
         "Avg Delay": "199 min"
+      }
+    },
+    {
+      "id": "faa-bos-ground-delay",
+      "title": "BOS FAA Ground Delay Program",
+      "category": "airports",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "MA",
+      "stateName": "Massachusetts",
+      "location": "Boston Logan Intl (BOS)",
+      "lat": 42.3656,
+      "lng": -71.0096,
+      "summary": "Other · Avg delay 41 min.",
+      "details": "Verified live FAA National Airspace System (NAS) advisory for Boston Logan Intl (BOS): FAA Ground Delay Program (41 min avg) · Other.",
+      "source": "FAA NAS Status",
+      "sourceUrl": "https://nasstatus.faa.gov/",
+      "updatedAt": "2026-12-29T19:26:52.994Z",
+      "startedAt": "2026-12-29T19:26:52.994Z",
+      "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
+      "metrics": {
+        "Airport": "BOS",
+        "Status": "GROUND DELAY",
+        "Avg Delay": "41 min"
+      }
+    },
+    {
+      "id": "nws-63ad0ed6122069cd5de843580012",
+      "title": "Winter Storm Warning — WY",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WY",
+      "stateName": "Wyoming",
+      "location": "Yellowstone National Park",
+      "lat": 42.755966,
+      "lng": -107.30249,
+      "summary": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "details": "* WHAT...Heavy snow expected. Total snow accumulations between 7 and\n10 inches. Higher amounts of 1 to 2 feet over Pitchstone Plateau.\nTotal accumulations 1 to 3 inches around Mammoth and the Lamar\nValley. South-southwest winds gusting as high as 35 mph.\n\n* WHERE...Yellowstone National Park.\n\n* WHEN...From 8 AM Wednesday to 11 PM MST Thursday.\n\n* IMPACTS...Travel could be very difficult to impossible, especially\nin the backcountry.\n\n* ADDITIONAL DETAILS...Snowfall rates decrease late Thursday morning\nand afternoon.",
+      "source": "NWS Riverton WY",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T12:23:00-07:00",
+      "startedAt": "2026-12-30T08:00:00-07:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-63ad0ed6122069cd5de843580032",
+      "title": "Winter Storm Warning — WY",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WY",
+      "stateName": "Wyoming",
+      "location": "Jackson Hole",
+      "lat": 42.755966,
+      "lng": -107.30249,
+      "summary": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "details": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and\n9 inches. Accumulations 8 to 10 inches in the northern valley, from\nabout Moose to Moran Junction. South-southwest winds gusting as\nhigh as 35 mph.\n\n* WHERE...Jackson Hole.\n\n* WHEN...From 8 AM Wednesday to 11 PM MST Thursday.\n\n* IMPACTS...Travel could be very difficult, especially Wednesday\nnight into Thursday morning. Snow and gusty winds could create\nreduced visibilities and hazardous travel conditions at times.",
+      "source": "NWS Riverton WY",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T12:23:00-07:00",
+      "startedAt": "2026-12-30T08:00:00-07:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-63ad0ed6122069cd5de843580022",
+      "title": "Winter Storm Warning — WY",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WY",
+      "stateName": "Wyoming",
+      "location": "Teton and Gros Ventre Mountains,  Salt River and Wyoming Ranges",
+      "lat": 42.755966,
+      "lng": -107.30249,
+      "summary": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "details": "* WHAT...Heavy snow expected. Total snow accumulations between 12 and\n18 inches, and up to about 24 inches above 9000 feet.\nSouth-southwest winds gusting as high as 40 mph.\n\n* WHERE...Teton and Gros Ventre Mountains and Salt River and Wyoming\nRanges.\n\n* WHEN...From 8 AM Wednesday to 11 PM MST Thursday.\n\n* IMPACTS...Travel could be very difficult, especially in the\nbackcountry. Commutes along Teton, Togwotee, and Salt River Passes\nwill likely be very difficult at times. Heavy snow and gusty winds\nwill create reduced visibilities and hazardous conditions.",
+      "source": "NWS Riverton WY",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T12:23:00-07:00",
+      "startedAt": "2026-12-30T08:00:00-07:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-63ad0ed6122069cd5de843580042",
+      "title": "Winter Storm Warning — WY",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "WY",
+      "stateName": "Wyoming",
+      "location": "Wind River Mountains West",
+      "lat": 42.755966,
+      "lng": -107.30249,
+      "summary": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "details": "* WHAT...Heavy snow expected. Total snow accumulations between 11 and\n20 inches. Southwest winds gusting as high as 40 mph.\n\n* WHERE...Wind River Mountains West.\n\n* WHEN...From 8 AM Wednesday to 11 PM MST Thursday.\n\n* IMPACTS...Travel could be very difficult, especially in the\nbackcountry. South Pass snow accumulations of 2 to 5 inches,\nfavored for the western portions.",
+      "source": "NWS Riverton WY",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T12:23:00-07:00",
+      "startedAt": "2026-12-30T08:00:00-07:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-aa6a40ccc4c78a89476923800031",
+      "title": "Winter Storm Watch — NV",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NV",
+      "stateName": "Nevada",
+      "location": "Sheep Range,  Spring Mountains-Red Rock Canyon",
+      "lat": 38.313515,
+      "lng": -117.055374,
+      "summary": "Winter Storm Watch issued December 29 at 11:20AM PST until January 2 at 4:00PM PST by NWS Las Vegas NV",
+      "details": "* WHAT...Heavy snow possible. Total snow accumulations of 4 to 8\ninches possible above 7000 feet and 8 to 16 inches above 8000 feet.\nWinds could gust as high as 55 mph.\n\n* WHERE...Sheep Range and Spring Mountains.\n\n* WHEN...From Wednesday afternoon through Saturday afternoon.\n\n* IMPACTS...Travel could be very difficult to impossible. Strong\nwinds could cause  damage to trees and power lines.\n\n* ADDITIONAL DETAILS...Snow levels initially will hover in the\n7000-8000 foot range, and may climb above 8000 feet during the day\nFriday before crashing Friday even",
+      "source": "NWS Las Vegas NV",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T11:20:00-08:00",
+      "startedAt": "2026-12-30T16:00:00-08:00",
+      "advisoryAction": "Monitor the latest forecasts for updates on this situation.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-7009a7cd72fa24b927614b590012",
+      "title": "Winter Storm Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Surprise Valley California,  Northern Washoe County",
+      "lat": 36.116203,
+      "lng": -119.681564,
+      "summary": "Winter Storm Warning issued December 29 at 11:06AM PST until January 1 at 4:00PM PST by NWS Reno NV",
+      "details": "...A SERIES OF MAJOR WINTER STORMS WILL BRING WIDESPREAD IMPACTS DUE\nTO HEAVY SNOW AND STRONG WINDS...\n\n* CHANGES...Winter Storm Watch upgraded to a Winter Storm Warning.\nEnd time extended until 4 PM Friday. Reduced snowfall totals.\n\n* WHAT...Heavy, wet snow. Snow accumulations of 5 to 15 inches,\nlocally up to 18 inches along the highest peaks. Winds gusting 35\nto 45 mph.\n\n* WHERE...In California, Surprise Valley California. In Nevada,\nNorthern Washoe County.\n\n* WHEN...From 4 PM this afternoon to 4 PM PST Friday.\n\n* IMPACTS...Travel will be very difficul",
+      "source": "NWS Reno NV",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T11:06:00-08:00",
+      "startedAt": "2026-12-29T16:00:00-08:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-7009a7cd72fa24b927614b590022",
+      "title": "Winter Storm Warning — NV",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NV",
+      "stateName": "Nevada",
+      "location": "Greater Reno-Carson City-Minden Area",
+      "lat": 38.313515,
+      "lng": -117.055374,
+      "summary": "Winter Storm Warning issued December 29 at 11:06AM PST until January 1 at 4:00PM PST by NWS Reno NV",
+      "details": "...A SERIES OF MAJOR WINTER STORMS WILL BRING WIDESPREAD IMPACTS DUE\nTO HEAVY SNOW AND STRONG WINDS...\n\n* CHANGES...Winter Storm Watch upgraded to a Winter Storm Warning.\nEnd time extended until 4 PM Friday. Reduced snowfall totals.\n\n* WHAT...Heavy, wet snow. Below 5500 feet, low confidence in rain\nversus snow. Snow accumulations range between 2 to 10 inches. Above\n5500 feet, higher confidence in snowfall with accumulations of 12\nto 18 inches, locally up to 30 inches along the higher elevations\nsuch as the Pine Nuts Mountains. Winds gusting 40 to 50 mph.",
+      "source": "NWS Reno NV",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T11:06:00-08:00",
+      "startedAt": "2026-12-29T16:00:00-08:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-04f9bc92b702caa6e1de99060011",
+      "title": "Flood Watch — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Apple and Lucerne Valleys",
+      "lat": 36.116203,
+      "lng": -119.681564,
+      "summary": "Flood Watch issued December 29 at 10:24AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "details": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\narea, Apple and Lucerne Valleys.\n\n* WHEN...From late Wednesday night through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nExtensive street flooding and flooding of creeks and rivers are\npossible. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Periods ",
+      "source": "NWS San Diego CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T10:24:00-08:00",
+      "startedAt": "2026-12-31T04:00:00-08:00",
+      "advisoryAction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-04f9bc92b702caa6e1de99060021",
+      "title": "Flood Watch — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "San Diego County Coastal Areas,  San Diego County Inland Valleys",
+      "lat": 36.116203,
+      "lng": -119.681564,
+      "summary": "Flood Watch issued December 29 at 10:24AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "details": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Coachella Valley, Riverside County Mountains, San Diego\nCounty Coastal Areas, San Diego County Deserts, San Diego County\nMountains, San Diego County Valleys and San Gorgonio Pass near\nBanning.\n\n* WHEN...From late Thursday night through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nExtensive street flood",
+      "source": "NWS San Diego CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T10:24:00-08:00",
+      "startedAt": "2027-01-01T02:00:00-08:00",
+      "advisoryAction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
       }
     },
     {
@@ -161,30 +401,6 @@
       }
     },
     {
-      "id": "nws-d55caaeb1de7c9b73def33f70021",
-      "title": "Flood Warning — FL",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "FL",
-      "stateName": "Florida",
-      "location": "Lafayette, FL,  Suwannee, FL",
-      "lat": 29.939999999999998,
-      "lng": -82.92666666666666,
-      "summary": "Flood Warning issued December 29 at 10:57AM EST by NWS Tallahassee FL",
-      "details": "...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Florida...\n\nSuwannee River at Luraville (SR 51) affecting Suwannee and\nLafayette Counties.\n\nSuwannee River at Branford (US 27) affecting Suwannee and Lafayette\nCounties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Suwannee River at Branford (US 27).\n\n* WHEN...From late Thursday night until further notice.\n\n* IMPACTS...At 30.0 feet, Flooding occurs at several spots on NE Gold\nDust Road, isolating homes near the river. In Branford, portions of\nSW Suwa",
-      "source": "NWS Tallahassee FL",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T10:57:00-05:00",
-      "startedAt": "2027-01-01T01:00:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe n",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-d55caaeb1de7c9b73def33f70011",
       "title": "Flood Warning — FL",
       "category": "weather",
@@ -201,6 +417,30 @@
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-29T10:57:00-05:00",
       "startedAt": "2026-12-31T03:00:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe n",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-d55caaeb1de7c9b73def33f70021",
+      "title": "Flood Warning — FL",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "location": "Lafayette, FL,  Suwannee, FL",
+      "lat": 29.939999999999998,
+      "lng": -82.92666666666666,
+      "summary": "Flood Warning issued December 29 at 10:57AM EST by NWS Tallahassee FL",
+      "details": "...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Florida...\n\nSuwannee River at Luraville (SR 51) affecting Suwannee and\nLafayette Counties.\n\nSuwannee River at Branford (US 27) affecting Suwannee and Lafayette\nCounties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Suwannee River at Branford (US 27).\n\n* WHEN...From late Thursday night until further notice.\n\n* IMPACTS...At 30.0 feet, Flooding occurs at several spots on NE Gold\nDust Road, isolating homes near the river. In Branford, portions of\nSW Suwa",
+      "source": "NWS Tallahassee FL",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T10:57:00-05:00",
+      "startedAt": "2027-01-01T01:00:00-05:00",
       "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe n",
       "metrics": {
         "Certainty": "Likely",
@@ -257,6 +497,29 @@
       }
     },
     {
+      "id": "nws-601e66f5b19d72446e32445e0011",
+      "title": "Flood Warning — NC",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NC",
+      "stateName": "North Carolina",
+      "location": "Bladen, NC,  Cumberland, NC",
+      "lat": 34.82,
+      "lng": -78.77714285714286,
+      "summary": "Flood Warning issued December 29 at 9:29AM EST until January 1 at 4:00AM EST by NWS Wilmington NC",
+      "details": "...The National Weather Service in Wilmington has issued a Flood\nWarning for the following rivers in North Carolina...\n\nCape Fear River At William O Huske Lock And Dam 3 affecting\nCumberland and Bladen Counties.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued late tonight at 100 AM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Cape Fear River at William O Huske Lock And Dam 3.\n\n* WHEN...From Wednesday morning to late Thursday night.\n\n* IMPACTS...At 42.0 feet, Water levels will top the navigation",
+      "source": "NWS Wilmington NC",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-29T09:29:00-05:00",
+      "startedAt": "2026-12-30T11:30:00-05:00",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
       "id": "nws-a7ce605df4b3f65956f503170031",
       "title": "Flood Warning — NC",
       "category": "weather",
@@ -269,30 +532,6 @@
       "lng": -79.06857142857142,
       "summary": "Flood Warning issued December 29 at 9:29AM EST by NWS Wilmington NC",
       "details": "...The Flood Warning continues for the following rivers in North\nCarolina...South Carolina...\n\nNortheast Cape Fear River Near Burgaw affecting Pender County.\n\nLumber River Near Lumberton affecting Robeson County.\n\nGreat Pee Dee River At Pee Dee affecting Marion and Florence\nCounties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Lumber River near Lumberton.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 15.0 feet, Flood waters will affect yards in the Pines\narea, Coxs Pond area, and along River Road. Additional residen",
-      "source": "NWS Wilmington NC",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T09:29:00-05:00",
-      "startedAt": "2026-12-29T09:29:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued late tonight at 100 AM EST.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-a7ce605df4b3f65956f503170021",
-      "title": "Flood Warning — SC",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "SC",
-      "stateName": "South Carolina",
-      "location": "Florence, SC,  Marion, SC",
-      "lat": 34.05714285714286,
-      "lng": -79.50285714285714,
-      "summary": "Flood Warning issued December 29 at 9:29AM EST by NWS Wilmington NC",
-      "details": "...The Flood Warning continues for the following rivers in North\nCarolina...South Carolina...\n\nNortheast Cape Fear River Near Burgaw affecting Pender County.\n\nLumber River Near Lumberton affecting Robeson County.\n\nGreat Pee Dee River At Pee Dee affecting Marion and Florence\nCounties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Great Pee Dee River at Pee Dee.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 20.0 feet, Flood waters will affect swamplands and\nlogging interests. Flood waters will affect timberland as far\nd",
       "source": "NWS Wilmington NC",
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-29T09:29:00-05:00",
@@ -329,25 +568,26 @@
       }
     },
     {
-      "id": "nws-601e66f5b19d72446e32445e0011",
-      "title": "Flood Warning — NC",
+      "id": "nws-a7ce605df4b3f65956f503170021",
+      "title": "Flood Warning — SC",
       "category": "weather",
       "severity": "high",
       "status": "active",
-      "stateCode": "NC",
-      "stateName": "North Carolina",
-      "location": "Bladen, NC,  Cumberland, NC",
-      "lat": 34.82,
-      "lng": -78.77714285714286,
-      "summary": "Flood Warning issued December 29 at 9:29AM EST until January 1 at 4:00AM EST by NWS Wilmington NC",
-      "details": "...The National Weather Service in Wilmington has issued a Flood\nWarning for the following rivers in North Carolina...\n\nCape Fear River At William O Huske Lock And Dam 3 affecting\nCumberland and Bladen Counties.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued late tonight at 100 AM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Cape Fear River at William O Huske Lock And Dam 3.\n\n* WHEN...From Wednesday morning to late Thursday night.\n\n* IMPACTS...At 42.0 feet, Water levels will top the navigation",
+      "stateCode": "SC",
+      "stateName": "South Carolina",
+      "location": "Florence, SC,  Marion, SC",
+      "lat": 34.05714285714286,
+      "lng": -79.50285714285714,
+      "summary": "Flood Warning issued December 29 at 9:29AM EST by NWS Wilmington NC",
+      "details": "...The Flood Warning continues for the following rivers in North\nCarolina...South Carolina...\n\nNortheast Cape Fear River Near Burgaw affecting Pender County.\n\nLumber River Near Lumberton affecting Robeson County.\n\nGreat Pee Dee River At Pee Dee affecting Marion and Florence\nCounties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Great Pee Dee River at Pee Dee.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 20.0 feet, Flood waters will affect swamplands and\nlogging interests. Flood waters will affect timberland as far\nd",
       "source": "NWS Wilmington NC",
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-29T09:29:00-05:00",
-      "startedAt": "2026-12-30T11:30:00-05:00",
+      "startedAt": "2026-12-29T09:29:00-05:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued late tonight at 100 AM EST.",
       "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
+        "Certainty": "Observed",
+        "Urgency": "Immediate",
         "Severity": "Severe"
       }
     },
@@ -398,16 +638,16 @@
       }
     },
     {
-      "id": "nws-f1018768f0044246ba7b698d0041",
+      "id": "nws-f1018768f0044246ba7b698d0011",
       "title": "Flood Warning — NC",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "NC",
       "stateName": "North Carolina",
-      "location": "Jones, NC,  Lenoir, NC",
-      "lat": 35.2675,
-      "lng": -77.61875,
+      "location": "Greene, NC,  Lenoir, NC",
+      "lat": 35.50875,
+      "lng": -77.6775,
       "summary": "Flood Warning issued December 29 at 9:22AM EST by NWS Newport/Morehead City NC",
       "details": "...The Flood Warning is extended for the following rivers in North\nCarolina...\n\nContentnea Creek Near Hookerton affecting Lenoir, Greene and Pitt\nCounties.\n\nTar River At Greenville affecting Pitt County.\n\n...The Flood Warning continues for the following rivers in North\nCarolina...\n\nNortheast Cape Fear River Near Chinquapin affecting Duplin County.\n\nNeuse River At Kinston affecting Lenoir and Jones Counties.\n\nFor the Contentnea Creek...including Hookerton...Minor flooding is\nforecast.\n\nAdditional information is available at water.noaa.gov/wfo/mhx .\n\nThe n",
       "source": "NWS Newport/Morehead City NC",
@@ -444,16 +684,16 @@
       }
     },
     {
-      "id": "nws-f1018768f0044246ba7b698d0011",
+      "id": "nws-f1018768f0044246ba7b698d0041",
       "title": "Flood Warning — NC",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "NC",
       "stateName": "North Carolina",
-      "location": "Greene, NC,  Lenoir, NC",
-      "lat": 35.50875,
-      "lng": -77.6775,
+      "location": "Jones, NC,  Lenoir, NC",
+      "lat": 35.2675,
+      "lng": -77.61875,
       "summary": "Flood Warning issued December 29 at 9:22AM EST by NWS Newport/Morehead City NC",
       "details": "...The Flood Warning is extended for the following rivers in North\nCarolina...\n\nContentnea Creek Near Hookerton affecting Lenoir, Greene and Pitt\nCounties.\n\nTar River At Greenville affecting Pitt County.\n\n...The Flood Warning continues for the following rivers in North\nCarolina...\n\nNortheast Cape Fear River Near Chinquapin affecting Duplin County.\n\nNeuse River At Kinston affecting Lenoir and Jones Counties.\n\nFor the Contentnea Creek...including Hookerton...Minor flooding is\nforecast.\n\nAdditional information is available at water.noaa.gov/wfo/mhx .\n\nThe n",
       "source": "NWS Newport/Morehead City NC",
@@ -514,30 +754,6 @@
       }
     },
     {
-      "id": "nws-3980dbd80526f00f6de475b60021",
-      "title": "Flood Warning — VA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "VA",
-      "stateName": "Virginia",
-      "location": "Charles City, VA,  New Kent, VA",
-      "lat": 37.425,
-      "lng": -76.98166666666667,
-      "summary": "Flood Warning issued December 29 at 8:45AM EST by NWS Wakefield VA",
-      "details": "...The National Weather Service in Wakefield has issued a Flood\nWarning for the following rivers in Virginia...\n\nSouth Anna River near Ashland affecting Hanover County.\n\nChickahominy River above Providence Forge affecting Charles City\nand New Kent Counties.\n\nMattaponi River at Bowling Green affecting Caroline County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Chickahominy River above Providence Forge.\n\n* WHEN...From this morning until further notice.\n\n* IMPACTS...At 9.5 feet, Water is up to 1 FT deep in the garages of\nan auto parts business along A",
-      "source": "NWS Wakefield VA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T08:45:00-05:00",
-      "startedAt": "2026-12-29T08:45:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 100",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-3980dbd80526f00f6de475b60011",
       "title": "Flood Warning — VA",
       "category": "weather",
@@ -558,148 +774,6 @@
       "metrics": {
         "Certainty": "Likely",
         "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-3980dbd80526f00f6de475b60031",
-      "title": "Flood Warning — VA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "VA",
-      "stateName": "Virginia",
-      "location": "Caroline, VA",
-      "lat": 38.037142857142854,
-      "lng": -77.38857142857144,
-      "summary": "Flood Warning issued December 29 at 8:45AM EST by NWS Wakefield VA",
-      "details": "...The National Weather Service in Wakefield has issued a Flood\nWarning for the following rivers in Virginia...\n\nSouth Anna River near Ashland affecting Hanover County.\n\nChickahominy River above Providence Forge affecting Charles City\nand New Kent Counties.\n\nMattaponi River at Bowling Green affecting Caroline County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Mattaponi River at Bowling Green.\n\n* WHEN...From this morning until further notice.\n\n* IMPACTS...At 11.0 feet, Water begins to flood lowlands near the\ngage.\n\n* ADDITIONAL DETAILS...\n- At 8:00 ",
-      "source": "NWS Wakefield VA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T08:45:00-05:00",
-      "startedAt": "2026-12-29T08:45:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 100",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-f70c9114c892a87facde1fe00011",
-      "title": "Flood Warning — VA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "VA",
-      "stateName": "Virginia",
-      "location": "Chesterfield, VA,  Dinwiddie, VA",
-      "lat": 37.25571428571429,
-      "lng": -77.40714285714286,
-      "summary": "Flood Warning issued December 29 at 8:30AM EST until December 30 at 1:00AM EST by NWS Wakefield VA",
-      "details": "...The National Weather Service in Wakefield has issued a Flood\nWarning for the following rivers in Virginia...\n\nAppomattox River At Matoaca affecting Dinwiddie, Chesterfield and\nCity of Petersburg independent cities.\n\n...Forecast flooding changed from Minor to Moderate severity and\nincreased in duration for the following rivers in Virginia...\n\nJames River At Richmond Westham affecting Chesterfield, City of\nRichmond and Henrico independent cities.\n\nFor the Lower James Basin...including Richmond Westham, Cartersville,\nRichmond Locks...Moderate flooding is",
-      "source": "NWS Wakefield VA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T08:30:00-05:00",
-      "startedAt": "2026-12-29T13:00:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 830",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-57152be881c616799cd207330011",
-      "title": "Flood Warning — MA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "MA",
-      "stateName": "Massachusetts",
-      "location": "Bristol, MA,  Middlesex, MA",
-      "lat": 41.95875,
-      "lng": -71.4525,
-      "summary": "Flood Warning issued December 29 at 8:18AM EST until December 29 at 5:15PM EST by NWS Boston/Norton MA",
-      "details": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Southeastern Worcester County in central Massachusetts...\nNorfolk County in eastern Massachusetts...\nSouth Central Middlesex County in northeastern Massachusetts...\nNorthwestern Bristol County in southeastern Massachusetts...\nNorthwestern Plymouth County in southeastern Massachusetts...\nNorthwestern Bristol County in Rhode Island...\nKent County in Rhode Island...\nProvidence County in Rhode Island...\nWashington County in Rhode Island...\n\n* WHEN...Until 515 PM EST Tuesday.\n\n* IMPACTS...",
-      "source": "NWS Boston/Norton MA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T08:18:00-05:00",
-      "startedAt": "2026-12-29T08:18:00-05:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-74674a3e7c2125eecd97d18d0031",
-      "title": "Storm Warning — AK",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "Gulf of Alaska South of 57 Degrees North and East of 144 W",
-      "lat": 61.370716,
-      "lng": -152.404419,
-      "summary": "Storm Warning issued December 29 at 3:50AM AKST until December 30 at 5:00PM AKST by NWS Juneau AK",
-      "details": "Offshore waters forecast for Gulf of Alaska east of 144W\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TODAY...S wind 25 kt becoming E 30 kt in the afternoon. Seas\n16 ft. Rain in the afternoon.\n.TONIGHT...E wind 30 kt increasing to 50 kt late. Seas 18 ft.\nRain.\n.WED...SE storm force wind to 50 kt diminishing to gale to\n40 kt in the afternoon. Seas 21 ft. Rain in the morning.\n.WED NIGHT...SE gale to 35 kt. Seas 18 ft.\n.THU...SE",
-      "source": "NWS Juneau AK",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T03:50:00-09:00",
-      "startedAt": "2026-12-29T17:00:00-09:00",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-74674a3e7c2125eecd97d18d0021",
-      "title": "Storm Warning — AK",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "Gulf of Alaska North of 57 Degrees North and East of 144 W",
-      "lat": 61.370716,
-      "lng": -152.404419,
-      "summary": "Storm Warning issued December 29 at 3:50AM AKST until December 30 at 5:00PM AKST by NWS Juneau AK",
-      "details": "Offshore waters forecast for Gulf of Alaska east of 144W\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TODAY...SE wind 30 kt diminishing to 20 kt in the morning, then\nbecoming E 30 kt in the afternoon. Seas 15 ft. Rain early in the\nmorning. Rain in the afternoon.\n.TONIGHT...E wind 30 kt increasing to 50 kt late. Seas 16 ft.\nRain.\n.WED...E storm force wind to 50 kt. Seas 24 ft. Rain in the\nmorning.\n.WED NIGHT...SE gale to 40 kt",
-      "source": "NWS Juneau AK",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T03:50:00-09:00",
-      "startedAt": "2026-12-29T17:00:00-09:00",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-2927a458cafa98cbb304523d0041",
-      "title": "Winter Storm Watch — NV",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "NV",
-      "stateName": "Nevada",
-      "location": "White Pine County,  Northwestern Nye County",
-      "lat": 38.313515,
-      "lng": -117.055374,
-      "summary": "Winter Storm Watch issued December 29 at 4:39AM PST until January 2 at 10:00PM PST by NWS Elko NV",
-      "details": "* WHAT...Snow expected. Total snow accumulations between 3 and 7\ninches with locally higher amounts possible. In Humboldt county...\nthe advisory is for elevations above 5500 feet. In northern Elko\ncounty...the advisory is for elevations above 6000 feet. Winds\ngusting as high as 55 mph.\n\n* WHERE...Northern Elko (above 6000 feet) and Humboldt Counties\n(above 5500 feet).\n\n* WHEN...From Thursday afternoon through Saturday evening.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions could impact the Thursday evening and Friday\n",
-      "source": "NWS Elko NV",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T04:39:00-08:00",
-      "startedAt": "2026-12-31T16:00:00-08:00",
-      "advisoryAction": "Monitor the latest forecasts for updates on this situation.",
-      "metrics": {
-        "Certainty": "Possible",
-        "Urgency": "Future",
         "Severity": "Severe"
       }
     },
@@ -1048,13 +1122,36 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for LaGuardia Airport (LGA): Arrival/departure delays reported · TM Initiatives:SWAP:WX.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-29T18:24:48.807Z",
-      "startedAt": "2026-12-29T18:24:48.807Z",
+      "updatedAt": "2026-12-29T19:26:52.994Z",
+      "startedAt": "2026-12-29T19:26:52.994Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LGA",
         "Status": "DELAYS",
         "Avg Delay": "16 min"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026ztjdid",
+      "title": "M3.7 Earthquake — 95 km SE of King Cove, Alaska",
+      "category": "seismic",
+      "severity": "elevated",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "95 km SE of King Cove, Alaska",
+      "lat": 54.364,
+      "lng": -161.453,
+      "summary": "Magnitude 3.7 earthquake detected at 5.0 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ztjdid",
+      "updatedAt": "2026-12-29T19:10:54.043Z",
+      "startedAt": "2026-12-29T09:36:11.684Z",
+      "metrics": {
+        "Magnitude": "M3.7",
+        "Depth": "5.0 km",
+        "Status": "reviewed"
       }
     },
     {
@@ -1072,12 +1169,58 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381831",
-      "updatedAt": "2026-12-29T18:19:36.821Z",
+      "updatedAt": "2026-12-29T19:22:38.291Z",
       "startedAt": "2026-12-29T09:31:03.230Z",
       "metrics": {
         "Magnitude": "M3.1",
         "Depth": "11.3 km",
         "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026ztathf",
+      "title": "M3.3 Earthquake — 129 km WSW of Adak, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "129 km WSW of Adak, Alaska",
+      "lat": 51.471,
+      "lng": -178.391,
+      "summary": "Magnitude 3.3 earthquake detected at 3.7 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ztathf",
+      "updatedAt": "2026-12-29T19:12:18.032Z",
+      "startedAt": "2026-12-29T05:24:41.796Z",
+      "metrics": {
+        "Magnitude": "M3.3",
+        "Depth": "3.7 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zttvne",
+      "title": "M3.2 Earthquake — 7 km NW of Hope, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "7 km NW of Hope, Alaska",
+      "lat": 60.97,
+      "lng": -149.713,
+      "summary": "Magnitude 3.2 earthquake detected at 27.7 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zttvne",
+      "updatedAt": "2026-12-29T18:30:30.639Z",
+      "startedAt": "2026-12-29T14:57:21.076Z",
+      "metrics": {
+        "Magnitude": "M3.2",
+        "Depth": "27.7 km",
+        "Status": "automatic"
       }
     },
     {
@@ -1124,29 +1267,6 @@
         "Magnitude": "M3.4",
         "Depth": "18.2 km",
         "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-aka2026zttvne",
-      "title": "M3.2 Earthquake — 7 km NW of Hope, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "7 km NW of Hope, Alaska",
-      "lat": 60.97,
-      "lng": -149.713,
-      "summary": "Magnitude 3.2 earthquake detected at 27.7 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zttvne",
-      "updatedAt": "2026-12-29T15:06:14.562Z",
-      "startedAt": "2026-12-29T14:57:21.076Z",
-      "metrics": {
-        "Magnitude": "M3.2",
-        "Depth": "27.7 km",
-        "Status": "automatic"
       }
     },
     {
@@ -1332,52 +1452,6 @@
         "Depth": "20.2 km",
         "Status": "reviewed"
       }
-    },
-    {
-      "id": "usgs-eq-hv75091157",
-      "title": "M2.6 Earthquake — 11 km E of Pāhala, Hawaii",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "HI",
-      "stateName": "Hawaii",
-      "location": "11 km E of Pāhala, Hawaii",
-      "lat": 19.199499130249,
-      "lng": -155.373840332031,
-      "summary": "Magnitude 2.6 earthquake detected at 30.2 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75091157",
-      "updatedAt": "2026-12-29T05:12:57.750Z",
-      "startedAt": "2026-12-29T05:09:20.400Z",
-      "metrics": {
-        "Magnitude": "M2.6",
-        "Depth": "30.2 km",
-        "Status": "automatic"
-      }
-    },
-    {
-      "id": "usgs-eq-hv75091072",
-      "title": "M2.5 Earthquake — 7 km SW of Volcano, Hawaii",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "HI",
-      "stateName": "Hawaii",
-      "location": "7 km SW of Volcano, Hawaii",
-      "lat": 19.3999996185303,
-      "lng": -155.294494628906,
-      "summary": "Magnitude 2.5 earthquake detected at 0.6 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75091072",
-      "updatedAt": "2026-12-29T02:44:59.360Z",
-      "startedAt": "2026-12-29T02:41:27.140Z",
-      "metrics": {
-        "Magnitude": "M2.5",
-        "Depth": "0.6 km",
-        "Status": "automatic"
-      }
     }
   ],
   "services": [
@@ -1390,10 +1464,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1072,
+      "latencyMs": 740,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-29T18:24:49.052Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.029Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1426,10 +1500,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1125,
+      "latencyMs": 936,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-29T18:24:49.053Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.029Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1444,10 +1518,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 979,
+      "latencyMs": 802,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.053Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.030Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1462,12 +1536,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1066,
+      "latencyMs": 828,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.054Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.031Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1482,12 +1556,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1295,
+      "latencyMs": 1098,
       "activeIncidentTitle": "Issues with security configuration activations",
       "activeIncidentStartedAt": "2026-12-29T06:50:05.523Z",
       "statusNote": "All Systems Operational — Issues with security configuration activations",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.054Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.032Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1520,31 +1594,27 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1283,
-      "activeIncidentTitle": "Emerging Service Issue - Cloud Manager and API",
+      "latencyMs": 1086,
+      "activeIncidentTitle": "Service Issue - Cloud Manager and API",
       "activeIncidentStartedAt": "2026-12-29T16:29:50.021Z",
-      "statusNote": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
+      "statusNote": "All Systems Operational — Service Issue - Cloud Manager and API",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.055Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.032Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
       "latestWordingDiff": {
-        "id": "diff-svc-note-linode-1798568688693",
+        "id": "diff-svc-note-linode-1798572412955",
         "entityId": "linode",
         "entityName": "Akamai Linode Cloud",
         "field": "statusNote",
-        "previousText": "Minor Service Outage — Emerging Service Issue - Cloud Manager and API",
-        "currentText": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
+        "previousText": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
+        "currentText": "All Systems Operational — Service Issue - Cloud Manager and API",
+        "addedTerms": [],
         "removedTerms": [
-          "minor",
-          "outage"
+          "emerging"
         ],
-        "detectedAt": "2026-12-29T18:24:48.693Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.linode.com/"
       }
     },
@@ -1557,10 +1627,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1256,
+      "latencyMs": 1164,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.056Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.032Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1576,10 +1646,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1283,
+      "latencyMs": 1206,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.056Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.033Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1594,10 +1664,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1209,
+      "latencyMs": 1220,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.057Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.033Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1613,10 +1683,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1348,
+      "latencyMs": 1350,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.057Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.033Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1632,10 +1702,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1380,
+      "latencyMs": 1245,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.057Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.034Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1652,10 +1722,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1356,
+      "latencyMs": 1333,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-29T18:24:49.058Z",
+      "lastCheckedAt": "2026-12-29T19:26:53.034Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1670,10 +1740,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 321,
+      "latencyMs": 279,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-29T18:24:50.442Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.383Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1690,12 +1760,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 500,
+      "latencyMs": 520,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.443Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.384Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1712,10 +1782,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 500,
+      "latencyMs": 299,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.444Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.384Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1731,10 +1801,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 418,
+      "latencyMs": 311,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.444Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.385Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1750,10 +1820,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 486,
+      "latencyMs": 405,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-29T18:24:50.444Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.385Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1769,10 +1839,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 416,
+      "latencyMs": 427,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-29T18:24:50.445Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.385Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1788,10 +1858,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 456,
+      "latencyMs": 477,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.445Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.386Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1807,10 +1877,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 631,
+      "latencyMs": 477,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.445Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.386Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1825,10 +1895,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 385,
+      "latencyMs": 415,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.446Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.387Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1843,10 +1913,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 571,
+      "latencyMs": 515,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.446Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.387Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1862,10 +1932,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 569,
+      "latencyMs": 564,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.447Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.388Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1880,12 +1950,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 603,
+      "latencyMs": 600,
       "activeIncidentTitle": "Treasury Prime Sandbox Unavailable",
       "activeIncidentStartedAt": "2026-12-21T16:58:24.836Z",
       "statusNote": "All Systems Operational — Treasury Prime Sandbox Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-29T18:24:50.447Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.388Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1900,10 +1970,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 299,
+      "latencyMs": 259,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-29T18:24:51.076Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.988Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1918,10 +1988,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 299,
+      "latencyMs": 348,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.077Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.989Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1936,10 +2006,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 318,
+      "latencyMs": 300,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.078Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.989Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1954,10 +2024,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 466,
+      "latencyMs": 407,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-29T18:24:51.078Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.990Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1972,12 +2042,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 492,
+      "latencyMs": 361,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.079Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.991Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1993,10 +2063,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 487,
+      "latencyMs": 430,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.079Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.991Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2012,12 +2082,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 474,
+      "latencyMs": 653,
       "activeIncidentTitle": "Delayed device check-in updates in Device Management",
       "activeIncidentStartedAt": "2026-12-14T22:51:12.683Z",
       "statusNote": "All Systems Operational — Delayed device check-in updates in Device Management",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.079Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.991Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2032,10 +2102,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 573,
+      "latencyMs": 570,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.080Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.992Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2051,10 +2121,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 608,
+      "latencyMs": 604,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.080Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.992Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2069,10 +2139,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 557,
+      "latencyMs": 556,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.080Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.992Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2088,10 +2158,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 549,
+      "latencyMs": 650,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.081Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.993Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2106,10 +2176,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 597,
+      "latencyMs": 638,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.081Z",
+      "lastCheckedAt": "2026-12-29T19:26:54.993Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2125,10 +2195,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 557,
+      "latencyMs": 124,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.689Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.644Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2160,12 +2230,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 265,
+      "latencyMs": 253,
       "activeIncidentTitle": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "activeIncidentStartedAt": "2026-12-23T11:39:39.892Z",
       "statusNote": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.689Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.645Z",
       "reachable": true,
       "severityScore": 76,
       "severityTier": "high",
@@ -2205,33 +2275,43 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 386,
-      "activeIncidentTitle": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
-      "activeIncidentStartedAt": "2026-12-29T06:52:30.333-08:00",
-      "statusNote": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+      "latencyMs": 255,
+      "activeIncidentTitle": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+      "activeIncidentStartedAt": "2026-12-29T11:08:19.713-08:00",
+      "statusNote": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.690Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.645Z",
       "reachable": true,
-      "severityScore": 62,
+      "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2245,12 +2325,12 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 405,
+      "latencyMs": 300,
       "activeIncidentTitle": "Off Net Port Order Activation Delays",
       "activeIncidentStartedAt": "2026-12-28T09:57:32.958-05:00",
       "statusNote": "Partially Degraded Service — Off Net Port Order Activation Delays",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.690Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.646Z",
       "reachable": true,
       "severityScore": 72,
       "severityTier": "high",
@@ -2288,12 +2368,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 361,
+      "latencyMs": 320,
       "activeIncidentTitle": "December 27: API errors and portal sign-in disruption",
       "activeIncidentStartedAt": "2026-12-28T18:25:44Z",
       "statusNote": "All Systems Operational — December 27: API errors and portal sign-in disruption",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.691Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.646Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2326,10 +2406,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 402,
+      "latencyMs": 555,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.691Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.647Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2345,10 +2425,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 422,
+      "latencyMs": 407,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-29T18:24:51.692Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.647Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2364,10 +2444,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 566,
+      "latencyMs": 707,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-29T18:24:51.692Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.648Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2383,10 +2463,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 673,
+      "latencyMs": 993,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-29T18:24:51.692Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.648Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2421,10 +2501,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 487,
+      "latencyMs": 564,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-29T18:24:51.693Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.648Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2439,10 +2519,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 420,
+      "latencyMs": 572,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-29T18:24:51.693Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.649Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2457,10 +2537,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 427,
+      "latencyMs": 637,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-29T18:24:51.694Z",
+      "lastCheckedAt": "2026-12-29T19:26:55.649Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2493,14 +2573,14 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 299,
+      "latencyMs": 349,
       "activeIncidentTitle": "DrChrono Billing Reports Issue",
       "activeIncidentStartedAt": "2026-12-29T04:41:29.968-08:00",
       "statusNote": "Partially Degraded Service — DrChrono Billing Reports Issue",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.366Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.643Z",
       "reachable": true,
-      "severityScore": 59,
+      "severityScore": 64,
       "severityTier": "high",
       "latestWordingDiff": {
         "id": "diff-svc-note-drchrono-1798550762770",
@@ -2536,10 +2616,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 262,
+      "latencyMs": 213,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-29T18:24:52.367Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.644Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2554,12 +2634,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 343,
+      "latencyMs": 354,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.368Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.644Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2574,10 +2654,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 381,
+      "latencyMs": 380,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.368Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.645Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2593,10 +2673,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 450,
+      "latencyMs": 519,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.369Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.645Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2612,10 +2692,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 413,
+      "latencyMs": 390,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.369Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.646Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2632,10 +2712,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 462,
+      "latencyMs": 722,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.369Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.646Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2651,10 +2731,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 440,
+      "latencyMs": 548,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.370Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.646Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2693,10 +2773,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 458,
+      "latencyMs": 544,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.370Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.647Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2712,10 +2792,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 486,
+      "latencyMs": 519,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-29T18:24:52.370Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.647Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2754,10 +2834,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 499,
+      "latencyMs": 577,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.371Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.647Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2774,10 +2854,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 589,
+      "latencyMs": 729,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-29T18:24:52.371Z",
+      "lastCheckedAt": "2026-12-29T19:26:56.648Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2792,10 +2872,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 317,
+      "latencyMs": 210,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.961Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.377Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2812,10 +2892,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 94,
+      "latencyMs": 101,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-29T18:24:52.962Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.378Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2830,10 +2910,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 80,
+      "latencyMs": 49,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-29T18:24:52.963Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.378Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2848,12 +2928,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 120,
+      "latencyMs": 117,
       "activeIncidentTitle": "Some users seeing outdated information in Slack",
       "activeIncidentStartedAt": "2026-12-29T07:40:12-08:00",
       "statusNote": "Some users seeing outdated information in Slack",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.963Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.379Z",
       "reachable": true,
       "severityScore": 54,
       "severityTier": "elevated",
@@ -2890,10 +2970,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 450,
+      "latencyMs": 220,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.964Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.379Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2909,10 +2989,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 370,
+      "latencyMs": 301,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.964Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.380Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2928,10 +3008,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 386,
+      "latencyMs": 308,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.964Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.380Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2946,10 +3026,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 725,
+      "latencyMs": 738,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-29T18:24:52.965Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.380Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2965,10 +3045,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 451,
+      "latencyMs": 408,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.965Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.381Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2984,10 +3064,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 547,
+      "latencyMs": 531,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.965Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.381Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3003,10 +3083,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 488,
+      "latencyMs": 562,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-29T18:24:52.966Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.381Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3021,10 +3101,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 578,
+      "latencyMs": 606,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-29T18:24:52.966Z",
+      "lastCheckedAt": "2026-12-29T19:26:57.382Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3040,10 +3120,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 373,
+      "latencyMs": 192,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-29T18:24:53.690Z",
+      "lastCheckedAt": "2026-12-29T19:26:58.118Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3059,10 +3139,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 265,
+      "latencyMs": 336,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-29T18:24:53.691Z",
+      "lastCheckedAt": "2026-12-29T19:26:58.119Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3079,10 +3159,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 387,
+      "latencyMs": 226,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-29T18:24:53.691Z",
+      "lastCheckedAt": "2026-12-29T19:26:58.119Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3098,10 +3178,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 587,
+      "latencyMs": 383,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-29T18:24:53.692Z",
+      "lastCheckedAt": "2026-12-29T19:26:58.120Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3117,10 +3197,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 380,
+      "latencyMs": 389,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-29T18:24:53.692Z",
+      "lastCheckedAt": "2026-12-29T19:26:58.121Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3194,10 +3274,72 @@
   ],
   "newsroomIncidents": [
     {
+      "id": "auto-twilio-9mcs9dqmbbg4",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-29T11:08:19.713-08:00",
+      "acknowledgedAt": "2026-12-29T11:08:19.713-08:00",
+      "resolvedAt": null,
+      "blastRadius": "SMS, Latin America",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/kb3w1nb7xqgs",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-29T19:26:52.955Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1798572412955",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+        "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
+          "post",
+          "dial",
+          "delay",
+          "phone",
+          "numbers",
+          "brazil"
+        ],
+        "detectedAt": "2026-12-29T19:26:52.955Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
+    {
       "id": "auto-linode-qj2ql2rznjsk",
       "serviceId": "linode",
       "entityName": "Akamai Linode Cloud",
-      "title": "Emerging Service Issue - Cloud Manager and API",
+      "title": "Service Issue - Cloud Manager and API",
       "category": "cloud",
       "verificationStatus": "resolved",
       "origin": "status-feed",
@@ -3221,25 +3363,21 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-linode-1798568688693",
+        "id": "diff-svc-note-linode-1798572412955",
         "entityId": "linode",
         "entityName": "Akamai Linode Cloud",
         "field": "statusNote",
-        "previousText": "Minor Service Outage — Emerging Service Issue - Cloud Manager and API",
-        "currentText": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
+        "previousText": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
+        "currentText": "All Systems Operational — Service Issue - Cloud Manager and API",
+        "addedTerms": [],
         "removedTerms": [
-          "minor",
-          "outage"
+          "emerging"
         ],
-        "detectedAt": "2026-12-29T18:24:48.693Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.linode.com/"
       }
     },
@@ -3271,7 +3409,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3325,27 +3463,37 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 77,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3377,8 +3525,8 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
-      "severityScore": 71,
+      "updatedAt": "2026-12-29T19:26:52.955Z",
+      "severityScore": 75,
       "severityTier": "high",
       "latestWordingDiff": {
         "id": "diff-svc-note-drchrono-1798550762770",
@@ -3488,23 +3636,33 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3536,7 +3694,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3643,7 +3801,7 @@
         }
       ],
       "updatedAt": "2026-12-28T19:25:42.013Z",
-      "severityScore": 81,
+      "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
         "id": "diff-svc-note-bandwidth-1798485942013",
@@ -3693,7 +3851,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3900,7 +4058,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4068,23 +4226,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4236,23 +4404,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4288,23 +4466,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4707,23 +4895,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4759,23 +4957,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4811,23 +5019,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4860,7 +5078,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -4979,23 +5197,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5031,23 +5259,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5083,23 +5321,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5185,23 +5433,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5403,23 +5661,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5543,27 +5811,37 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5714,23 +5992,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5847,7 +6135,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -5884,23 +6172,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5936,23 +6234,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5985,7 +6293,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6516,7 +6824,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -6549,7 +6857,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -6743,23 +7051,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6828,23 +7146,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6880,23 +7208,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6996,23 +7334,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7045,7 +7393,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -7277,23 +7625,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7393,7 +7751,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -7494,23 +7852,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7700,23 +8068,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7873,23 +8251,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7976,23 +8364,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8028,23 +8426,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8134,23 +8542,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8183,7 +8601,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8568,23 +8986,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8620,23 +9048,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8668,7 +9106,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -8705,23 +9143,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8803,23 +9251,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8995,23 +9453,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9157,7 +9625,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9227,23 +9695,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9674,23 +10152,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9726,23 +10214,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9778,23 +10276,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10471,23 +10979,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10523,23 +11041,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10658,23 +11186,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10769,7 +11307,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 51,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -10806,23 +11344,33 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10854,7 +11402,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -10905,27 +11453,37 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798557201804",
+        "id": "diff-svc-note-twilio-1798572412955",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-        "currentText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
         "addedTerms": [
+          "sms",
+          "delivery",
+          "delays",
+          "subset",
+          "alphanumeric",
+          "sender",
+          "long",
+          "codes"
+        ],
+        "removedTerms": [
+          "voice",
+          "call",
           "post",
           "dial",
           "delay",
+          "phone",
+          "numbers",
           "brazil"
         ],
-        "removedTerms": [
-          "failures",
-          "bulgaria"
-        ],
-        "detectedAt": "2026-12-29T15:13:21.804Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10985,7 +11543,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -11031,7 +11589,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -11059,7 +11617,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11202,7 +11760,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -11253,7 +11811,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -11336,25 +11894,21 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 44,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-linode-1798568688693",
+        "id": "diff-svc-note-linode-1798572412955",
         "entityId": "linode",
         "entityName": "Akamai Linode Cloud",
         "field": "statusNote",
-        "previousText": "Minor Service Outage — Emerging Service Issue - Cloud Manager and API",
-        "currentText": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
+        "previousText": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
+        "currentText": "All Systems Operational — Service Issue - Cloud Manager and API",
+        "addedTerms": [],
         "removedTerms": [
-          "minor",
-          "outage"
+          "emerging"
         ],
-        "detectedAt": "2026-12-29T18:24:48.693Z",
+        "detectedAt": "2026-12-29T19:26:52.955Z",
         "sourceUrl": "https://status.linode.com/"
       }
     },
@@ -11381,7 +11935,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11409,7 +11963,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11437,7 +11991,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11465,7 +12019,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11493,7 +12047,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11526,7 +12080,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 53,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -11577,7 +12131,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -11623,7 +12177,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11658,7 +12212,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11686,7 +12240,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11714,7 +12268,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11742,7 +12296,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11770,7 +12324,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11798,7 +12352,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11832,7 +12386,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-29T18:24:48.693Z",
+      "updatedAt": "2026-12-29T19:26:52.955Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -11864,6 +12418,94 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-linode-1798572412955",
+      "entityId": "linode",
+      "entityName": "Akamai Linode Cloud",
+      "field": "statusNote",
+      "previousText": "All Systems Operational — Emerging Service Issue - Cloud Manager and API",
+      "currentText": "All Systems Operational — Service Issue - Cloud Manager and API",
+      "addedTerms": [],
+      "removedTerms": [
+        "emerging"
+      ],
+      "detectedAt": "2026-12-29T19:26:52.955Z",
+      "sourceUrl": "https://status.linode.com/"
+    },
+    {
+      "id": "diff-svc-title-linode-1798572412955",
+      "entityId": "linode",
+      "entityName": "Akamai Linode Cloud",
+      "field": "incidentTitle",
+      "previousText": "Emerging Service Issue - Cloud Manager and API",
+      "currentText": "Service Issue - Cloud Manager and API",
+      "addedTerms": [],
+      "removedTerms": [
+        "emerging"
+      ],
+      "detectedAt": "2026-12-29T19:26:52.955Z",
+      "sourceUrl": "https://status.linode.com/"
+    },
+    {
+      "id": "diff-svc-note-twilio-1798572412955",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+      "currentText": "Partially Degraded Service — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+      "addedTerms": [
+        "sms",
+        "delivery",
+        "delays",
+        "subset",
+        "alphanumeric",
+        "sender",
+        "long",
+        "codes"
+      ],
+      "removedTerms": [
+        "voice",
+        "call",
+        "post",
+        "dial",
+        "delay",
+        "phone",
+        "numbers",
+        "brazil"
+      ],
+      "detectedAt": "2026-12-29T19:26:52.955Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1798572412955",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+      "currentText": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+      "addedTerms": [
+        "sms",
+        "delivery",
+        "delays",
+        "subset",
+        "alphanumeric",
+        "sender",
+        "long",
+        "codes"
+      ],
+      "removedTerms": [
+        "voice",
+        "call",
+        "post",
+        "dial",
+        "delay",
+        "phone",
+        "numbers",
+        "brazil"
+      ],
+      "detectedAt": "2026-12-29T19:26:52.955Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
     {
       "id": "diff-svc-note-linode-1798568688693",
       "entityId": "linode",
@@ -13124,100 +13766,6 @@
       ],
       "detectedAt": "2026-12-28T08:13:01.485Z",
       "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-title-twilio-1798445581485",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "incidentTitle",
-      "previousText": "SMS Delivery Delays from Twilio to Maxis Malaysia",
-      "currentText": "Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers",
-      "addedTerms": [
-        "voice",
-        "call",
-        "failures",
-        "network",
-        "subscribers",
-        "subset",
-        "spain",
-        "phone"
-      ],
-      "removedTerms": [
-        "sms",
-        "delivery",
-        "delays",
-        "maxis",
-        "malaysia"
-      ],
-      "detectedAt": "2026-12-28T08:13:01.485Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-twilio-1798440205523",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-      "currentText": "Partially Degraded Service — SMS Delivery Delays from Twilio to Maxis Malaysia",
-      "addedTerms": [
-        "sms",
-        "delivery",
-        "delays",
-        "maxis",
-        "malaysia"
-      ],
-      "removedTerms": [
-        "voice",
-        "call",
-        "failures",
-        "phone",
-        "numbers",
-        "bulgaria"
-      ],
-      "detectedAt": "2026-12-28T06:43:25.523Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-title-twilio-1798440205523",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "incidentTitle",
-      "previousText": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-      "currentText": "SMS Delivery Delays from Twilio to Maxis Malaysia",
-      "addedTerms": [
-        "sms",
-        "delivery",
-        "delays",
-        "maxis",
-        "malaysia"
-      ],
-      "removedTerms": [
-        "voice",
-        "call",
-        "failures",
-        "phone",
-        "numbers",
-        "bulgaria"
-      ],
-      "detectedAt": "2026-12-28T06:43:25.523Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-coinbase-1798436626757",
-      "entityId": "coinbase",
-      "entityName": "Coinbase Exchange & Custody",
-      "field": "statusNote",
-      "previousText": "All Systems Operational — Disabled Sends/Receives - SEIEVM Network",
-      "currentText": "All Systems Operational",
-      "addedTerms": [],
-      "removedTerms": [
-        "disabled",
-        "sends/receives",
-        "seievm",
-        "network"
-      ],
-      "detectedAt": "2026-12-28T05:43:46.757Z",
-      "sourceUrl": "https://status.coinbase.com/"
     }
   ],
   "secFilings": [
@@ -13627,11 +14175,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 54009,
-      "capacityMw": 88881,
+      "demandMw": 53201,
+      "capacityMw": 88598,
       "forecastMw": null,
-      "reserveMarginPct": 39.2,
-      "observedAt": "2026-12-29 12:20:00-0600"
+      "reserveMarginPct": 40,
+      "observedAt": "2026-12-29 13:20:00-0600"
     },
     {
       "id": "caiso",
@@ -13647,11 +14195,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 24264,
+      "demandMw": 24672,
       "capacityMw": null,
-      "forecastMw": 23662,
+      "forecastMw": 24165,
       "reserveMarginPct": null,
-      "observedAt": "Today 10:10 PT"
+      "observedAt": "Today 11:10 PT"
     },
     {
       "id": "nyiso",
@@ -13666,11 +14214,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 17355,
+      "demandMw": 17775,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/29/2026 13:10:00 ET"
+      "observedAt": "12/29/2026 14:10:00 ET"
     },
     {
       "id": "spp",
@@ -13694,12 +14242,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 35253,
+      "demandMw": 34681,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 11,417 MW · Gas 11,910 MW · Coal 7,233 MW · Nuclear 2,019 MW",
-      "observedAt": "2026-12-29T18:20:00Z"
+      "fuelSummary": "Wind 13,974 MW · Gas 10,001 MW · Coal 6,784 MW · Nuclear 2,034 MW",
+      "observedAt": "2026-12-29T19:25:00Z"
     },
     {
       "id": "pjm",
@@ -13837,9 +14385,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 6740,
-      "gageHeightFt": 7.62,
-      "observedAt": "2026-12-29T18:00:00+00:00",
+      "dischargeCfs": 7410,
+      "gageHeightFt": 7.83,
+      "observedAt": "2026-12-29T19:00:00+00:00",
       "reachable": true
     },
     {
@@ -13851,9 +14399,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 22400,
-      "gageHeightFt": 106.14,
-      "observedAt": "2026-12-29T17:15:00+00:00",
+      "dischargeCfs": 22000,
+      "gageHeightFt": 106.36,
+      "observedAt": "2026-12-29T18:15:00+00:00",
       "reachable": true
     },
     {
@@ -13865,9 +14413,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01646500/",
       "lat": 38.949,
       "lng": -77.127,
-      "dischargeCfs": 58800,
-      "gageHeightFt": 7.39,
-      "observedAt": "2026-12-29T17:50:00+00:00",
+      "dischargeCfs": 59800,
+      "gageHeightFt": 7.44,
+      "observedAt": "2026-12-29T18:50:00+00:00",
       "reachable": true
     },
     {
@@ -13879,9 +14427,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/08074500/",
       "lat": 29.775,
       "lng": -95.397,
-      "dischargeCfs": 62,
-      "gageHeightFt": 8,
-      "observedAt": "2026-12-29T17:45:00+00:00",
+      "dischargeCfs": 65,
+      "gageHeightFt": 8.03,
+      "observedAt": "2026-12-29T18:45:00+00:00",
       "reachable": true
     },
     {
@@ -13893,9 +14441,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 108000,
-      "gageHeightFt": 76.76,
-      "observedAt": "2026-12-29T18:15:00+00:00",
+      "dischargeCfs": 110000,
+      "gageHeightFt": 76.61,
+      "observedAt": "2026-12-29T19:15:00+00:00",
       "reachable": true
     },
     {
@@ -13908,8 +14456,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 158000,
-      "gageHeightFt": 5.98,
-      "observedAt": "2026-12-29T18:00:00+00:00",
+      "gageHeightFt": 5.99,
+      "observedAt": "2026-12-29T19:00:00+00:00",
       "reachable": true
     },
     {
@@ -13921,9 +14469,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 58300,
-      "gageHeightFt": 20.31,
-      "observedAt": "2026-12-29T17:15:00+00:00",
+      "dischargeCfs": 61500,
+      "gageHeightFt": 20.52,
+      "observedAt": "2026-12-29T18:15:00+00:00",
       "reachable": true
     },
     {
@@ -13936,8 +14484,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.66,
-      "observedAt": "2026-12-29T18:15:00+00:00",
+      "gageHeightFt": 14.76,
+      "observedAt": "2026-12-29T19:15:00+00:00",
       "reachable": true
     }
   ],
@@ -13954,7 +14502,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "DFW",
@@ -13968,7 +14516,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "DEN",
@@ -13982,7 +14530,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "ORD",
@@ -13996,7 +14544,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "LAX",
@@ -14010,7 +14558,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "JFK",
@@ -14024,7 +14572,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "EWR",
@@ -14038,7 +14586,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "LGA",
@@ -14052,7 +14600,7 @@
       "avgDelayMinutes": 16,
       "reason": "TM Initiatives:SWAP:WX",
       "runwayNotes": "Arrival/departure delays reported · TM Initiatives:SWAP:WX",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "SFO",
@@ -14066,7 +14614,7 @@
       "avgDelayMinutes": 199,
       "reason": "Wind",
       "runwayNotes": "FAA Ground Delay Program (199 min avg) · Wind",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "SEA",
@@ -14080,7 +14628,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "MIA",
@@ -14094,7 +14642,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "PHX",
@@ -14108,7 +14656,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "BOS",
@@ -14118,11 +14666,11 @@
       "sourceUrl": "https://nasstatus.faa.gov/",
       "lat": 42.3656,
       "lng": -71.0096,
-      "status": "open",
-      "avgDelayMinutes": 0,
-      "reason": "Normal NAS operations",
-      "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "status": "ground-delay",
+      "avgDelayMinutes": 41,
+      "reason": "Other",
+      "runwayNotes": "FAA Ground Delay Program (41 min avg) · Other",
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "DCA",
@@ -14136,7 +14684,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "IAH",
@@ -14150,7 +14698,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "LAS",
@@ -14164,7 +14712,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "MSP",
@@ -14178,7 +14726,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     },
     {
       "code": "DTW",
@@ -14192,10 +14740,136 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-29T18:24:48.807Z"
+      "updatedAt": "2026-12-29T19:26:52.994Z"
     }
   ],
   "easBroadcasts": [
+    {
+      "id": "eas-nws-nws-63ad0ed6122069cd5de843580012",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "originator": "NWS Riverton WY",
+      "severity": "high",
+      "stateCode": "WY",
+      "areaDesc": "Yellowstone National Park",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T12:23:00-07:00",
+      "expiresAt": "2026-12-30T07:00:00-07:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-63ad0ed6122069cd5de843580032",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "originator": "NWS Riverton WY",
+      "severity": "high",
+      "stateCode": "WY",
+      "areaDesc": "Jackson Hole",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T12:23:00-07:00",
+      "expiresAt": "2026-12-30T07:00:00-07:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-63ad0ed6122069cd5de843580022",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "originator": "NWS Riverton WY",
+      "severity": "high",
+      "stateCode": "WY",
+      "areaDesc": "Teton and Gros Ventre Mountains,  Salt River and Wyoming Ranges",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T12:23:00-07:00",
+      "expiresAt": "2026-12-30T07:00:00-07:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-63ad0ed6122069cd5de843580042",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 29 at 12:23PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+      "originator": "NWS Riverton WY",
+      "severity": "high",
+      "stateCode": "WY",
+      "areaDesc": "Wind River Mountains West",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T12:23:00-07:00",
+      "expiresAt": "2026-12-30T07:00:00-07:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-aa6a40ccc4c78a89476923800031",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Watch issued December 29 at 11:20AM PST until January 2 at 4:00PM PST by NWS Las Vegas NV",
+      "originator": "NWS Las Vegas NV",
+      "severity": "high",
+      "stateCode": "NV",
+      "areaDesc": "Sheep Range,  Spring Mountains-Red Rock Canyon",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T11:20:00-08:00",
+      "expiresAt": "2026-12-30T04:15:00-08:00",
+      "instruction": "Monitor the latest forecasts for updates on this situation.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-7009a7cd72fa24b927614b590012",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 29 at 11:06AM PST until January 1 at 4:00PM PST by NWS Reno NV",
+      "originator": "NWS Reno NV",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Surprise Valley California,  Northern Washoe County",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T11:06:00-08:00",
+      "expiresAt": "2026-12-30T16:00:00-08:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-7009a7cd72fa24b927614b590022",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Warning issued December 29 at 11:06AM PST until January 1 at 4:00PM PST by NWS Reno NV",
+      "originator": "NWS Reno NV",
+      "severity": "high",
+      "stateCode": "NV",
+      "areaDesc": "Greater Reno-Carson City-Minden Area",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T11:06:00-08:00",
+      "expiresAt": "2026-12-30T16:00:00-08:00",
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-04f9bc92b702caa6e1de99060011",
+      "eventCode": "FFW",
+      "headline": "Flood Watch issued December 29 at 10:24AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "originator": "NWS San Diego CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Apple and Lucerne Valleys",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T10:24:00-08:00",
+      "expiresAt": "2026-12-29T18:30:00-08:00",
+      "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-04f9bc92b702caa6e1de99060021",
+      "eventCode": "FFW",
+      "headline": "Flood Watch issued December 29 at 10:24AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "originator": "NWS San Diego CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "San Diego County Coastal Areas,  San Diego County Inland Valleys",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-29T10:24:00-08:00",
+      "expiresAt": "2026-12-29T18:30:00-08:00",
+      "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+      "sourceUrl": "http://www.weather.gov"
+    },
     {
       "id": "eas-nws-nws-640e9c02015c25708739cab30011",
       "eventCode": "FFW",
@@ -14239,20 +14913,6 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-d55caaeb1de7c9b73def33f70021",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 10:57AM EST by NWS Tallahassee FL",
-      "originator": "NWS Tallahassee FL",
-      "severity": "high",
-      "stateCode": "FL",
-      "areaDesc": "Lafayette, FL,  Suwannee, FL",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T10:57:00-05:00",
-      "expiresAt": "2026-12-29T23:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
       "id": "eas-nws-nws-d55caaeb1de7c9b73def33f70011",
       "eventCode": "FFW",
       "headline": "Flood Warning issued December 29 at 10:57AM EST by NWS Tallahassee FL",
@@ -14267,134 +14927,22 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-51ba68705c0064c86cc51a650012",
-      "eventCode": "SVR",
-      "headline": "Freeze Warning issued December 29 at 10:46AM EST until December 30 at 9:00AM EST by NWS Jacksonville FL",
-      "originator": "NWS Jacksonville FL",
-      "severity": "high",
-      "stateCode": "FL",
-      "areaDesc": "Suwannee,  Baker",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T10:46:00-05:00",
-      "expiresAt": "2026-12-30T09:00:00-05:00",
-      "instruction": "Take steps now to protect tender plants from the cold.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-5bce65ad6a2d95ebee602b7b0011",
+      "id": "eas-nws-nws-d55caaeb1de7c9b73def33f70021",
       "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 10:43AM EST until January 2 at 12:00AM EST by NWS Tallahassee FL",
+      "headline": "Flood Warning issued December 29 at 10:57AM EST by NWS Tallahassee FL",
       "originator": "NWS Tallahassee FL",
       "severity": "high",
       "stateCode": "FL",
-      "areaDesc": "Lafayette, FL,  Madison, FL",
+      "areaDesc": "Lafayette, FL,  Suwannee, FL",
       "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T10:43:00-05:00",
+      "issuedAt": "2026-12-29T10:57:00-05:00",
       "expiresAt": "2026-12-29T23:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov.\n\nThe next stat",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-a7ce605df4b3f65956f503170031",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 9:29AM EST by NWS Wilmington NC",
-      "originator": "NWS Wilmington NC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "Robeson, NC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T09:29:00-05:00",
-      "expiresAt": "2026-12-30T01:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued late tonight at 1",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-a7ce605df4b3f65956f503170021",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 9:29AM EST by NWS Wilmington NC",
-      "originator": "NWS Wilmington NC",
-      "severity": "high",
-      "stateCode": "SC",
-      "areaDesc": "Florence, SC,  Marion, SC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T09:29:00-05:00",
-      "expiresAt": "2026-12-30T01:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued late tonight at 1",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-a7ce605df4b3f65956f503170011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 9:29AM EST until January 3 at 4:00PM EST by NWS Wilmington NC",
-      "originator": "NWS Wilmington NC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "Pender, NC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T09:29:00-05:00",
-      "expiresAt": "2026-12-30T01:00:00-05:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued late tonight at 1",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-601e66f5b19d72446e32445e0011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 9:29AM EST until January 1 at 4:00AM EST by NWS Wilmington NC",
-      "originator": "NWS Wilmington NC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "Bladen, NC,  Cumberland, NC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T09:29:00-05:00",
-      "expiresAt": "2026-12-30T01:00:00-05:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-3104a6e54a363a86854a43350011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 9:27AM EST by NWS Newport/Morehead City NC",
-      "originator": "NWS Newport/Morehead City NC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "Craven, NC,  Lenoir, NC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T09:27:00-05:00",
-      "expiresAt": "2026-12-29T21:30:00-05:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-9731daed3cfdb56882a5a09b0011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 9:25AM EST by NWS Newport/Morehead City NC",
-      "originator": "NWS Newport/Morehead City NC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "Jones, NC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T09:25:00-05:00",
-      "expiresAt": "2026-12-29T21:30:00-05:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-f1018768f0044246ba7b698d0041",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued December 29 at 9:22AM EST by NWS Newport/Morehead City NC",
-      "originator": "NWS Newport/Morehead City NC",
-      "severity": "high",
-      "stateCode": "NC",
-      "areaDesc": "Jones, NC,  Lenoir, NC",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-29T09:22:00-05:00",
-      "expiresAt": "2026-12-29T21:30:00-05:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information",
       "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-29 18:23:00 UTC",
+    "observedAt": "2026-12-29 19:26:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
