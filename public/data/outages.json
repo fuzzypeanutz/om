@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T06:22:21.976Z",
+  "timestamp": "2026-12-31T07:43:15.567Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-31T06:22:22.027Z",
-      "startedAt": "2026-12-31T06:22:22.027Z",
+      "updatedAt": "2026-12-31T07:43:15.621Z",
+      "startedAt": "2026-12-31T07:43:15.621Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-31T06:22:22.027Z",
-      "startedAt": "2026-12-31T06:22:22.027Z",
+      "updatedAt": "2026-12-31T07:43:15.621Z",
+      "startedAt": "2026-12-31T07:43:15.621Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -66,27 +66,75 @@
       }
     },
     {
-      "id": "faa-sfo-ground-delay",
-      "title": "SFO FAA Ground Delay Program",
-      "category": "airports",
+      "id": "nws-f09882671b31fb8f254ee5400011",
+      "title": "Flash Flood Warning — CA",
+      "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "CA",
       "stateName": "California",
-      "location": "San Francisco Intl (SFO)",
-      "lat": 37.6213,
-      "lng": -122.379,
-      "summary": "Wind · Avg delay 100 min.",
-      "details": "Verified live FAA National Airspace System (NAS) advisory for San Francisco Intl (SFO): FAA Ground Delay Program (100 min avg) · Wind.",
-      "source": "FAA NAS Status",
-      "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2026-12-31T06:22:22.027Z",
-      "startedAt": "2026-12-31T06:22:22.027Z",
-      "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
+      "location": "Ventura, CA",
+      "lat": 34.40846153846154,
+      "lng": -119.17846153846153,
+      "summary": "Flash Flood Warning issued December 30 at 11:35PM PST until December 31 at 5:30AM PST by NWS Los Angeles/Oxnard CA",
+      "details": "FFWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Flash Flood Warning for...\nCentral Ventura County in southwestern California...\n\n* Until 530 AM PST.\n\n* At 1135 PM PST, Doppler radar and automated rain gauges indicated\nshowers and thunderstorms producing heavy rain across the warned\narea. The expected rainfall rate is 1 inch in 1 hour. Flash\nflooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by showers and thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks",
+      "source": "NWS Los Angeles/Oxnard CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-30T23:35:00-08:00",
+      "startedAt": "2026-12-30T23:35:00-08:00",
+      "advisoryAction": "Flooding is occurring or is imminent. It is important to know where\nyou are relative to streams, rivers, or creeks which can become\nkillers in heavy rains. Campers and hikers should avoid streams or\ncreeks.",
       "metrics": {
-        "Airport": "SFO",
-        "Status": "GROUND DELAY",
-        "Avg Delay": "100 min"
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-35d539e77aa918080d197c1a0011",
+      "title": "Winter Storm Watch — CO",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CO",
+      "stateName": "Colorado",
+      "location": "Eastern San Juan Mountains Above 10000 Ft",
+      "lat": 39.059811,
+      "lng": -105.311104,
+      "summary": "Winter Storm Watch issued December 30 at 11:35PM MST until January 3 at 8:00AM MST by NWS Pueblo CO",
+      "details": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and\n16 inches possible. Winds could gust as high as 60 mph.\n\n* WHERE...Eastern San Juan Mountains Above 10000 Feet.\n\n* WHEN...From late Friday night through Sunday morning.\n\n* IMPACTS...Travel could be very difficult to impossible. Widespread\nblowing snow could significantly reduce visibility.",
+      "source": "NWS Pueblo CO",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-30T23:35:00-07:00",
+      "startedAt": "2027-01-02T05:00:00-07:00",
+      "advisoryAction": "Monitor the latest forecasts for updates on this situation.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-5afd507cfb78a63bc7b264cd0011",
+      "title": "Flood Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Santa Barbara, CA,  Ventura, CA",
+      "lat": 34.51375,
+      "lng": -119.48750000000001,
+      "summary": "Flood Warning issued December 30 at 10:33PM PST until December 31 at 12:30AM PST by NWS Los Angeles/Oxnard CA",
+      "details": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Far western Santa Barbara County in southwestern\nCalifornia...\nNorthwestern Ventura County in southwestern California...\n\n* WHEN...Until 1230 AM PST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 1032 PM PST, Doppler radar and automated rain gauges indicated\nheavy rain. Flooding is ongoing or expected to begin sh",
+      "source": "NWS Los Angeles/Oxnard CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-30T22:33:00-08:00",
+      "startedAt": "2026-12-30T22:33:00-08:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
       }
     },
     {
@@ -732,6 +780,29 @@
       }
     },
     {
+      "id": "usgs-eq-aka2026zwvbpq",
+      "title": "M3.9 Earthquake — 37 km NNW of Valdez, Alaska",
+      "category": "seismic",
+      "severity": "elevated",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "37 km NNW of Valdez, Alaska",
+      "lat": 61.453,
+      "lng": -146.57,
+      "summary": "Magnitude 3.9 earthquake detected at 19.9 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwvbpq",
+      "updatedAt": "2026-12-31T06:57:42.915Z",
+      "startedAt": "2026-12-31T06:32:58.593Z",
+      "metrics": {
+        "Magnitude": "M3.9",
+        "Depth": "19.9 km",
+        "Status": "reviewed"
+      }
+    },
+    {
       "id": "usgs-eq-aka2026zwjsxw",
       "title": "M3.5 Earthquake — 55 km ESE of King Salmon, Alaska",
       "category": "seismic",
@@ -740,18 +811,202 @@
       "stateCode": "AK",
       "stateName": "Alaska",
       "location": "55 km ESE of King Salmon, Alaska",
-      "lat": 58.437,
-      "lng": -155.832,
-      "summary": "Magnitude 3.5 earthquake detected at 162.1 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "lat": 58.444,
+      "lng": -155.84,
+      "summary": "Magnitude 3.5 earthquake detected at 159.8 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwjsxw",
-      "updatedAt": "2026-12-31T01:51:58.040Z",
-      "startedAt": "2026-12-31T00:53:09.521Z",
+      "updatedAt": "2026-12-31T06:52:32.730Z",
+      "startedAt": "2026-12-31T00:53:09.615Z",
       "metrics": {
         "Magnitude": "M3.5",
-        "Depth": "162.1 km",
+        "Depth": "159.8 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-ci41382367",
+      "title": "M3.2 Earthquake — 10 km WSW of Manhattan Beach, CA",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "10 km WSW of Manhattan Beach, CA",
+      "lat": 33.84033,
+      "lng": -118.50517,
+      "summary": "Magnitude 3.2 earthquake detected at 10.3 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382367",
+      "updatedAt": "2026-12-31T07:33:52.986Z",
+      "startedAt": "2026-12-31T04:30:37.050Z",
+      "metrics": {
+        "Magnitude": "M3.2",
+        "Depth": "10.3 km",
         "Status": "automatic"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zwtnop",
+      "title": "M2.9 Earthquake — 74 km SSW of Adak, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "74 km SSW of Adak, Alaska",
+      "lat": 51.247,
+      "lng": -177.024,
+      "summary": "Magnitude 2.9 earthquake detected at 27.8 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwtnop",
+      "updatedAt": "2026-12-31T07:29:58.485Z",
+      "startedAt": "2026-12-31T05:46:47.340Z",
+      "metrics": {
+        "Magnitude": "M2.9",
+        "Depth": "27.8 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zwtjxe",
+      "title": "M2.5 Earthquake — 37 km NNW of Paxson, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "37 km NNW of Paxson, Alaska",
+      "lat": 63.406,
+      "lng": -145.848,
+      "summary": "Magnitude 2.5 earthquake detected at 1.7 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwtjxe",
+      "updatedAt": "2026-12-31T07:28:53.665Z",
+      "startedAt": "2026-12-31T05:42:33.887Z",
+      "metrics": {
+        "Magnitude": "M2.5",
+        "Depth": "1.7 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zwsxek",
+      "title": "M2.6 Earthquake — 73 km ENE of Port Alsworth, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "73 km ENE of Port Alsworth, Alaska",
+      "lat": 60.341,
+      "lng": -153.013,
+      "summary": "Magnitude 2.6 earthquake detected at 149.7 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwsxek",
+      "updatedAt": "2026-12-31T07:27:15.492Z",
+      "startedAt": "2026-12-31T05:27:52.978Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "149.7 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zwrhra",
+      "title": "M2.6 Earthquake — 55 km ENE of Pedro Bay, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "55 km ENE of Pedro Bay, Alaska",
+      "lat": 60.01,
+      "lng": -153.227,
+      "summary": "Magnitude 2.6 earthquake detected at 140.2 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwrhra",
+      "updatedAt": "2026-12-31T07:19:49.106Z",
+      "startedAt": "2026-12-31T04:39:56.735Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "140.2 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zwqgfh",
+      "title": "M2.6 Earthquake — 26 km SSW of Nanwalek, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "26 km SSW of Nanwalek, Alaska",
+      "lat": 59.126,
+      "lng": -152.025,
+      "summary": "Magnitude 2.6 earthquake detected at 58.8 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwqgfh",
+      "updatedAt": "2026-12-31T07:15:31.440Z",
+      "startedAt": "2026-12-31T04:08:22.806Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "58.8 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zwnzhu",
+      "title": "M2.6 Earthquake — 38 km SSE of Funny River, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "38 km SSE of Funny River, Alaska",
+      "lat": 60.197,
+      "lng": -150.443,
+      "summary": "Magnitude 2.6 earthquake detected at 55.4 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwnzhu",
+      "updatedAt": "2026-12-31T07:09:06.435Z",
+      "startedAt": "2026-12-31T03:00:25.413Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "55.4 km",
+        "Status": "reviewed"
+      }
+    },
+    {
+      "id": "usgs-eq-aka2026zwitar",
+      "title": "M2.7 Earthquake — 93 km SSE of Akutan, Alaska",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "AK",
+      "stateName": "Alaska",
+      "location": "93 km SSE of Akutan, Alaska",
+      "lat": 53.372,
+      "lng": -165.187,
+      "summary": "Magnitude 2.7 earthquake detected at 11.9 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwitar",
+      "updatedAt": "2026-12-31T06:46:32.110Z",
+      "startedAt": "2026-12-31T00:23:15.864Z",
+      "metrics": {
+        "Magnitude": "M2.7",
+        "Depth": "11.9 km",
+        "Status": "reviewed"
       }
     },
     {
@@ -775,75 +1030,6 @@
         "Magnitude": "M2.8",
         "Depth": "27.2 km",
         "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-ci41382367",
-      "title": "M3.2 Earthquake — 10 km WSW of Manhattan Beach, CA",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "10 km WSW of Manhattan Beach, CA",
-      "lat": 33.84033,
-      "lng": -118.50517,
-      "summary": "Magnitude 3.2 earthquake detected at 10.3 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382367",
-      "updatedAt": "2026-12-31T06:18:57.361Z",
-      "startedAt": "2026-12-31T04:30:37.050Z",
-      "metrics": {
-        "Magnitude": "M3.2",
-        "Depth": "10.3 km",
-        "Status": "automatic"
-      }
-    },
-    {
-      "id": "usgs-eq-se60629871",
-      "title": "M2.6 Earthquake — 8 km NNE of Middlesboro, Kentucky",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "KY",
-      "stateName": "Kentucky",
-      "location": "8 km NNE of Middlesboro, Kentucky",
-      "lat": 36.683,
-      "lng": -83.6911666666667,
-      "summary": "Magnitude 2.6 earthquake detected at 14.0 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/se60629871",
-      "updatedAt": "2026-12-31T05:59:36.528Z",
-      "startedAt": "2026-12-30T21:29:21.840Z",
-      "metrics": {
-        "Magnitude": "M2.6",
-        "Depth": "14.0 km",
-        "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-aka2026zwsxek",
-      "title": "M2.5 Earthquake — 74 km E of Port Alsworth, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "74 km E of Port Alsworth, Alaska",
-      "lat": 60.338,
-      "lng": -152.994,
-      "summary": "Magnitude 2.5 earthquake detected at 150.9 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwsxek",
-      "updatedAt": "2026-12-31T05:31:42.452Z",
-      "startedAt": "2026-12-31T05:27:52.973Z",
-      "metrics": {
-        "Magnitude": "M2.5",
-        "Depth": "150.9 km",
-        "Status": "automatic"
       }
     },
     {
@@ -893,29 +1079,6 @@
       }
     },
     {
-      "id": "usgs-eq-us7000u9gl",
-      "title": "M3.3 Earthquake — 81 km SSE of Akutan, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "81 km SSE of Akutan, Alaska",
-      "lat": 53.4712,
-      "lng": -165.2342,
-      "summary": "Magnitude 3.3 earthquake detected at 35.0 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9gl",
-      "updatedAt": "2026-12-30T22:38:11.040Z",
-      "startedAt": "2026-12-30T21:19:52.347Z",
-      "metrics": {
-        "Magnitude": "M3.3",
-        "Depth": "35.0 km",
-        "Status": "reviewed"
-      }
-    },
-    {
       "id": "usgs-eq-aka2026zweahn",
       "title": "M2.6 Earthquake — 75 km SSE of Unalaska, Alaska",
       "category": "seismic",
@@ -937,121 +1100,6 @@
         "Depth": "21.6 km",
         "Status": "reviewed"
       }
-    },
-    {
-      "id": "usgs-eq-aka2026zwdtug",
-      "title": "M2.7 Earthquake — 91 km SSE of Akutan, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "91 km SSE of Akutan, Alaska",
-      "lat": 53.397,
-      "lng": -165.16,
-      "summary": "Magnitude 2.7 earthquake detected at 21.9 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwdtug",
-      "updatedAt": "2026-12-30T22:21:07.554Z",
-      "startedAt": "2026-12-30T21:54:11.256Z",
-      "metrics": {
-        "Magnitude": "M2.7",
-        "Depth": "21.9 km",
-        "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-aka2026zwardo",
-      "title": "M2.7 Earthquake — 37 km W of Anchor Point, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "37 km W of Anchor Point, Alaska",
-      "lat": 59.767,
-      "lng": -152.49,
-      "summary": "Magnitude 2.7 earthquake detected at 76.4 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwardo",
-      "updatedAt": "2026-12-30T22:02:19.287Z",
-      "startedAt": "2026-12-30T20:21:05.641Z",
-      "metrics": {
-        "Magnitude": "M2.7",
-        "Depth": "76.4 km",
-        "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-nn00928712",
-      "title": "M2.7 Earthquake — 38 km S of Mina, Nevada",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "NV",
-      "stateName": "Nevada",
-      "location": "38 km S of Mina, Nevada",
-      "lat": 38.0467,
-      "lng": -118.05,
-      "summary": "Magnitude 2.7 earthquake detected at 4.5 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928712",
-      "updatedAt": "2026-12-30T21:54:08.040Z",
-      "startedAt": "2026-12-30T19:40:23.227Z",
-      "metrics": {
-        "Magnitude": "M2.7",
-        "Depth": "4.5 km",
-        "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-aka2026zvybij",
-      "title": "M2.5 Earthquake — 46 km SSW of Glacier View, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "46 km SSW of Glacier View, Alaska",
-      "lat": 61.417,
-      "lng": -147.939,
-      "summary": "Magnitude 2.5 earthquake detected at 19.9 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (reviewed).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvybij",
-      "updatedAt": "2026-12-30T21:51:48.690Z",
-      "startedAt": "2026-12-30T19:02:58.888Z",
-      "metrics": {
-        "Magnitude": "M2.5",
-        "Depth": "19.9 km",
-        "Status": "reviewed"
-      }
-    },
-    {
-      "id": "usgs-eq-nc75485896",
-      "title": "M2.6 Earthquake — 16 km SW of Round Valley, CA",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "16 km SW of Round Valley, CA",
-      "lat": 37.3325004577637,
-      "lng": -118.7431640625,
-      "summary": "Magnitude 2.6 earthquake detected at 14.6 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485896",
-      "updatedAt": "2026-12-30T19:07:15.152Z",
-      "startedAt": "2026-12-30T18:40:20.740Z",
-      "metrics": {
-        "Magnitude": "M2.6",
-        "Depth": "14.6 km",
-        "Status": "automatic"
-      }
     }
   ],
   "services": [
@@ -1064,10 +1112,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 969,
+      "latencyMs": 931,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2026-12-31T06:22:22.108Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.113Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1082,10 +1130,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 901,
+      "latencyMs": 889,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2026-12-31T06:22:22.108Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.114Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1100,10 +1148,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 885,
+      "latencyMs": 1501,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.108Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.116Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1118,12 +1166,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 969,
+      "latencyMs": 1069,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.109Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.116Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1161,12 +1209,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1160,
+      "latencyMs": 1329,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.110Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.117Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1202,12 +1250,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1099,
+      "latencyMs": 1256,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.111Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.117Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1222,10 +1270,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1068,
+      "latencyMs": 1254,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.111Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.118Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1264,10 +1312,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1216,
+      "latencyMs": 1463,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.111Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.118Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1282,10 +1330,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1167,
+      "latencyMs": 1230,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.112Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.119Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1301,10 +1349,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1378,
+      "latencyMs": 1459,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.112Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.119Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1320,10 +1368,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1278,
+      "latencyMs": 1396,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.112Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.119Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1356,12 +1404,12 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1271,
+      "latencyMs": 1477,
       "activeIncidentTitle": "PITR temporarily disabled in all regions",
       "activeIncidentStartedAt": "2026-12-31T04:52:47.595Z",
       "statusNote": "Minor Service Outage — PITR temporarily disabled in all regions",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2026-12-31T06:22:22.113Z",
+      "lastCheckedAt": "2026-12-31T07:43:16.120Z",
       "reachable": true,
       "severityScore": 68,
       "severityTier": "high",
@@ -1398,10 +1446,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 309,
+      "latencyMs": 288,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2026-12-31T06:22:23.490Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.627Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1418,12 +1466,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 654,
+      "latencyMs": 743,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.491Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.628Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1440,10 +1488,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 453,
+      "latencyMs": 411,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.491Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.629Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1459,10 +1507,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 368,
+      "latencyMs": 547,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.492Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.629Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1478,10 +1526,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 370,
+      "latencyMs": 540,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2026-12-31T06:22:23.492Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.630Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1497,10 +1545,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 369,
+      "latencyMs": 648,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2026-12-31T06:22:23.492Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.630Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1516,10 +1564,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 547,
+      "latencyMs": 593,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.493Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.631Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1535,10 +1583,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 391,
+      "latencyMs": 519,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.493Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.631Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1553,10 +1601,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 341,
+      "latencyMs": 439,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.493Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.632Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1571,10 +1619,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 493,
+      "latencyMs": 701,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.494Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.633Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1590,10 +1638,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 553,
+      "latencyMs": 677,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.494Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.633Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1608,12 +1656,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 509,
+      "latencyMs": 787,
       "activeIncidentTitle": "Treasury Prime Sandbox Unavailable",
       "activeIncidentStartedAt": "2026-12-21T16:58:24.836Z",
       "statusNote": "All Systems Operational — Treasury Prime Sandbox Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2026-12-31T06:22:23.495Z",
+      "lastCheckedAt": "2026-12-31T07:43:17.634Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1628,10 +1676,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 284,
+      "latencyMs": 399,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2026-12-31T06:22:24.145Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.422Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1646,10 +1694,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 302,
+      "latencyMs": 317,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.146Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.423Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1664,10 +1712,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 337,
+      "latencyMs": 406,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.147Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.424Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1682,10 +1730,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 335,
+      "latencyMs": 453,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2026-12-31T06:22:24.147Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.424Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1700,12 +1748,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 420,
+      "latencyMs": 460,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.147Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.425Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1721,10 +1769,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 386,
+      "latencyMs": 540,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.148Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.426Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1740,12 +1788,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 497,
+      "latencyMs": 631,
       "activeIncidentTitle": "Outage on US device orders",
       "activeIncidentStartedAt": "2026-12-30T22:15:26.258Z",
       "statusNote": "All Systems Operational — Outage on US device orders",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.148Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.426Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1778,10 +1826,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 523,
+      "latencyMs": 629,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.149Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.427Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1797,10 +1845,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 611,
+      "latencyMs": 626,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.149Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.427Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1815,10 +1863,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 617,
+      "latencyMs": 746,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.149Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.428Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1834,10 +1882,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 597,
+      "latencyMs": 772,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.150Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.428Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1852,10 +1900,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 627,
+      "latencyMs": 905,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.150Z",
+      "lastCheckedAt": "2026-12-31T07:43:18.429Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1871,10 +1919,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 172,
+      "latencyMs": 119,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.777Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.334Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1908,12 +1956,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 258,
+      "latencyMs": 319,
       "activeIncidentTitle": "Bittensor (TAO) Funding and Custody Delays",
       "activeIncidentStartedAt": "2026-12-30T08:56:38.965Z",
       "statusNote": "Partially Degraded Service — Bittensor (TAO) Funding and Custody Delays",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.778Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.335Z",
       "reachable": true,
       "severityScore": 71,
       "severityTier": "high",
@@ -1942,37 +1990,48 @@
       "id": "twilio",
       "name": "Twilio SMS & Voice Carrier",
       "category": "telecom",
-      "status": "operational",
+      "status": "degraded",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 219,
-      "activeIncidentTitle": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-      "activeIncidentStartedAt": "2026-12-14T07:34:11.907-08:00",
-      "statusNote": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "latencyMs": 223,
+      "activeIncidentTitle": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+      "activeIncidentStartedAt": "2026-12-30T22:36:13.516-08:00",
+      "statusNote": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.778Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.336Z",
       "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "severityScore": 62,
+      "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -1986,10 +2045,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 350,
+      "latencyMs": 359,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.779Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.337Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2026,12 +2085,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 356,
+      "latencyMs": 314,
       "activeIncidentTitle": "December 27: API errors and portal sign-in disruption",
       "activeIncidentStartedAt": "2026-12-28T18:25:44Z",
       "statusNote": "All Systems Operational — December 27: API errors and portal sign-in disruption",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.779Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.337Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2041,28 +2100,30 @@
       "id": "dialpad",
       "name": "Dialpad Cloud Telecom",
       "category": "telecom",
-      "status": "outage",
+      "status": "operational",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 458,
-      "activeIncidentTitle": "Service degradation affecting Analytics",
-      "activeIncidentStartedAt": "2026-12-30T20:16:16.741-08:00",
-      "statusNote": "Partial System Outage — Service degradation affecting Analytics",
+      "latencyMs": 463,
+      "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.779Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.337Z",
       "reachable": true,
-      "severityScore": 86,
-      "severityTier": "critical",
+      "severityScore": 0,
+      "severityTier": "normal",
       "latestWordingDiff": {
-        "id": "diff-svc-note-dialpad-1798691005145",
+        "id": "diff-svc-note-dialpad-1798702995567",
         "entityId": "dialpad",
         "entityName": "Dialpad Cloud Telecom",
         "field": "statusNote",
-        "previousText": "All Systems Operational",
-        "currentText": "Partial System Outage — Service degradation affecting Analytics",
+        "previousText": "Partial System Outage — Service degradation affecting Analytics",
+        "currentText": "All Systems Operational",
         "addedTerms": [
+          "systems",
+          "operational"
+        ],
+        "removedTerms": [
           "partial",
           "system",
           "outage",
@@ -2071,11 +2132,7 @@
           "affecting",
           "analytics"
         ],
-        "removedTerms": [
-          "systems",
-          "operational"
-        ],
-        "detectedAt": "2026-12-31T04:23:25.145Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.dialpad.com/"
       }
     },
@@ -2089,10 +2146,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 514,
+      "latencyMs": 488,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2026-12-31T06:22:24.780Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.338Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2108,10 +2165,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 735,
+      "latencyMs": 685,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2026-12-31T06:22:24.780Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.338Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2127,10 +2184,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 794,
+      "latencyMs": 960,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2026-12-31T06:22:24.780Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.339Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2145,10 +2202,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 517,
+      "latencyMs": 582,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2026-12-31T06:22:24.781Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.339Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2163,10 +2220,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 462,
+      "latencyMs": 565,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2026-12-31T06:22:24.781Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.340Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2181,10 +2238,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 566,
+      "latencyMs": 597,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2026-12-31T06:22:24.781Z",
+      "lastCheckedAt": "2026-12-31T07:43:19.340Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2199,12 +2256,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 305,
+      "latencyMs": 339,
       "activeIncidentTitle": "DrChrono Billing Reports Issue",
       "activeIncidentStartedAt": "2026-12-29T04:41:29.968-08:00",
       "statusNote": "All Systems Operational — DrChrono Billing Reports Issue",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.576Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.302Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2238,10 +2295,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 627,
+      "latencyMs": 410,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2026-12-31T06:22:25.576Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.303Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2256,12 +2313,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 417,
+      "latencyMs": 443,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.577Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.304Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2276,10 +2333,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 529,
+      "latencyMs": 481,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.577Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.305Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2295,10 +2352,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 525,
+      "latencyMs": 535,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.578Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.305Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2314,10 +2371,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 530,
+      "latencyMs": 487,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.578Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.306Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2337,7 +2394,7 @@
       "latencyMs": 583,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.579Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.306Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2353,10 +2410,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 515,
+      "latencyMs": 544,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.579Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.306Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2395,10 +2452,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 615,
+      "latencyMs": 616,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.579Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.307Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2414,10 +2471,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 587,
+      "latencyMs": 560,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2026-12-31T06:22:25.580Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.307Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2433,10 +2490,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 634,
+      "latencyMs": 607,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2026-12-31T06:22:25.580Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.308Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2453,10 +2510,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 708,
+      "latencyMs": 787,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2026-12-31T06:22:25.581Z",
+      "lastCheckedAt": "2026-12-31T07:43:20.308Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2474,7 +2531,7 @@
       "latencyMs": 302,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.289Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.096Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2491,10 +2548,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 80,
+      "latencyMs": 97,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2026-12-31T06:22:26.290Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.096Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2509,10 +2566,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 50,
+      "latencyMs": 58,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2026-12-31T06:22:26.290Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.097Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2527,10 +2584,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 78,
+      "latencyMs": 146,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.291Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.098Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2567,10 +2624,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 395,
+      "latencyMs": 364,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.291Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.098Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2586,10 +2643,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 368,
+      "latencyMs": 414,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.291Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.099Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2605,10 +2662,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 388,
+      "latencyMs": 483,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.292Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.099Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2623,10 +2680,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 680,
+      "latencyMs": 849,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2026-12-31T06:22:26.292Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.100Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2642,10 +2699,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 466,
+      "latencyMs": 568,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.293Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.100Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2661,10 +2718,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 446,
+      "latencyMs": 622,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.293Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2680,10 +2737,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 463,
+      "latencyMs": 593,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2026-12-31T06:22:26.293Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.101Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2698,10 +2755,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 437,
+      "latencyMs": 496,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.294Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.102Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2717,10 +2774,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 327,
+      "latencyMs": 286,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.973Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.949Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2736,10 +2793,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 252,
+      "latencyMs": 320,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.974Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.950Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2756,10 +2813,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 310,
+      "latencyMs": 356,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.974Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.951Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2775,10 +2832,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 508,
+      "latencyMs": 517,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.975Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.951Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2794,10 +2851,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 334,
+      "latencyMs": 444,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2026-12-31T06:22:26.975Z",
+      "lastCheckedAt": "2026-12-31T07:43:21.952Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2852,31 +2909,80 @@
           "name": "Kraken Exchange",
           "status": "degraded",
           "category": "banking"
-        }
-      ],
-      "summary": "3 currently disrupted services share AWS as a documented upstream provider (Render Cloud, Square POS & Payments, Kraken Exchange). Verify AWS status before attributing cause."
-    },
-    {
-      "provider": "GCP",
-      "backboneDisrupted": false,
-      "affectedServices": [
-        {
-          "id": "render",
-          "name": "Render Cloud",
-          "status": "degraded",
-          "category": "cloud"
         },
         {
-          "id": "dialpad",
-          "name": "Dialpad Cloud Telecom",
-          "status": "outage",
+          "id": "twilio",
+          "name": "Twilio SMS & Voice Carrier",
+          "status": "degraded",
           "category": "telecom"
         }
       ],
-      "summary": "2 currently disrupted services share GCP as a documented upstream provider (Render Cloud, Dialpad Cloud Telecom). Verify GCP status before attributing cause."
+      "summary": "4 currently disrupted services share AWS as a documented upstream provider (Render Cloud, Square POS & Payments, Kraken Exchange, Twilio SMS & Voice Carrier). Verify AWS status before attributing cause."
     }
   ],
   "newsroomIncidents": [
+    {
+      "id": "auto-twilio-f5jm7zs90s6j",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2026-12-30T22:36:13.516-08:00",
+      "acknowledgedAt": "2026-12-30T22:36:13.516-08:00",
+      "resolvedAt": null,
+      "blastRadius": "SMS, Middle East & Africa",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/wf10qp6252fd",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 77,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1798702995567",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+        "addedTerms": [
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
+        ],
+        "removedTerms": [
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
+        ],
+        "detectedAt": "2026-12-31T07:43:15.567Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
     {
       "id": "auto-render-207n1h5khjxw",
       "serviceId": "render",
@@ -2907,7 +3013,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 80,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -2940,11 +3046,11 @@
       "entityName": "Dialpad Cloud Telecom",
       "title": "Service degradation affecting Analytics",
       "category": "telecom",
-      "verificationStatus": "confirmed",
+      "verificationStatus": "resolved",
       "origin": "status-feed",
       "firstDetectedAt": "2026-12-30T20:16:16.741-08:00",
       "acknowledgedAt": "2026-12-30T20:16:16.741-08:00",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-31T07:43:15.567Z",
       "blastRadius": "Analytics",
       "statedRootCause": "Undisclosed",
       "upstreamProviders": [
@@ -2962,17 +3068,21 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 77,
-      "severityTier": "high",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 32,
+      "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-dialpad-1798691005145",
+        "id": "diff-svc-note-dialpad-1798702995567",
         "entityId": "dialpad",
         "entityName": "Dialpad Cloud Telecom",
         "field": "statusNote",
-        "previousText": "All Systems Operational",
-        "currentText": "Partial System Outage — Service degradation affecting Analytics",
+        "previousText": "Partial System Outage — Service degradation affecting Analytics",
+        "currentText": "All Systems Operational",
         "addedTerms": [
+          "systems",
+          "operational"
+        ],
+        "removedTerms": [
           "partial",
           "system",
           "outage",
@@ -2981,11 +3091,7 @@
           "affecting",
           "analytics"
         ],
-        "removedTerms": [
-          "systems",
-          "operational"
-        ],
-        "detectedAt": "2026-12-31T04:23:25.145Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.dialpad.com/"
       }
     },
@@ -3018,7 +3124,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3293,7 +3399,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 79,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -3614,22 +3720,33 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3665,22 +3782,33 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3803,22 +3931,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3850,7 +3989,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 48,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3980,22 +4119,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4166,7 +4316,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -4482,22 +4632,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4642,22 +4803,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4693,22 +4865,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5158,22 +5341,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5209,22 +5403,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5260,22 +5465,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5308,7 +5524,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -5420,22 +5636,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5471,22 +5698,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5522,22 +5760,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5625,22 +5874,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5837,22 +6097,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5974,22 +6245,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6162,22 +6444,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6316,7 +6609,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -6353,22 +6646,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6404,22 +6708,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6452,7 +6767,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -7027,7 +7342,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -7060,7 +7375,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -7215,22 +7530,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7322,22 +7648,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7373,22 +7710,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7488,22 +7836,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7536,7 +7895,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -7736,22 +8095,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7851,7 +8221,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -7937,22 +8307,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8164,22 +8545,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8353,22 +8745,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8458,22 +8861,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8509,22 +8923,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8594,22 +9019,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8642,7 +9078,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9019,22 +9455,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9070,22 +9517,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9117,7 +9575,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -9177,22 +9635,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9256,22 +9725,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9426,22 +9906,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9603,7 +10094,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9673,22 +10164,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10184,22 +10686,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10235,22 +10748,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10286,22 +10810,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11052,22 +11587,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11103,22 +11649,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11217,22 +11774,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11382,22 +11950,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11429,7 +12008,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -11483,26 +12062,37 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798676548579",
+        "id": "diff-svc-note-twilio-1798702995567",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Service Under Maintenance — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-        "currentText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+        "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
         "addedTerms": [
-          "systems",
-          "operational"
+          "partially",
+          "degraded",
+          "service",
+          "sms",
+          "delivery",
+          "delays",
+          "failures",
+          "subset"
         ],
         "removedTerms": [
-          "service",
-          "under",
-          "maintenance"
+          "systems",
+          "operational",
+          "voice",
+          "call",
+          "audio",
+          "quality",
+          "degradation",
+          "between"
         ],
-        "detectedAt": "2026-12-31T00:22:28.579Z",
+        "detectedAt": "2026-12-31T07:43:15.567Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11562,7 +12152,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -11611,7 +12201,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -11639,9 +12229,9 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 60,
-      "severityTier": "high",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 52,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -11779,7 +12369,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -11941,7 +12531,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 44,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11969,8 +12559,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 50,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -11997,9 +12587,9 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 55,
-      "severityTier": "high",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 47,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -12025,8 +12615,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 38,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -12053,8 +12643,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 50,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -12081,8 +12671,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 38,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -12114,7 +12704,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 53,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12147,7 +12737,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12175,8 +12765,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 45,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -12210,7 +12800,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12238,8 +12828,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 46,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -12266,8 +12856,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 51,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -12294,8 +12884,8 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 46,
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
     },
@@ -12322,9 +12912,9 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 60,
-      "severityTier": "high",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 52,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -12350,9 +12940,9 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
-      "severityScore": 60,
-      "severityTier": "high",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
+      "severityScore": 52,
+      "severityTier": "elevated",
       "latestWordingDiff": null
     },
     {
@@ -12384,7 +12974,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2026-12-31T06:22:21.976Z",
+      "updatedAt": "2026-12-31T07:43:15.567Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -12410,6 +13000,89 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-twilio-1798702995567",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+      "addedTerms": [
+        "partially",
+        "degraded",
+        "service",
+        "sms",
+        "delivery",
+        "delays",
+        "failures",
+        "subset"
+      ],
+      "removedTerms": [
+        "systems",
+        "operational",
+        "voice",
+        "call",
+        "audio",
+        "quality",
+        "degradation",
+        "between"
+      ],
+      "detectedAt": "2026-12-31T07:43:15.567Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1798702995567",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "currentText": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+      "addedTerms": [
+        "sms",
+        "delivery",
+        "delays",
+        "failures",
+        "subset",
+        "alphanumeric",
+        "long",
+        "codes"
+      ],
+      "removedTerms": [
+        "voice",
+        "call",
+        "audio",
+        "quality",
+        "degradation",
+        "between",
+        "phone",
+        "numbers"
+      ],
+      "detectedAt": "2026-12-31T07:43:15.567Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-note-dialpad-1798702995567",
+      "entityId": "dialpad",
+      "entityName": "Dialpad Cloud Telecom",
+      "field": "statusNote",
+      "previousText": "Partial System Outage — Service degradation affecting Analytics",
+      "currentText": "All Systems Operational",
+      "addedTerms": [
+        "systems",
+        "operational"
+      ],
+      "removedTerms": [
+        "partial",
+        "system",
+        "outage",
+        "service",
+        "degradation",
+        "affecting",
+        "analytics"
+      ],
+      "detectedAt": "2026-12-31T07:43:15.567Z",
+      "sourceUrl": "https://status.dialpad.com/"
+    },
     {
       "id": "diff-svc-note-rippling-1798698141976",
       "entityId": "rippling",
@@ -13625,69 +14298,6 @@
       "removedTerms": [],
       "detectedAt": "2026-12-30T03:15:57.195Z",
       "sourceUrl": "https://status.supabase.com/"
-    },
-    {
-      "id": "diff-svc-note-cloudflare-1798597268860",
-      "entityId": "cloudflare",
-      "entityName": "Cloudflare Edge & DNS",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
-      "currentText": "Partially Degraded Service — Errors on some R2 custom domains",
-      "addedTerms": [
-        "errors",
-        "custom",
-        "domains"
-      ],
-      "removedTerms": [
-        "incorrect",
-        "geo",
-        "location",
-        "cloudflare",
-        "warp",
-        "users"
-      ],
-      "detectedAt": "2026-12-30T02:21:08.860Z",
-      "sourceUrl": "https://www.cloudflarestatus.com/"
-    },
-    {
-      "id": "diff-svc-title-cloudflare-1798597268860",
-      "entityId": "cloudflare",
-      "entityName": "Cloudflare Edge & DNS",
-      "field": "incidentTitle",
-      "previousText": "Incorrect geo location for some Cloudflare WARP users",
-      "currentText": "Errors on some R2 custom domains",
-      "addedTerms": [
-        "errors",
-        "custom",
-        "domains"
-      ],
-      "removedTerms": [
-        "incorrect",
-        "geo",
-        "location",
-        "cloudflare",
-        "warp",
-        "users"
-      ],
-      "detectedAt": "2026-12-30T02:21:08.860Z",
-      "sourceUrl": "https://www.cloudflarestatus.com/"
-    },
-    {
-      "id": "diff-inc-title-auto-twilio-g546y8dlg4rl-1798593894358",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "incidentTitle",
-      "previousText": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
-      "currentText": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
-      "addedTerms": [
-        "subset"
-      ],
-      "removedTerms": [
-        "multiple",
-        "networks"
-      ],
-      "detectedAt": "2026-12-30T01:24:54.358Z",
-      "sourceUrl": "https://status.twilio.com/"
     }
   ],
   "secFilings": [
@@ -14097,11 +14707,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 50640,
-      "capacityMw": 79825,
+      "demandMw": 49436,
+      "capacityMw": 79608,
       "forecastMw": null,
-      "reserveMarginPct": 36.6,
-      "observedAt": "2026-12-31 00:20:00-0600"
+      "reserveMarginPct": 37.9,
+      "observedAt": "2026-12-31 01:40:00-0600"
     },
     {
       "id": "caiso",
@@ -14117,11 +14727,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 25300,
+      "demandMw": 23362,
       "capacityMw": null,
-      "forecastMw": 25128,
+      "forecastMw": 23241,
       "reserveMarginPct": null,
-      "observedAt": "Today 22:05 PT"
+      "observedAt": "Today 23:25 PT"
     },
     {
       "id": "nyiso",
@@ -14136,11 +14746,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 15984,
+      "demandMw": 15402,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "12/31/2026 01:05:00 ET"
+      "observedAt": "12/31/2026 02:30:00 ET"
     },
     {
       "id": "spp",
@@ -14164,12 +14774,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 33059,
+      "demandMw": 32549,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 22,803 MW · Gas 5,258 MW · Coal 3,416 MW · Nuclear 2,034 MW",
-      "observedAt": "2026-12-31T06:20:00Z"
+      "fuelSummary": "Wind 22,675 MW · Gas 4,949 MW · Coal 3,220 MW · Nuclear 2,036 MW",
+      "observedAt": "2026-12-31T07:40:00Z"
     },
     {
       "id": "pjm",
@@ -14307,9 +14917,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 7740,
-      "gageHeightFt": 7.93,
-      "observedAt": "2026-12-31T05:00:00+00:00",
+      "dischargeCfs": 6380,
+      "gageHeightFt": 7.5,
+      "observedAt": "2026-12-31T07:00:00+00:00",
       "reachable": true
     },
     {
@@ -14321,9 +14931,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 36900,
-      "gageHeightFt": 108.25,
-      "observedAt": "2026-12-31T05:15:00+00:00",
+      "dischargeCfs": 38000,
+      "gageHeightFt": 108.47,
+      "observedAt": "2026-12-31T07:15:00+00:00",
       "reachable": true
     },
     {
@@ -14335,9 +14945,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01646500/",
       "lat": 38.949,
       "lng": -77.127,
-      "dischargeCfs": 47000,
-      "gageHeightFt": 6.75,
-      "observedAt": "2026-12-31T04:50:00+00:00",
+      "dischargeCfs": 45800,
+      "gageHeightFt": 6.68,
+      "observedAt": "2026-12-31T06:50:00+00:00",
       "reachable": true
     },
     {
@@ -14351,7 +14961,7 @@
       "lng": -95.397,
       "dischargeCfs": 91,
       "gageHeightFt": 8.26,
-      "observedAt": "2026-12-31T05:45:00+00:00",
+      "observedAt": "2026-12-31T06:45:00+00:00",
       "reachable": true
     },
     {
@@ -14363,9 +14973,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 117000,
-      "gageHeightFt": 77.07,
-      "observedAt": "2026-12-31T05:15:00+00:00",
+      "dischargeCfs": 126000,
+      "gageHeightFt": 76.9,
+      "observedAt": "2026-12-31T07:15:00+00:00",
       "reachable": true
     },
     {
@@ -14378,8 +14988,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 137000,
-      "gageHeightFt": 3.92,
-      "observedAt": "2026-12-31T05:30:00+00:00",
+      "gageHeightFt": 3.87,
+      "observedAt": "2026-12-31T07:30:00+00:00",
       "reachable": true
     },
     {
@@ -14391,9 +15001,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 41300,
-      "gageHeightFt": 19.16,
-      "observedAt": "2026-12-31T05:15:00+00:00",
+      "dischargeCfs": 36900,
+      "gageHeightFt": 19.05,
+      "observedAt": "2026-12-31T07:15:00+00:00",
       "reachable": true
     },
     {
@@ -14406,8 +15016,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.68,
-      "observedAt": "2026-12-31T05:45:00+00:00",
+      "gageHeightFt": 14.73,
+      "observedAt": "2026-12-31T07:30:00+00:00",
       "reachable": true
     }
   ],
@@ -14424,7 +15034,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "DFW",
@@ -14438,7 +15048,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "DEN",
@@ -14452,7 +15062,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "ORD",
@@ -14466,7 +15076,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "LAX",
@@ -14480,7 +15090,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "JFK",
@@ -14494,7 +15104,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "EWR",
@@ -14508,7 +15118,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "LGA",
@@ -14522,7 +15132,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "SFO",
@@ -14532,11 +15142,11 @@
       "sourceUrl": "https://nasstatus.faa.gov/",
       "lat": 37.6213,
       "lng": -122.379,
-      "status": "ground-delay",
-      "avgDelayMinutes": 100,
-      "reason": "Wind",
-      "runwayNotes": "FAA Ground Delay Program (100 min avg) · Wind",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "status": "open",
+      "avgDelayMinutes": 0,
+      "reason": "Normal NAS operations",
+      "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "SEA",
@@ -14550,7 +15160,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "MIA",
@@ -14564,7 +15174,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "PHX",
@@ -14578,7 +15188,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "BOS",
@@ -14592,7 +15202,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "DCA",
@@ -14606,7 +15216,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "IAH",
@@ -14620,7 +15230,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "LAS",
@@ -14634,7 +15244,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "MSP",
@@ -14648,7 +15258,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     },
     {
       "code": "DTW",
@@ -14662,10 +15272,52 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2026-12-31T06:22:22.027Z"
+      "updatedAt": "2026-12-31T07:43:15.621Z"
     }
   ],
   "easBroadcasts": [
+    {
+      "id": "eas-nws-nws-f09882671b31fb8f254ee5400011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued December 30 at 11:35PM PST until December 31 at 5:30AM PST by NWS Los Angeles/Oxnard CA",
+      "originator": "NWS Los Angeles/Oxnard CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Ventura, CA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-30T23:35:00-08:00",
+      "expiresAt": "2026-12-31T05:30:00-08:00",
+      "instruction": "Flooding is occurring or is imminent. It is important to know where\nyou are relative to streams, rivers, or creeks which can become\nkillers in heavy rains. Campers and hikers should avoid streams or\ncreeks.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-35d539e77aa918080d197c1a0011",
+      "eventCode": "WSW",
+      "headline": "Winter Storm Watch issued December 30 at 11:35PM MST until January 3 at 8:00AM MST by NWS Pueblo CO",
+      "originator": "NWS Pueblo CO",
+      "severity": "high",
+      "stateCode": "CO",
+      "areaDesc": "Eastern San Juan Mountains Above 10000 Ft",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-30T23:35:00-07:00",
+      "expiresAt": "2026-12-31T07:45:00-07:00",
+      "instruction": "Monitor the latest forecasts for updates on this situation.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-5afd507cfb78a63bc7b264cd0011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued December 30 at 10:33PM PST until December 31 at 12:30AM PST by NWS Los Angeles/Oxnard CA",
+      "originator": "NWS Los Angeles/Oxnard CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Santa Barbara, CA,  Ventura, CA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2026-12-30T22:33:00-08:00",
+      "expiresAt": "2026-12-31T00:30:00-08:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+      "sourceUrl": "http://www.weather.gov"
+    },
     {
       "id": "eas-nws-nws-97f0f3959a788acf49f6bcad0011",
       "eventCode": "WSW",
@@ -14819,38 +15471,10 @@
       "expiresAt": "2026-12-31T11:00:00-08:00",
       "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
       "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-319503218642352c0e5a56f00012",
-      "eventCode": "SVR",
-      "headline": "Freeze Warning issued December 30 at 11:17PM EST until December 31 at 8:00AM EST by NWS Jacksonville FL",
-      "originator": "NWS Jacksonville FL",
-      "severity": "high",
-      "stateCode": "FL",
-      "areaDesc": "Inland Nassau",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-30T23:17:00-05:00",
-      "expiresAt": "2026-12-31T09:30:00-05:00",
-      "instruction": "Take steps now to protect tender plants from the cold.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-99b7ecfb8ff3ceedff344c150011",
-      "eventCode": "FFW",
-      "headline": "Flood Watch issued December 30 at 10:30PM EST by NWS Boston/Norton MA",
-      "originator": "NWS Boston/Norton MA",
-      "severity": "high",
-      "stateCode": "MA",
-      "areaDesc": "Central Middlesex County",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2026-12-30T22:30:00-05:00",
-      "expiresAt": "2026-12-31T13:00:00-05:00",
-      "instruction": "If you are in the watch area, remain alert to possible flooding.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Thursday afternoon at 100 PM EST.",
-      "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2026-12-31 06:19:00 UTC",
+    "observedAt": "2026-12-31 07:41:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
