@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T15:32:14.909Z",
+  "timestamp": "2027-01-01T16:25:06.842Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2027-01-01T15:32:15.058Z",
-      "startedAt": "2027-01-01T15:32:15.058Z",
+      "updatedAt": "2027-01-01T16:25:06.894Z",
+      "startedAt": "2027-01-01T16:25:06.894Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2027-01-01T15:32:15.058Z",
-      "startedAt": "2027-01-01T15:32:15.058Z",
+      "updatedAt": "2027-01-01T16:25:06.894Z",
+      "startedAt": "2027-01-01T16:25:06.894Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -89,25 +89,217 @@
       }
     },
     {
-      "id": "nws-cc8fec839babe5d8871c10dc0011",
-      "title": "Severe Thunderstorm Warning — CA",
+      "id": "faa-las-ground-delay",
+      "title": "LAS FAA Ground Delay Program",
+      "category": "airports",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NV",
+      "stateName": "Nevada",
+      "location": "Harry Reid Intl (LAS)",
+      "lat": 36.084,
+      "lng": -115.1537,
+      "summary": "Low ceilings · Avg delay 139 min.",
+      "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA Ground Delay Program (139 min avg) · Low ceilings.",
+      "source": "FAA NAS Status",
+      "sourceUrl": "https://nasstatus.faa.gov/",
+      "updatedAt": "2027-01-01T16:25:06.894Z",
+      "startedAt": "2027-01-01T16:25:06.894Z",
+      "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
+      "metrics": {
+        "Airport": "LAS",
+        "Status": "GROUND DELAY",
+        "Avg Delay": "139 min"
+      }
+    },
+    {
+      "id": "nws-b8fa5b9d80df150748ef14e00011",
+      "title": "High Wind Watch — NM",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NM",
+      "stateName": "New Mexico",
+      "location": "East Slopes Sangre de Cristo Mountains,  Central Highlands",
+      "lat": 34.840515,
+      "lng": -106.248482,
+      "summary": "High Wind Watch issued January 1 at 9:20AM MST until January 3 at 6:00PM MST by NWS Albuquerque NM",
+      "details": "* WHAT...West winds 35 to 40 mph with gusts up to 60 mph possible.\n\n* WHERE...Central Highlands, Eastern Lincoln County, South Central\nMountains, Guadalupe County, East Slopes Sangre de Cristo\nMountains, Northeast Highlands, and Southwest Chaves County.\n\n* WHEN...From late Saturday night through Sunday afternoon.\n\n* IMPACTS...Damaging winds could blow down trees and power lines.\nPower outages are possible. Travel will be difficult, especially\nfor high profile vehicles, especially on north to south oriented\nroadways.",
+      "source": "NWS Albuquerque NM",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T09:20:00-07:00",
+      "startedAt": "2027-01-03T02:00:00-07:00",
+      "advisoryAction": "Monitor the latest forecasts and warnings for updates.\n\nFasten loose objects or shelter objects in a safe location prior to\nthe onset of winds.",
+      "metrics": {
+        "Certainty": "Possible",
+        "Urgency": "Future",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-8ba602f391af0167a8d3d6a30011",
+      "title": "Flash Flood Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Orange, CA,  Riverside, CA",
+      "lat": 33.72470588235293,
+      "lng": -117.66529411764704,
+      "summary": "Flash Flood Warning issued January 1 at 8:17AM PST until January 1 at 11:15AM PST by NWS San Diego CA",
+      "details": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nRiverside County in southern California...\nSan Bernardino County in southern California...\nCentral Orange County in southwestern California...\n\n* Until 1115 AM PST.\n\n* At 817 AM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. Between 1 and 3 inches\nof rain have fallen. The expected rainfall rate is 0.75 to 1 inch\nin 1 hour. Additional rainfall amounts of 1 to 3 inches are\npossible in the warned area. Flash floodin",
+      "source": "NWS San Diego CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T08:17:00-08:00",
+      "startedAt": "2027-01-01T08:17:00-08:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-b79b6ceb17cd37431ec4309e0011",
+      "title": "Special Marine Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm,  Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island",
+      "lat": 33.05647058823529,
+      "lng": -118.11058823529413,
+      "summary": "Special Marine Warning issued January 1 at 8:14AM PST until January 1 at 10:15AM PST by NWS San Diego CA",
+      "details": "SMWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Special Marine Warning for...\nCoastal Waters from San Mateo Point to the Mexican Border and out\nto 10 nm...\nWaters from San Mateo Point to the Mexican Border Extending 10 to\n60 nm out including San Clemente Island...\n\n* Until 1015 AM PST.\n\n* At 814 AM PST, severe thunderstorms capable of producing\nwaterspouts were located along a line from near Huntington Beach to\n19 NM southwest of Laguna Beach, moving northeast at 55 knots.\n\nHAZARD...Waterspouts and wind gusts to nearly 50 knots.\n\nSOURCE",
+      "source": "NWS San Diego CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T08:14:00-08:00",
+      "startedAt": "2027-01-01T08:14:00-08:00",
+      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nSeek safe shelter, mariners can expect gusty winds and increasing\nwaves.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-d9fb0c999c5ce4dc01ad82d60011",
+      "title": "Flash Flood Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "San Bernardino, CA",
+      "lat": 34.26875,
+      "lng": -117.58500000000001,
+      "summary": "Flash Flood Warning issued January 1 at 8:11AM PST until January 1 at 11:15AM PST by NWS San Diego CA",
+      "details": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nSan Bernardino County in southern California...\n\n* Until 1115 AM PST.\n\n* At 811 AM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. The expected rainfall\nrate is 0.75 to 1.25 inches in 1 hour. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Life threatening flash flooding of creeks",
+      "source": "NWS San Diego CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T08:11:00-08:00",
+      "startedAt": "2027-01-01T08:11:00-08:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMove away from recently burned areas. Life-threatening flooding of\ncreeks, roads and normally dry arroyos is likely. The heavy rains\nwill likely trigger rockslides, mudslides and debris flows in steep\nter",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-7b78ff418ebfe2b94b951cf00011",
+      "title": "Flash Flood Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Fresno, CA,  Madera, CA",
+      "lat": 37.23,
+      "lng": -119.75833333333334,
+      "summary": "Flash Flood Warning issued January 1 at 8:08AM PST until January 1 at 11:15AM PST by NWS Hanford CA",
+      "details": "FFWHNX\n\nThe National Weather Service in Hanford has issued a\n\n* Flash Flood Warning for...\nCentral Fresno County in central California...\nCentral Madera County in central California...\nCentral Mariposa County in central California...\n\n* Until 1115 AM PST.\n\n* At 808 AM PST, Doppler radar indicated heavy rain across the warned\narea. Between 0.3 and 0.5 inches of rain have fallen. The expected\nrainfall rate is 0.25 to 0.5 inches in 1 hour. Additional rainfall\namounts of 0.5 to 1 inch are possible in the warned area. Flash\nflooding is ongoing or expected to ",
+      "source": "NWS Hanford CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T08:08:00-08:00",
+      "startedAt": "2027-01-01T08:08:00-08:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-0fa4d3867c87c9c85b4964650011",
+      "title": "Flash Flood Warning — CA",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "CA",
       "stateName": "California",
       "location": "Los Angeles, CA",
-      "lat": 33.85818181818182,
-      "lng": -118.32636363636362,
-      "summary": "Severe Thunderstorm Warning issued January 1 at 7:13AM PST until January 1 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
-      "details": "SVRLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Severe Thunderstorm Warning for...\nCentral and South Central Los Angeles County in southwestern\nCalifornia...\n\n* Until 800 AM PST.\n\n* At 713 AM PST, severe thunderstorms were located along a line from\n5 miles northeast of Sunland to near Rolling Hills, or along a line\nfrom 9 miles north of Burbank to near Rancho Palos Verdes, moving\nnortheast at 35 mph.\n\nHAZARD...60 mph wind gusts. Small chance for a tornado.\n\nSOURCE...Radar indicated.\n\nIMPACT...Expect damage to roofs, siding, and",
+      "lat": 34.276666666666664,
+      "lng": -117.71666666666665,
+      "summary": "Flash Flood Warning issued January 1 at 7:59AM PST until January 1 at 11:00AM PST by NWS Los Angeles/Oxnard CA",
+      "details": "FFWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Flash Flood Warning for...\nEast Central Los Angeles County in southwestern California...\n\n* Until 1100 AM PST.\n\n* At 759 AM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. The expected rainfall\nrate is 0.50 to 1 inch in 1 hour. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,",
       "source": "NWS Los Angeles/Oxnard CA",
       "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2027-01-01T07:13:00-08:00",
-      "startedAt": "2027-01-01T07:13:00-08:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nA Tornado Watch remains in effect until 1200 PM PST Friday for a\nportion of southwest California.",
+      "updatedAt": "2027-01-01T07:59:00-08:00",
+      "startedAt": "2027-01-01T07:59:00-08:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.",
       "metrics": {
-        "Certainty": "Observed",
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-002752bf7007a4602740456e0011",
+      "title": "Flash Flood Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Los Angeles, CA",
+      "lat": 33.88894736842105,
+      "lng": -118.00105263157893,
+      "summary": "Flash Flood Warning issued January 1 at 7:54AM PST until January 1 at 11:00AM PST by NWS Los Angeles/Oxnard CA",
+      "details": "FFWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Flash Flood Warning for...\nSoutheastern Los Angeles County in southwestern California...\n\n* Until 1100 AM PST.\n\n* At 754 AM PST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain across the warned area. The\nexpected rainfall rate is 0.50 to 1 inch in 1 hour. Flash flooding\nis ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and st",
+      "source": "NWS Los Angeles/Oxnard CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T07:54:00-08:00",
+      "startedAt": "2027-01-01T07:54:00-08:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-9c6dde4d70e402e561be05bb0011",
+      "title": "Flash Flood Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Orange, CA,  San Bernardino, CA",
+      "lat": 33.93714285714286,
+      "lng": -117.76857142857145,
+      "summary": "Flash Flood Warning issued January 1 at 7:51AM PST until January 1 at 10:45AM PST by NWS San Diego CA",
+      "details": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nSan Bernardino County in southern California...\nNorthwestern Orange County in southwestern California...\n\n* Until 1045 AM PST.\n\n* At 751 AM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. Between 0.5 and 1.25\ninches of rain have fallen. The expected rainfall rate is 0.75 to 1\ninch in 1 hour. Flash flooding is ongoing or expected to begin\nshortly.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflas",
+      "source": "NWS San Diego CA",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T07:51:00-08:00",
+      "startedAt": "2027-01-01T07:51:00-08:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+      "metrics": {
+        "Certainty": "Likely",
         "Urgency": "Immediate",
         "Severity": "Severe"
       }
@@ -233,30 +425,6 @@
       }
     },
     {
-      "id": "nws-b4c5f3e945179a4cfc3e1add0011",
-      "title": "Severe Thunderstorm Warning — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Los Angeles, CA",
-      "lat": 34.23142857142857,
-      "lng": -118.08571428571429,
-      "summary": "Severe Thunderstorm Warning issued January 1 at 6:29AM PST until January 1 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
-      "details": "SVRLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Severe Thunderstorm Warning for...\nSoutheastern Los Angeles County in southwestern California...\n\n* Until 800 AM PST.\n\n* At 629 AM PST, severe thunderstorms were located along a line from\n6 miles north of La Canada Flintridge to near Alhambra, or along a\nline from 10 miles northeast of Burbank to near Alhambra, moving\nnortheast at 50 mph.\n\nHAZARD...60 mph wind gusts. Small chance for a tornado.\n\nSOURCE...Radar indicated.\n\nIMPACT...Expect damage to roofs, siding, and trees.\n\n* Loca",
-      "source": "NWS Los Angeles/Oxnard CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2027-01-01T06:29:00-08:00",
-      "startedAt": "2027-01-01T06:29:00-08:00",
-      "advisoryAction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nA Tornado Watch remains in effect until 1200 PM PST Friday for a\nportion of southwest California.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-db15cea2cf392c752a722f540022",
       "title": "Winter Storm Warning — AK",
       "category": "weather",
@@ -322,30 +490,6 @@
       "updatedAt": "2027-01-01T06:10:00-08:00",
       "startedAt": "2027-01-01T06:10:00-08:00",
       "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Immediate",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-f2b2341a0bed2e6ae40980060011",
-      "title": "Special Marine Warning — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
-      "lat": 33.678333333333335,
-      "lng": -118.53666666666668,
-      "summary": "Special Marine Warning issued January 1 at 5:51AM PST until January 1 at 7:45AM PST by NWS Los Angeles/Oxnard CA",
-      "details": "SMWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Special Marine Warning for...\nInner waters from Point Mugu to San Mateo Pt. CA including Santa\nCatalina and Anacapa Islands...\n\n* Until 745 AM PST.\n\n* At 551 AM PST, a severe thunderstorm capable of producing\nwaterspouts was located 5 NM west of Point Vicente, or 7 NM west of\nRancho Palos Verdes, moving northeast at 40 knots.\n\nHAZARD...Waterspouts and wind gusts in excess of 50 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhaz",
-      "source": "NWS Los Angeles/Oxnard CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2027-01-01T05:51:00-08:00",
-      "startedAt": "2027-01-01T05:51:00-08:00",
-      "advisoryAction": "Move to safe harbor until hazardous weather passes.",
       "metrics": {
         "Certainty": "Likely",
         "Urgency": "Immediate",
@@ -425,30 +569,6 @@
       }
     },
     {
-      "id": "nws-c5aa8b70c30fba987643e5550022",
-      "title": "Winter Storm Warning — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Mono",
-      "lat": 36.116203,
-      "lng": -119.681564,
-      "summary": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "details": "* CHANGES...The Blizzard Warning has been replaced by a Winter Storm\nWarning due to lower wind speeds.\n\n* WHAT...Heavy snow. Additional snow accumulations of 8 to 12 inches\nabove 6000 feet, locally up to 18 inches between June Lake and\nMammoth Lakes. Additional snow accumulations of 1 to 2 feet above\n8000 ft. Wind gusts up to 40 mph along Sierra crest ridges.\n\n* WHERE...Mono County.\n\n* WHEN...Until 4 AM PST Saturday.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions will impact holiday travel today.",
-      "source": "NWS Reno NV",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2027-01-01T00:19:00-08:00",
-      "startedAt": "2027-01-01T00:19:00-08:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-c5aa8b70c30fba987643e5550012",
       "title": "Winter Storm Warning — CA",
       "category": "weather",
@@ -461,6 +581,30 @@
       "lng": -119.681564,
       "summary": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV",
       "details": "* CHANGES...The Blizzard Warning has been replaced by a Winter Storm\nWarning due to lower wind speeds.\n\n* WHAT...Heavy snow. Additional snow accumulations between 2 to 6\ninches below 7000 feet and 6 to 10 inches above 7000 feet. Wind\ngusts up to 35 mph along Sierra crest ridges.\n\n* WHERE...Greater Lake Tahoe Area.\n\n* WHEN...Until 4 AM PST Saturday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact holiday travel today.",
+      "source": "NWS Reno NV",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-01T00:19:00-08:00",
+      "startedAt": "2027-01-01T00:19:00-08:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-c5aa8b70c30fba987643e5550022",
+      "title": "Winter Storm Warning — CA",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "Mono",
+      "lat": 36.116203,
+      "lng": -119.681564,
+      "summary": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "details": "* CHANGES...The Blizzard Warning has been replaced by a Winter Storm\nWarning due to lower wind speeds.\n\n* WHAT...Heavy snow. Additional snow accumulations of 8 to 12 inches\nabove 6000 feet, locally up to 18 inches between June Lake and\nMammoth Lakes. Additional snow accumulations of 1 to 2 feet above\n8000 ft. Wind gusts up to 40 mph along Sierra crest ridges.\n\n* WHERE...Mono County.\n\n* WHEN...Until 4 AM PST Saturday.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions will impact holiday travel today.",
       "source": "NWS Reno NV",
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2027-01-01T00:19:00-08:00",
@@ -497,30 +641,6 @@
       }
     },
     {
-      "id": "nws-f56d8d215d543bca3fa310340012",
-      "title": "Winter Storm Warning — NM",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "NM",
-      "stateName": "New Mexico",
-      "location": "Tusas Mountains Including Chama",
-      "lat": 34.840515,
-      "lng": -106.248482,
-      "summary": "Winter Storm Warning issued December 31 at 11:35PM MST until January 3 at 8:00AM MST by NWS Albuquerque NM",
-      "details": "* WHAT...Heavy snow expected. Total snow accumulations up to two\ninches except between 2 and 15 inches above 7500 feet. Winds\ngusting as high as 45 mph.\n\n* WHERE...Tusas Mountains Including Chama.\n\n* WHEN...From 5 AM Saturday to 8 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult to impossible. Some roads\nmay be closed. Significant travel delays are possible. Areas of\nblowing snow could significantly reduce visibility. Gusty winds\ncould bring down tree branches.",
-      "source": "NWS Albuquerque NM",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-31T23:35:00-07:00",
-      "startedAt": "2027-01-02T05:00:00-07:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road conditions, dial\n511 or 1.800.432.4269, or visit http://nmroads.com.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-f56d8d215d543bca3fa310340021",
       "title": "Winter Storm Warning — NM",
       "category": "weather",
@@ -533,6 +653,30 @@
       "lng": -106.248482,
       "summary": "Winter Storm Warning issued December 31 at 11:35PM MST until January 3 at 8:00AM MST by NWS Albuquerque NM",
       "details": "* WHAT...Heavy snow expected. Total snow accumulations between 1 and\n10 inches. Winds gusting as high as 45 mph.\n\n* WHERE...Southwest Mountains.\n\n* WHEN...From 5 AM Saturday to 8 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult. Tire chains may be\nnecessary if traveling through mountain passes. Gusty winds could\nbring down tree branches.",
+      "source": "NWS Albuquerque NM",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2026-12-31T23:35:00-07:00",
+      "startedAt": "2027-01-02T05:00:00-07:00",
+      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road conditions, dial\n511 or 1.800.432.4269, or visit http://nmroads.com.",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-f56d8d215d543bca3fa310340012",
+      "title": "Winter Storm Warning — NM",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "NM",
+      "stateName": "New Mexico",
+      "location": "Tusas Mountains Including Chama",
+      "lat": 34.840515,
+      "lng": -106.248482,
+      "summary": "Winter Storm Warning issued December 31 at 11:35PM MST until January 3 at 8:00AM MST by NWS Albuquerque NM",
+      "details": "* WHAT...Heavy snow expected. Total snow accumulations up to two\ninches except between 2 and 15 inches above 7500 feet. Winds\ngusting as high as 45 mph.\n\n* WHERE...Tusas Mountains Including Chama.\n\n* WHEN...From 5 AM Saturday to 8 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult to impossible. Some roads\nmay be closed. Significant travel delays are possible. Areas of\nblowing snow could significantly reduce visibility. Gusty winds\ncould bring down tree branches.",
       "source": "NWS Albuquerque NM",
       "sourceUrl": "http://www.weather.gov",
       "updatedAt": "2026-12-31T23:35:00-07:00",
@@ -613,126 +757,6 @@
       "metrics": {
         "Certainty": "Likely",
         "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-9de2ab6e858fc6af44f0dab70032",
-      "title": "Winter Storm Warning — AZ",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AZ",
-      "stateName": "Arizona",
-      "location": "White Mountains",
-      "lat": 33.729759,
-      "lng": -111.431221,
-      "summary": "Winter Storm Warning issued December 31 at 11:56AM MST until January 3 at 5:00AM MST by NWS Flagstaff AZ",
-      "details": "* WHAT...Heavy snow. Total snow accumulations 9 to 18 inches possible\nabove 7000 feet, with 4 to 8 inches between 6000 and 7000 feet and\nan inch or two down to 5000 feet. Winds could gust to 45 to 55 mph,\nwith localized gusts to 65 mph possible along and just north of the\nmountains late Friday night into Saturday morning.\n\n* WHERE...White Mountains.\n\n* WHEN...From midnight Friday Night to 5 AM MST Sunday.\n\n* IMPACTS...Travel is not recommended as heavy snowfall and low\nvisibility will create dangerous driving conditions. Strong winds\ncould cause extensiv",
-      "source": "NWS Flagstaff AZ",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-31T11:56:00-07:00",
-      "startedAt": "2027-01-02T00:00:00-07:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road conditions and\nclosures go to az511.gov, or call 5 1 1.\n\nPersons should consider delaying all travel. Motorists should use\nextreme caution if travel is absolutely necessary.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-50e57e1238ce13391d29a2cd0011",
-      "title": "Winter Storm Watch — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "San Bernardino County Mountains,  Riverside County Mountains",
-      "lat": 36.116203,
-      "lng": -119.681564,
-      "summary": "The Winter Storm Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
-      "details": "The Winter Storm Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
-      "source": "NWS San Diego CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-30T21:24:00-08:00",
-      "startedAt": "2026-12-31T16:00:00-08:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Past",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-50e57e1238ce13391d29a2cd0021",
-      "title": "Winter Storm Watch — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "San Diego County Mountains",
-      "lat": 36.116203,
-      "lng": -119.681564,
-      "summary": "The Winter Storm Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
-      "details": "The Winter Storm Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
-      "source": "NWS San Diego CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-30T21:24:00-08:00",
-      "startedAt": "2027-01-01T16:00:00-08:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Past",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-13954361c20d686d53b07cbd0012",
-      "title": "Winter Storm Warning — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Northern Ventura County Mountains,  Eastern San Gabriel Mountains",
-      "lat": 36.116203,
-      "lng": -119.681564,
-      "summary": "Winter Storm Warning issued December 30 at 12:40PM PST until January 2 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "details": "* WHAT...Heavy snow with one to two feet or more of snow possible.\nDamaging wind up to 60 to 70 mph with reduced visibility and\ndrifting of snow possible.\n\n* WHERE...Eastern San Gabriel Mountains, highest snow totals above\n6000 to 7000 feet. Lighter accumulations possible down to 4000 to\n5000 feet.\n\n* WHEN...From 4 PM Thursday to 10 AM PST Saturday.\n\n* IMPACTS...Roads, and especially bridges and overpasses, will likely\nbecome slick and hazardous. Visibilities may drop below 1/4 mile\ndue to falling and blowing snow. Whiteout conditions are expected\nand wi",
-      "source": "NWS Los Angeles/Oxnard CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-30T12:40:00-08:00",
-      "startedAt": "2026-12-31T16:00:00-08:00",
-      "advisoryAction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
-      "id": "nws-6b1f861959e0159e6d36858c0011",
-      "title": "High Wind Watch — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Santa Lucia Mountains,  San Luis Obispo County Interior Valleys",
-      "lat": 36.116203,
-      "lng": -119.681564,
-      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
-      "details": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
-      "source": "NWS Los Angeles/Oxnard CA",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2026-12-29T19:44:00-08:00",
-      "startedAt": "2026-12-30T01:00:00-08:00",
-      "advisoryAction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
-      "metrics": {
-        "Certainty": "Observed",
-        "Urgency": "Past",
         "Severity": "Severe"
       }
     },
@@ -1064,30 +1088,6 @@
       "metrics": {
         "Detection": "Satellite / NIFC",
         "Coordinates": "37.09, -83.51"
-      }
-    },
-    {
-      "id": "faa-dfw-delays",
-      "title": "DFW FAA Flight Delays",
-      "category": "airports",
-      "severity": "elevated",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Dallas/Fort Worth Intl (DFW)",
-      "lat": 32.8998,
-      "lng": -97.0403,
-      "summary": "RWY:Construction · Avg delay 16 min.",
-      "details": "Verified live FAA National Airspace System (NAS) advisory for Dallas/Fort Worth Intl (DFW): Arrival/departure delays reported · RWY:Construction.",
-      "source": "FAA NAS Status",
-      "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2027-01-01T15:32:15.058Z",
-      "startedAt": "2027-01-01T15:32:15.058Z",
-      "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
-      "metrics": {
-        "Airport": "DFW",
-        "Status": "DELAYS",
-        "Avg Delay": "16 min"
       }
     },
     {
@@ -1423,10 +1423,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 1199,
+      "latencyMs": 731,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2027-01-01T15:32:15.381Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.941Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1441,10 +1441,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1192,
+      "latencyMs": 681,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2027-01-01T15:32:15.382Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.941Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1459,10 +1459,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 1245,
+      "latencyMs": 677,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.383Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.942Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1477,12 +1477,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1345,
+      "latencyMs": 759,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.383Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.942Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1497,12 +1497,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1662,
+      "latencyMs": 2674,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.385Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.944Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1517,12 +1517,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 1512,
+      "latencyMs": 2079,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.385Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.944Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1537,10 +1537,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 1556,
+      "latencyMs": 4016,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.386Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.945Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1556,10 +1556,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1665,
+      "latencyMs": 2610,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.386Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.946Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1574,10 +1574,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 1457,
+      "latencyMs": 3446,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.387Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.946Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1593,10 +1593,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1636,
+      "latencyMs": 2878,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.387Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.947Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1612,10 +1612,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1702,
+      "latencyMs": 1134,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.388Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.947Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1647,12 +1647,12 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1802,
+      "latencyMs": 3177,
       "activeIncidentTitle": "Postgres PITR restores and logical backups not working in all regions",
       "activeIncidentStartedAt": "2026-12-31T19:06:31.065Z",
       "statusNote": "All Systems Operational — Postgres PITR restores and logical backups not working in all regions",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2027-01-01T15:32:15.388Z",
+      "lastCheckedAt": "2027-01-01T16:25:06.948Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1693,10 +1693,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 351,
+      "latencyMs": 360,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2027-01-01T15:32:17.191Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.961Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1713,12 +1713,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 801,
+      "latencyMs": 2872,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.192Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.962Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1735,10 +1735,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 518,
+      "latencyMs": 188,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.192Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.963Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1754,10 +1754,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 548,
+      "latencyMs": 316,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.193Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.964Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1773,10 +1773,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 539,
+      "latencyMs": 1826,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2027-01-01T15:32:17.193Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.964Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1792,10 +1792,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 611,
+      "latencyMs": 1039,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2027-01-01T15:32:17.194Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.964Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1811,10 +1811,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 562,
+      "latencyMs": 1857,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.194Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.965Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1830,10 +1830,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 549,
+      "latencyMs": 349,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.195Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.965Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1848,10 +1848,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 415,
+      "latencyMs": 308,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.195Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.966Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1866,10 +1866,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 636,
+      "latencyMs": 493,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.196Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.966Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1885,10 +1885,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 696,
+      "latencyMs": 595,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.196Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.967Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1903,12 +1903,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 745,
+      "latencyMs": 2556,
       "activeIncidentTitle": "Treasury Prime Sandbox Unavailable",
       "activeIncidentStartedAt": "2026-12-21T16:58:24.836Z",
       "statusNote": "All Systems Operational — Treasury Prime Sandbox Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.197Z",
+      "lastCheckedAt": "2027-01-01T16:25:10.968Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1941,10 +1941,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 429,
+      "latencyMs": 724,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2027-01-01T15:32:17.994Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.834Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1959,10 +1959,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 327,
+      "latencyMs": 921,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.995Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.835Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1977,10 +1977,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 401,
+      "latencyMs": 2249,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.995Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.836Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1995,10 +1995,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 433,
+      "latencyMs": 1234,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2027-01-01T15:32:17.996Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.836Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2013,12 +2013,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 563,
+      "latencyMs": 448,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.997Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.837Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -2034,10 +2034,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 489,
+      "latencyMs": 973,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.997Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.837Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2053,12 +2053,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 664,
+      "latencyMs": 2677,
       "activeIncidentTitle": "Outage on US device orders",
       "activeIncidentStartedAt": "2026-12-30T22:15:26.258Z",
       "statusNote": "All Systems Operational — Outage on US device orders",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.998Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.838Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2073,10 +2073,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 613,
+      "latencyMs": 1184,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.998Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.838Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2092,10 +2092,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 664,
+      "latencyMs": 3127,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.999Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.838Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2110,10 +2110,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 702,
+      "latencyMs": 955,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2027-01-01T15:32:17.999Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.839Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2129,10 +2129,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 859,
+      "latencyMs": 2198,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.000Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.839Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2147,10 +2147,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 888,
+      "latencyMs": 2989,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.000Z",
+      "lastCheckedAt": "2027-01-01T16:25:13.840Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2166,10 +2166,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 120,
+      "latencyMs": 1592,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.888Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.965Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2185,33 +2185,39 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 303,
-      "activeIncidentTitle": "Gno.land (GNOT) Funding Delays",
-      "activeIncidentStartedAt": "2026-12-26T13:17:37.983Z",
-      "statusNote": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+      "latencyMs": 253,
+      "activeIncidentTitle": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+      "activeIncidentStartedAt": "2026-12-23T11:39:39.892Z",
+      "statusNote": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.889Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.966Z",
       "reachable": true,
       "severityScore": 76,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -2224,27 +2230,25 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 240,
+      "latencyMs": 342,
       "activeIncidentTitle": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
       "activeIncidentStartedAt": "2026-12-31T21:58:35.921-08:00",
       "statusNote": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.890Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.967Z",
       "reachable": true,
       "severityScore": 67,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2258,12 +2262,12 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 381,
+      "latencyMs": 2956,
       "activeIncidentTitle": "MMS Incident - T-Mobile",
       "activeIncidentStartedAt": "2027-01-01T02:10:09.114-05:00",
       "statusNote": "Partially Degraded Service — MMS Incident - T-Mobile",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.890Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.967Z",
       "reachable": true,
       "severityScore": 67,
       "severityTier": "high",
@@ -2299,12 +2303,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 350,
+      "latencyMs": 401,
       "activeIncidentTitle": "December 27: API errors and portal sign-in disruption",
       "activeIncidentStartedAt": "2026-12-28T18:25:44Z",
       "statusNote": "All Systems Operational — December 27: API errors and portal sign-in disruption",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.891Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.968Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2319,10 +2323,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 562,
+      "latencyMs": 1896,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.891Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.968Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2338,10 +2342,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 469,
+      "latencyMs": 1488,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2027-01-01T15:32:18.892Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.968Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2357,10 +2361,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 692,
+      "latencyMs": 614,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2027-01-01T15:32:18.892Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.969Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2376,10 +2380,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1009,
+      "latencyMs": 1152,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2027-01-01T15:32:18.893Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.969Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2414,10 +2418,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 560,
+      "latencyMs": 2037,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2027-01-01T15:32:18.893Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.970Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2432,10 +2436,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 574,
+      "latencyMs": 1068,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2027-01-01T15:32:18.894Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.970Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2450,10 +2454,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 594,
+      "latencyMs": 1094,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2027-01-01T15:32:18.894Z",
+      "lastCheckedAt": "2027-01-01T16:25:16.971Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2468,10 +2472,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 358,
+      "latencyMs": 1213,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.905Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.926Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2503,10 +2507,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 390,
+      "latencyMs": 724,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2027-01-01T15:32:19.906Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2521,12 +2525,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 458,
+      "latencyMs": 307,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.906Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2541,10 +2545,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 561,
+      "latencyMs": 410,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.907Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.929Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2560,10 +2564,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 584,
+      "latencyMs": 445,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.908Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.929Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2579,10 +2583,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 527,
+      "latencyMs": 429,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.908Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.930Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2599,10 +2603,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 747,
+      "latencyMs": 682,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.909Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.930Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2641,10 +2645,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 538,
+      "latencyMs": 565,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.909Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.931Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2683,10 +2687,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 578,
+      "latencyMs": 447,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.910Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.932Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2702,10 +2706,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 682,
+      "latencyMs": 574,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2027-01-01T15:32:19.910Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.932Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2721,10 +2725,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 645,
+      "latencyMs": 566,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2027-01-01T15:32:19.911Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.933Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2741,10 +2745,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 712,
+      "latencyMs": 683,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2027-01-01T15:32:19.911Z",
+      "lastCheckedAt": "2027-01-01T16:25:19.933Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2759,10 +2763,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 275,
+      "latencyMs": 244,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.656Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.139Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2779,10 +2783,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 47,
+      "latencyMs": 27,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2027-01-01T15:32:20.657Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.140Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2797,10 +2801,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 42,
+      "latencyMs": 32,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2027-01-01T15:32:20.658Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.141Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2815,10 +2819,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 121,
+      "latencyMs": 68,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.658Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.141Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2834,10 +2838,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 360,
+      "latencyMs": 826,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.659Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.142Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2853,10 +2857,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 406,
+      "latencyMs": 223,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.659Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.142Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2872,10 +2876,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 474,
+      "latencyMs": 973,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.660Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.143Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2890,10 +2894,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 836,
+      "latencyMs": 786,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2027-01-01T15:32:20.660Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.143Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2909,10 +2913,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 577,
+      "latencyMs": 364,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.661Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.144Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2928,10 +2932,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 634,
+      "latencyMs": 450,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.661Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.144Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2947,10 +2951,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 612,
+      "latencyMs": 410,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2027-01-01T15:32:20.662Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.145Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2965,10 +2969,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 532,
+      "latencyMs": 525,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2027-01-01T15:32:20.662Z",
+      "lastCheckedAt": "2027-01-01T16:25:21.145Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2984,10 +2988,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 282,
+      "latencyMs": 231,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2027-01-01T15:32:21.496Z",
+      "lastCheckedAt": "2027-01-01T16:25:22.117Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3025,10 +3029,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 305,
+      "latencyMs": 277,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2027-01-01T15:32:21.497Z",
+      "lastCheckedAt": "2027-01-01T16:25:22.117Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3045,10 +3049,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 303,
+      "latencyMs": 405,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2027-01-01T15:32:21.498Z",
+      "lastCheckedAt": "2027-01-01T16:25:22.118Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3064,10 +3068,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 547,
+      "latencyMs": 457,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2027-01-01T15:32:21.498Z",
+      "lastCheckedAt": "2027-01-01T16:25:22.119Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3083,10 +3087,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 370,
+      "latencyMs": 425,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2027-01-01T15:32:21.499Z",
+      "lastCheckedAt": "2027-01-01T16:25:22.119Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3227,7 +3231,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -3264,7 +3268,7 @@
       "firstDetectedAt": "2026-12-31T21:58:35.921-08:00",
       "acknowledgedAt": "2026-12-31T21:58:35.921-08:00",
       "resolvedAt": null,
-      "blastRadius": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+      "blastRadius": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
       "statedRootCause": "Undisclosed",
       "upstreamProviders": [
         "AWS"
@@ -3281,21 +3285,19 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3331,17 +3333,15 @@
       "severityScore": 81,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3429,7 +3429,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3492,17 +3492,15 @@
       "severityScore": 46,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3538,17 +3536,15 @@
       "severityScore": 46,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3798,17 +3794,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3840,21 +3834,19 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3885,17 +3877,15 @@
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4022,7 +4012,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -4216,23 +4206,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -4467,17 +4463,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4513,17 +4507,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4625,17 +4617,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4793,17 +4783,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4972,7 +4960,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -5044,23 +5032,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -5269,17 +5263,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5316,23 +5308,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -5423,17 +5421,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5469,17 +5465,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5868,17 +5862,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5914,17 +5906,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5960,17 +5950,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6003,27 +5991,33 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -6114,17 +6108,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6160,17 +6152,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6206,17 +6196,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6286,17 +6274,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6333,23 +6319,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -6474,17 +6466,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6521,23 +6511,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -6624,17 +6620,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6783,17 +6777,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6908,7 +6900,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -6945,17 +6937,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6991,17 +6981,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7034,27 +7022,33 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -7416,23 +7410,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -7542,7 +7542,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -7593,7 +7593,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -7785,17 +7785,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7864,17 +7862,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7910,17 +7906,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8020,17 +8014,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8063,27 +8055,33 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -8231,23 +8229,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -8283,17 +8287,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8393,7 +8395,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -8458,17 +8460,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8679,17 +8679,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8759,23 +8757,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -8840,17 +8844,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8919,17 +8921,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8965,17 +8965,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9065,17 +9063,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9108,27 +9104,33 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -9318,23 +9320,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -9491,17 +9499,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9537,17 +9543,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9579,7 +9583,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -9616,17 +9620,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9690,17 +9692,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9874,17 +9874,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10045,7 +10043,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -10115,17 +10113,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10423,23 +10419,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -10476,23 +10478,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -10572,17 +10580,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10618,17 +10624,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10664,17 +10668,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11057,23 +11059,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -11253,23 +11261,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -11305,17 +11319,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11351,17 +11363,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11480,17 +11490,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11622,17 +11630,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11664,7 +11670,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11701,17 +11707,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798796049073",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Delays from Twilio to T-Mobile United States",
-        "currentText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "receipt"
-        ],
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
         "removedTerms": [],
-        "detectedAt": "2027-01-01T09:34:09.073Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11771,7 +11775,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11799,7 +11803,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -11827,7 +11831,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11898,23 +11902,29 @@
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     },
@@ -11946,7 +11956,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12046,7 +12056,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 44,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12074,7 +12084,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12102,7 +12112,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12130,7 +12140,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12158,7 +12168,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12186,7 +12196,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12219,7 +12229,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 53,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12252,7 +12262,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12280,7 +12290,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12315,7 +12325,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12343,7 +12353,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12371,7 +12381,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12399,7 +12409,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12427,7 +12437,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12455,7 +12465,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12489,32 +12499,102 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-01T15:32:14.909Z",
+      "updatedAt": "2027-01-01T16:25:06.842Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
-        "id": "diff-svc-note-kraken-1798721669750",
+        "id": "diff-svc-note-kraken-1798820706842",
         "entityId": "kraken",
         "entityName": "Kraken Exchange",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — TAC (TAC) - The Open Network Funding Delays",
-        "currentText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+        "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
         "addedTerms": [
-          "gno",
-          "land",
-          "gnot"
+          "brazilian",
+          "real",
+          "brl",
+          "mexican",
+          "peso",
+          "mxn",
+          "argentine",
+          "ars"
         ],
         "removedTerms": [
-          "tac",
-          "open",
-          "network"
+          "gno",
+          "land",
+          "gnot",
+          "delays"
         ],
-        "detectedAt": "2026-12-31T12:54:29.750Z",
+        "detectedAt": "2027-01-01T16:25:06.842Z",
         "sourceUrl": "https://status.kraken.com/"
       }
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-kraken-1798820706842",
+      "entityId": "kraken",
+      "entityName": "Kraken Exchange",
+      "field": "statusNote",
+      "previousText": "Partially Degraded Service — Gno.land (GNOT) Funding Delays",
+      "currentText": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+      "addedTerms": [
+        "brazilian",
+        "real",
+        "brl",
+        "mexican",
+        "peso",
+        "mxn",
+        "argentine",
+        "ars"
+      ],
+      "removedTerms": [
+        "gno",
+        "land",
+        "gnot",
+        "delays"
+      ],
+      "detectedAt": "2027-01-01T16:25:06.842Z",
+      "sourceUrl": "https://status.kraken.com/"
+    },
+    {
+      "id": "diff-svc-title-kraken-1798820706842",
+      "entityId": "kraken",
+      "entityName": "Kraken Exchange",
+      "field": "incidentTitle",
+      "previousText": "Gno.land (GNOT) Funding Delays",
+      "currentText": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+      "addedTerms": [
+        "brazilian",
+        "real",
+        "brl",
+        "mexican",
+        "peso",
+        "mxn",
+        "argentine",
+        "ars"
+      ],
+      "removedTerms": [
+        "gno",
+        "land",
+        "gnot",
+        "delays"
+      ],
+      "detectedAt": "2027-01-01T16:25:06.842Z",
+      "sourceUrl": "https://status.kraken.com/"
+    },
+    {
+      "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798820706842",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "blastRadius",
+      "previousText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+      "currentText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+      "addedTerms": [],
+      "removedTerms": [],
+      "detectedAt": "2027-01-01T16:25:06.842Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
     {
       "id": "diff-svc-note-notion-1798811417771",
       "entityId": "notion",
@@ -13780,96 +13860,6 @@
       ],
       "detectedAt": "2026-12-31T10:28:03.052Z",
       "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-twilio-1798706292063",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
-      "currentText": "Partially Degraded Service — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
-      "addedTerms": [
-        "voice",
-        "call",
-        "audio",
-        "quality",
-        "degradation",
-        "between",
-        "phone",
-        "numbers"
-      ],
-      "removedTerms": [
-        "sms",
-        "delivery",
-        "delays",
-        "failures",
-        "subset",
-        "alphanumeric",
-        "long",
-        "codes"
-      ],
-      "detectedAt": "2026-12-31T08:38:12.063Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-title-twilio-1798706292063",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "incidentTitle",
-      "previousText": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
-      "currentText": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
-      "addedTerms": [
-        "voice",
-        "call",
-        "audio",
-        "quality",
-        "degradation",
-        "between",
-        "phone",
-        "numbers"
-      ],
-      "removedTerms": [
-        "sms",
-        "delivery",
-        "delays",
-        "failures",
-        "subset",
-        "alphanumeric",
-        "long",
-        "codes"
-      ],
-      "detectedAt": "2026-12-31T08:38:12.063Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-twilio-1798702995567",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "statusNote",
-      "previousText": "All Systems Operational — Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
-      "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
-      "addedTerms": [
-        "partially",
-        "degraded",
-        "service",
-        "sms",
-        "delivery",
-        "delays",
-        "failures",
-        "subset"
-      ],
-      "removedTerms": [
-        "systems",
-        "operational",
-        "voice",
-        "call",
-        "audio",
-        "quality",
-        "degradation",
-        "between"
-      ],
-      "detectedAt": "2026-12-31T07:43:15.567Z",
-      "sourceUrl": "https://status.twilio.com/"
     }
   ],
   "secFilings": [
@@ -14279,11 +14269,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 46855,
-      "capacityMw": 79350,
+      "demandMw": 47718,
+      "capacityMw": 79789,
       "forecastMw": null,
-      "reserveMarginPct": 41,
-      "observedAt": "2027-01-01 09:30:00-0600"
+      "reserveMarginPct": 40.2,
+      "observedAt": "2027-01-01 10:20:00-0600"
     },
     {
       "id": "caiso",
@@ -14299,11 +14289,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 20800,
+      "demandMw": 21707,
       "capacityMw": null,
-      "forecastMw": 20677,
+      "forecastMw": 21252,
       "reserveMarginPct": null,
-      "observedAt": "Today 07:15 PT"
+      "observedAt": "Today 08:15 PT"
     },
     {
       "id": "nyiso",
@@ -14318,11 +14308,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 14682,
+      "demandMw": 14474,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "01/01/2027 10:15:00 ET"
+      "observedAt": "01/01/2027 11:10:00 ET"
     },
     {
       "id": "spp",
@@ -14346,12 +14336,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 31311,
+      "demandMw": 31426,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 4,232 MW · Gas 14,913 MW · Coal 8,140 MW · Nuclear 2,039 MW",
-      "observedAt": "2027-01-01T15:30:00Z"
+      "fuelSummary": "Wind 3,362 MW · Gas 15,238 MW · Coal 8,095 MW · Nuclear 2,041 MW",
+      "observedAt": "2027-01-01T16:20:00Z"
     },
     {
       "id": "pjm",
@@ -14489,9 +14479,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 5260,
-      "gageHeightFt": 7.1,
-      "observedAt": "2027-01-01T15:00:00+00:00",
+      "dischargeCfs": 5290,
+      "gageHeightFt": 7.11,
+      "observedAt": "2027-01-01T16:00:00+00:00",
       "reachable": true
     },
     {
@@ -14503,9 +14493,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 47800,
-      "gageHeightFt": 109.85,
-      "observedAt": "2027-01-01T14:15:00+00:00",
+      "dischargeCfs": 47700,
+      "gageHeightFt": 109.86,
+      "observedAt": "2027-01-01T15:15:00+00:00",
       "reachable": true
     },
     {
@@ -14517,9 +14507,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01646500/",
       "lat": 38.949,
       "lng": -77.127,
-      "dischargeCfs": 32100,
-      "gageHeightFt": 5.83,
-      "observedAt": "2027-01-01T13:50:00+00:00",
+      "dischargeCfs": 31600,
+      "gageHeightFt": 5.79,
+      "observedAt": "2027-01-01T15:50:00+00:00",
       "reachable": true
     },
     {
@@ -14531,9 +14521,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/08074500/",
       "lat": 29.775,
       "lng": -95.397,
-      "dischargeCfs": 77,
-      "gageHeightFt": 8.14,
-      "observedAt": "2027-01-01T14:45:00+00:00",
+      "dischargeCfs": 74,
+      "gageHeightFt": 8.12,
+      "observedAt": "2027-01-01T15:45:00+00:00",
       "reachable": true
     },
     {
@@ -14560,8 +14550,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 127000,
-      "gageHeightFt": 2.81,
-      "observedAt": "2027-01-01T15:00:00+00:00",
+      "gageHeightFt": 2.85,
+      "observedAt": "2027-01-01T16:00:00+00:00",
       "reachable": true
     },
     {
@@ -14588,8 +14578,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.76,
-      "observedAt": "2027-01-01T15:15:00+00:00",
+      "gageHeightFt": 14.78,
+      "observedAt": "2027-01-01T16:15:00+00:00",
       "reachable": true
     }
   ],
@@ -14606,7 +14596,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "DFW",
@@ -14616,11 +14606,11 @@
       "sourceUrl": "https://nasstatus.faa.gov/",
       "lat": 32.8998,
       "lng": -97.0403,
-      "status": "delays",
-      "avgDelayMinutes": 16,
-      "reason": "RWY:Construction",
-      "runwayNotes": "Arrival/departure delays reported · RWY:Construction",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "status": "open",
+      "avgDelayMinutes": 0,
+      "reason": "Normal NAS operations",
+      "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "DEN",
@@ -14634,7 +14624,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "ORD",
@@ -14648,7 +14638,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "LAX",
@@ -14662,7 +14652,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "JFK",
@@ -14676,7 +14666,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "EWR",
@@ -14690,7 +14680,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "LGA",
@@ -14704,7 +14694,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "SFO",
@@ -14718,7 +14708,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "SEA",
@@ -14732,7 +14722,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "MIA",
@@ -14746,7 +14736,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "PHX",
@@ -14760,7 +14750,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "BOS",
@@ -14774,7 +14764,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "DCA",
@@ -14788,7 +14778,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "IAH",
@@ -14802,7 +14792,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "LAS",
@@ -14813,10 +14803,10 @@
       "lat": 36.084,
       "lng": -115.1537,
       "status": "closed",
-      "avgDelayMinutes": 0,
+      "avgDelayMinutes": 139,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "MSP",
@@ -14830,7 +14820,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     },
     {
       "code": "DTW",
@@ -14844,22 +14834,120 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-01T15:32:15.058Z"
+      "updatedAt": "2027-01-01T16:25:06.894Z"
     }
   ],
   "easBroadcasts": [
     {
-      "id": "eas-nws-nws-cc8fec839babe5d8871c10dc0011",
+      "id": "eas-nws-nws-b8fa5b9d80df150748ef14e00011",
       "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued January 1 at 7:13AM PST until January 1 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headline": "High Wind Watch issued January 1 at 9:20AM MST until January 3 at 6:00PM MST by NWS Albuquerque NM",
+      "originator": "NWS Albuquerque NM",
+      "severity": "high",
+      "stateCode": "NM",
+      "areaDesc": "East Slopes Sangre de Cristo Mountains,  Central Highlands",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T09:20:00-07:00",
+      "expiresAt": "2027-01-02T01:00:00-07:00",
+      "instruction": "Monitor the latest forecasts and warnings for updates.\n\nFasten loose objects or shelter objects in a safe location prior to\nthe onset of winds.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-8ba602f391af0167a8d3d6a30011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued January 1 at 8:17AM PST until January 1 at 11:15AM PST by NWS San Diego CA",
+      "originator": "NWS San Diego CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Orange, CA,  Riverside, CA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T08:17:00-08:00",
+      "expiresAt": "2027-01-01T11:15:00-08:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-b79b6ceb17cd37431ec4309e0011",
+      "eventCode": "SVR",
+      "headline": "Special Marine Warning issued January 1 at 8:14AM PST until January 1 at 10:15AM PST by NWS San Diego CA",
+      "originator": "NWS San Diego CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm,  Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T08:14:00-08:00",
+      "expiresAt": "2027-01-01T10:15:00-08:00",
+      "instruction": "Move to safe harbor until hazardous weather passes.\n\nSeek safe shelter, mariners can expect gusty winds and increasing\nwaves.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-d9fb0c999c5ce4dc01ad82d60011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued January 1 at 8:11AM PST until January 1 at 11:15AM PST by NWS San Diego CA",
+      "originator": "NWS San Diego CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "San Bernardino, CA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T08:11:00-08:00",
+      "expiresAt": "2027-01-01T11:15:00-08:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMove away from recently burned areas. Life-threatening flooding of\ncreeks, roads and normally dry arroyos is likely. The heavy rains\nwill likely trigger rockslides,",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-7b78ff418ebfe2b94b951cf00011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued January 1 at 8:08AM PST until January 1 at 11:15AM PST by NWS Hanford CA",
+      "originator": "NWS Hanford CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Fresno, CA,  Madera, CA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T08:08:00-08:00",
+      "expiresAt": "2027-01-01T11:15:00-08:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-0fa4d3867c87c9c85b4964650011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued January 1 at 7:59AM PST until January 1 at 11:00AM PST by NWS Los Angeles/Oxnard CA",
       "originator": "NWS Los Angeles/Oxnard CA",
       "severity": "high",
       "stateCode": "CA",
       "areaDesc": "Los Angeles, CA",
       "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T07:13:00-08:00",
-      "expiresAt": "2027-01-01T08:00:00-08:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nA Tornado Watch remains in effect until 1200 PM PST Friday for a\nportion of southwest California.",
+      "issuedAt": "2027-01-01T07:59:00-08:00",
+      "expiresAt": "2027-01-01T11:00:00-08:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate r",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-002752bf7007a4602740456e0011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued January 1 at 7:54AM PST until January 1 at 11:00AM PST by NWS Los Angeles/Oxnard CA",
+      "originator": "NWS Los Angeles/Oxnard CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Los Angeles, CA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T07:54:00-08:00",
+      "expiresAt": "2027-01-01T11:00:00-08:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate r",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-9c6dde4d70e402e561be05bb0011",
+      "eventCode": "FFW",
+      "headline": "Flash Flood Warning issued January 1 at 7:51AM PST until January 1 at 10:45AM PST by NWS San Diego CA",
+      "originator": "NWS San Diego CA",
+      "severity": "high",
+      "stateCode": "CA",
+      "areaDesc": "Orange, CA,  San Bernardino, CA",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T07:51:00-08:00",
+      "expiresAt": "2027-01-01T10:45:00-08:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
       "sourceUrl": "http://www.weather.gov"
     },
     {
@@ -14933,20 +15021,6 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-b4c5f3e945179a4cfc3e1add0011",
-      "eventCode": "SVR",
-      "headline": "Severe Thunderstorm Warning issued January 1 at 6:29AM PST until January 1 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
-      "originator": "NWS Los Angeles/Oxnard CA",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Los Angeles, CA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T06:29:00-08:00",
-      "expiresAt": "2027-01-01T08:00:00-08:00",
-      "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nA Tornado Watch remains in effect until 1200 PM PST Friday for a\nportion of southwest California.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
       "id": "eas-nws-nws-db15cea2cf392c752a722f540022",
       "eventCode": "WSW",
       "headline": "Winter Storm Warning issued January 1 at 5:20AM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
@@ -14959,94 +15033,10 @@
       "expiresAt": "2027-01-01T16:00:00-09:00",
       "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency.",
       "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-4e63a617e1e75548616d80780011",
-      "eventCode": "FFW",
-      "headline": "Flash Flood Warning issued January 1 at 6:14AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "originator": "NWS Los Angeles/Oxnard CA",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Ventura, CA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T06:14:00-08:00",
-      "expiresAt": "2027-01-01T10:00:00-08:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-9cbf5a7a7310973e75958d460011",
-      "eventCode": "FFW",
-      "headline": "Flash Flood Warning issued January 1 at 6:10AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "originator": "NWS Los Angeles/Oxnard CA",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Los Angeles, CA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T06:10:00-08:00",
-      "expiresAt": "2027-01-01T10:00:00-08:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-f2b2341a0bed2e6ae40980060011",
-      "eventCode": "SVR",
-      "headline": "Special Marine Warning issued January 1 at 5:51AM PST until January 1 at 7:45AM PST by NWS Los Angeles/Oxnard CA",
-      "originator": "NWS Los Angeles/Oxnard CA",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T05:51:00-08:00",
-      "expiresAt": "2027-01-01T07:45:00-08:00",
-      "instruction": "Move to safe harbor until hazardous weather passes.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-57f0ec6649b25b7eb5a9d8390012",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Warning issued January 1 at 3:14AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "originator": "NWS Hanford CA",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Yosemite NP outside of the valley,  Upper San Joaquin River",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T03:14:00-08:00",
-      "expiresAt": "2027-01-01T12:00:00-08:00",
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-2fdb03d565b5bb38211f7a380012",
-      "eventCode": "WSW",
-      "headline": "Winter Storm Warning issued January 1 at 3:03AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "originator": "NWS Las Vegas NV",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Eastern Sierra Slopes of Inyo County",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T03:03:00-08:00",
-      "expiresAt": "2027-01-01T15:15:00-08:00",
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
-      "id": "eas-nws-nws-92f678b8916f9ab368c5d3be0011",
-      "eventCode": "TOR",
-      "headline": "Tornado Watch issued January 1 at 2:47AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
-      "originator": "NWS Los Angeles/Oxnard CA",
-      "severity": "critical",
-      "stateCode": "CA",
-      "areaDesc": "Los Angeles, CA,  Santa Barbara, CA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T02:47:00-08:00",
-      "expiresAt": "2027-01-01T12:00:00-08:00",
-      "instruction": "Follow official NOAA National Weather Service and local emergency management guidance.",
-      "sourceUrl": "http://www.weather.gov"
     }
   ],
   "spaceWeather": {
-    "observedAt": "2027-01-01 15:30:00 UTC",
+    "observedAt": "2027-01-01 16:22:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
