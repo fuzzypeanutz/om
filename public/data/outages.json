@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-02T12:03:30.738Z",
+  "timestamp": "2027-01-02T12:50:50.137Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
     "nws": true,
     "faa": true,
-    "eonet": true,
+    "eonet": false,
     "usgsWater": true,
     "usgsQuakes": true,
     "ioda": true,
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2027-01-02T12:03:30.822Z",
-      "startedAt": "2027-01-02T12:03:30.822Z",
+      "updatedAt": "2027-01-02T12:50:50.171Z",
+      "startedAt": "2027-01-02T12:50:50.171Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2027-01-02T12:03:30.822Z",
-      "startedAt": "2027-01-02T12:03:30.822Z",
+      "updatedAt": "2027-01-02T12:50:50.171Z",
+      "startedAt": "2027-01-02T12:50:50.171Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -210,14 +210,14 @@
       }
     },
     {
-      "id": "nws-42369611b2092aaf9299ff450021",
+      "id": "nws-42369611b2092aaf9299ff450011",
       "title": "High Wind Watch — NM",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "NM",
       "stateName": "New Mexico",
-      "location": "East Slopes Sacramento Mountains Below 7500 Feet",
+      "location": "Sacramento Mountains Above 7500 Feet",
       "lat": 34.840515,
       "lng": -106.248482,
       "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation.",
@@ -234,14 +234,14 @@
       }
     },
     {
-      "id": "nws-42369611b2092aaf9299ff450011",
+      "id": "nws-42369611b2092aaf9299ff450021",
       "title": "High Wind Watch — NM",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "NM",
       "stateName": "New Mexico",
-      "location": "Sacramento Mountains Above 7500 Feet",
+      "location": "East Slopes Sacramento Mountains Below 7500 Feet",
       "lat": 34.840515,
       "lng": -106.248482,
       "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation.",
@@ -423,336 +423,6 @@
         "Certainty": "Observed",
         "Urgency": "Past",
         "Severity": "Severe"
-      }
-    },
-    {
-      "id": "eonet-EONET_27375",
-      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "LA",
-      "stateName": "Louisiana",
-      "location": "Louisiana (31.12°N, 93.79°W)",
-      "lat": 31.12416667,
-      "lng": -93.79166667,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Louisiana.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27375).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510",
-      "updatedAt": "2026-12-19T11:11:00Z",
-      "startedAt": "2026-12-19T11:11:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "31.12, -93.79"
-      }
-    },
-    {
-      "id": "eonet-EONET_27297",
-      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "LA",
-      "stateName": "Louisiana",
-      "location": "Louisiana (29.69°N, 93.94°W)",
-      "lat": 29.692123,
-      "lng": -93.939825,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Louisiana.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27297).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061",
-      "updatedAt": "2026-12-15T16:30:00Z",
-      "startedAt": "2026-12-15T16:30:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.69, -93.94"
-      }
-    },
-    {
-      "id": "eonet-EONET_27298",
-      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (28.91°N, 95.57°W)",
-      "lat": 28.91415,
-      "lng": -95.566083,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27298).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011",
-      "updatedAt": "2026-12-15T13:49:00Z",
-      "startedAt": "2026-12-15T13:49:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "28.91, -95.57"
-      }
-    },
-    {
-      "id": "eonet-EONET_27299",
-      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (28.76°N, 95.82°W)",
-      "lat": 28.761167,
-      "lng": -95.822778,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27299).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020",
-      "updatedAt": "2026-12-15T13:49:00Z",
-      "startedAt": "2026-12-15T13:49:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "28.76, -95.82"
-      }
-    },
-    {
-      "id": "eonet-EONET_27300",
-      "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (29.10°N, 95.27°W)",
-      "lat": 29.098483,
-      "lng": -95.271117,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27300).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000040",
-      "updatedAt": "2026-12-15T13:48:00Z",
-      "startedAt": "2026-12-15T13:48:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.10, -95.27"
-      }
-    },
-    {
-      "id": "eonet-EONET_27421",
-      "title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CO",
-      "stateName": "Colorado",
-      "location": "Colorado (38.00°N, 106.52°W)",
-      "lat": 38.001956,
-      "lng": -106.524031,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27421).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001976",
-      "updatedAt": "2026-12-15T10:30:00Z",
-      "startedAt": "2026-12-15T10:30:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "38.00, -106.52"
-      }
-    },
-    {
-      "id": "eonet-EONET_27422",
-      "title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CO",
-      "stateName": "Colorado",
-      "location": "Colorado (38.03°N, 106.37°W)",
-      "lat": 38.032249,
-      "lng": -106.37187,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27422).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001975",
-      "updatedAt": "2026-12-14T12:10:00Z",
-      "startedAt": "2026-12-14T12:10:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "38.03, -106.37"
-      }
-    },
-    {
-      "id": "eonet-EONET_27140",
-      "title": "Wildfire Marsh 2, Yuma, Arizona",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "AZ",
-      "stateName": "Arizona",
-      "location": "Arizona (32.87°N, 114.46°W)",
-      "lat": 32.871133,
-      "lng": -114.455283,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Arizona.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27140).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
-      "updatedAt": "2026-12-11T07:03:00Z",
-      "startedAt": "2026-12-11T07:03:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "32.87, -114.46"
-      }
-    },
-    {
-      "id": "eonet-EONET_27141",
-      "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.42°N, 117.21°W)",
-      "lat": 48.41652,
-      "lng": -117.206955,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27141).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001073",
-      "updatedAt": "2026-12-10T11:47:00Z",
-      "startedAt": "2026-12-10T11:47:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.42, -117.21"
-      }
-    },
-    {
-      "id": "eonet-EONET_27005",
-      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.81°N, 117.53°W)",
-      "lat": 48.808126,
-      "lng": -117.531232,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27005).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077",
-      "updatedAt": "2026-12-08T12:38:00Z",
-      "startedAt": "2026-12-08T12:38:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.81, -117.53"
-      }
-    },
-    {
-      "id": "eonet-EONET_27142",
-      "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CO",
-      "stateName": "Colorado",
-      "location": "Colorado (37.51°N, 106.60°W)",
-      "lat": 37.509806,
-      "lng": -106.603477,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Colorado.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27142).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001966",
-      "updatedAt": "2026-12-08T11:07:00Z",
-      "startedAt": "2026-12-08T11:07:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "37.51, -106.60"
-      }
-    },
-    {
-      "id": "eonet-EONET_27006",
-      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "TX",
-      "stateName": "Texas",
-      "location": "Texas (29.15°N, 95.26°W)",
-      "lat": 29.15425,
-      "lng": -95.2637,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Texas.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27006).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444",
-      "updatedAt": "2026-12-07T09:39:00Z",
-      "startedAt": "2026-12-07T09:39:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "29.15, -95.26"
-      }
-    },
-    {
-      "id": "eonet-EONET_27295",
-      "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "ID",
-      "stateName": "Idaho",
-      "location": "Idaho (44.14°N, 116.19°W)",
-      "lat": 44.140261,
-      "lng": -116.191438,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Idaho.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27295).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366",
-      "updatedAt": "2026-12-07T09:36:00Z",
-      "startedAt": "2026-12-07T09:36:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "44.14, -116.19"
-      }
-    },
-    {
-      "id": "eonet-EONET_27008",
-      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "WA",
-      "stateName": "Washington",
-      "location": "Washington (48.45°N, 117.21°W)",
-      "lat": 48.44989,
-      "lng": -117.212877,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Washington.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27008).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072",
-      "updatedAt": "2026-12-03T12:56:00Z",
-      "startedAt": "2026-12-03T12:56:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "48.45, -117.21"
-      }
-    },
-    {
-      "id": "eonet-EONET_27009",
-      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
-      "category": "fires",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "KY",
-      "stateName": "Kentucky",
-      "location": "Kentucky (37.09°N, 83.51°W)",
-      "lat": 37.0913,
-      "lng": -83.505467,
-      "summary": "NASA EONET satellite-confirmed open wildfire in Kentucky.",
-      "details": "Live wildfire event reported by NASA Earth Observatory Natural Event Tracker (EONET_27009).",
-      "source": "NASA EONET / NIFC",
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340",
-      "updatedAt": "2026-12-02T16:21:00Z",
-      "startedAt": "2026-12-02T16:21:00Z",
-      "metrics": {
-        "Detection": "Satellite / NIFC",
-        "Coordinates": "37.09, -83.51"
       }
     },
     {
@@ -1088,10 +758,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 157,
+      "latencyMs": 1070,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2027-01-02T12:03:31.248Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.209Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1106,10 +776,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 206,
+      "latencyMs": 876,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2027-01-02T12:03:31.249Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.210Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1124,10 +794,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 198,
+      "latencyMs": 960,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.249Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.210Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1142,12 +812,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 273,
+      "latencyMs": 1047,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.251Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.211Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1183,12 +853,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 463,
+      "latencyMs": 1250,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.251Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.212Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1203,12 +873,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 463,
+      "latencyMs": 1245,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.251Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.212Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1223,10 +893,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 461,
+      "latencyMs": 1196,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.252Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.212Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1242,10 +912,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 464,
+      "latencyMs": 1307,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.252Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.213Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1260,10 +930,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 329,
+      "latencyMs": 1338,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.252Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.213Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1279,10 +949,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 561,
+      "latencyMs": 1491,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.253Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.213Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1298,10 +968,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 462,
+      "latencyMs": 1446,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.253Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.213Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1333,12 +1003,12 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 487,
+      "latencyMs": 1515,
       "activeIncidentTitle": "Postgres PITR restores and logical backups not working in all regions",
       "activeIncidentStartedAt": "2026-12-31T19:06:31.065Z",
       "statusNote": "All Systems Operational — Postgres PITR restores and logical backups not working in all regions",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.253Z",
+      "lastCheckedAt": "2027-01-02T12:50:50.214Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1379,10 +1049,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 234,
+      "latencyMs": 354,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2027-01-02T12:03:31.814Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.730Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1399,12 +1069,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 345,
+      "latencyMs": 653,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.815Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.730Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1421,10 +1091,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 172,
+      "latencyMs": 236,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.815Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.731Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1440,10 +1110,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 248,
+      "latencyMs": 431,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.816Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.731Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1459,10 +1129,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 264,
+      "latencyMs": 333,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2027-01-02T12:03:31.816Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.731Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1478,10 +1148,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 298,
+      "latencyMs": 490,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2027-01-02T12:03:31.817Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.732Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1497,10 +1167,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 303,
+      "latencyMs": 518,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.817Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.732Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1516,10 +1186,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 238,
+      "latencyMs": 460,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.817Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.732Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1534,10 +1204,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 212,
+      "latencyMs": 424,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.818Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.732Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1552,10 +1222,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 363,
+      "latencyMs": 624,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.818Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.733Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1571,10 +1241,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 335,
+      "latencyMs": 639,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.819Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.733Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1589,12 +1259,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 331,
+      "latencyMs": 747,
       "activeIncidentTitle": "Treasury Prime Sandbox Unavailable",
       "activeIncidentStartedAt": "2026-12-21T16:58:24.836Z",
       "statusNote": "All Systems Operational — Treasury Prime Sandbox Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2027-01-02T12:03:31.819Z",
+      "lastCheckedAt": "2027-01-02T12:50:51.734Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1627,10 +1297,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 284,
+      "latencyMs": 304,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2027-01-02T12:03:32.182Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.482Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1645,10 +1315,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 251,
+      "latencyMs": 328,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.183Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.483Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1663,10 +1333,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 264,
+      "latencyMs": 405,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.183Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.483Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1681,10 +1351,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 277,
+      "latencyMs": 401,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2027-01-02T12:03:32.184Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.483Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1699,12 +1369,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 365,
+      "latencyMs": 427,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.184Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.484Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1720,10 +1390,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 315,
+      "latencyMs": 507,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.184Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.484Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1739,12 +1409,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 358,
+      "latencyMs": 710,
       "activeIncidentTitle": "Outage on US device orders",
       "activeIncidentStartedAt": "2026-12-30T22:15:26.258Z",
       "statusNote": "All Systems Operational — Outage on US device orders",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.185Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.484Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1759,10 +1429,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 307,
+      "latencyMs": 615,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.185Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.485Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1778,10 +1448,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 358,
+      "latencyMs": 650,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.185Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.485Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1796,10 +1466,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 436,
+      "latencyMs": 665,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.186Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.486Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1815,10 +1485,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 443,
+      "latencyMs": 749,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.186Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.486Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1833,10 +1503,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 368,
+      "latencyMs": 734,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.186Z",
+      "lastCheckedAt": "2027-01-02T12:50:52.486Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1852,12 +1522,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 114,
+      "latencyMs": 212,
       "activeIncidentTitle": "Delayed Sends & Receives - VARA",
       "activeIncidentStartedAt": "2027-01-01T21:44:50.022-08:00",
       "statusNote": "All Systems Operational — Delayed Sends & Receives - VARA",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.629Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.235Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1889,12 +1559,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 250,
+      "latencyMs": 347,
       "activeIncidentTitle": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "activeIncidentStartedAt": "2026-12-23T11:39:39.892Z",
       "statusNote": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.630Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.236Z",
       "reachable": true,
       "severityScore": 76,
       "severityTier": "high",
@@ -1934,41 +1604,25 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 336,
+      "latencyMs": 278,
       "activeIncidentTitle": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
       "activeIncidentStartedAt": "2026-12-31T21:58:35.921-08:00",
       "statusNote": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.630Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.236Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -1982,10 +1636,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 245,
+      "latencyMs": 397,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.631Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.237Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2019,12 +1673,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 256,
+      "latencyMs": 398,
       "activeIncidentTitle": "December 27: API errors and portal sign-in disruption",
       "activeIncidentStartedAt": "2026-12-28T18:25:44Z",
       "statusNote": "All Systems Operational — December 27: API errors and portal sign-in disruption",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.631Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.237Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2039,10 +1693,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 400,
+      "latencyMs": 507,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.631Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.237Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2058,10 +1712,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 271,
+      "latencyMs": 526,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2027-01-02T12:03:32.632Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.237Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2077,10 +1731,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 416,
+      "latencyMs": 793,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2027-01-02T12:03:32.632Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.238Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2096,10 +1750,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 517,
+      "latencyMs": 954,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2027-01-02T12:03:32.632Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.238Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2134,10 +1788,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 390,
+      "latencyMs": 600,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2027-01-02T12:03:32.632Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.238Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2152,10 +1806,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 408,
+      "latencyMs": 664,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2027-01-02T12:03:32.633Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.238Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2170,10 +1824,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 321,
+      "latencyMs": 654,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2027-01-02T12:03:32.633Z",
+      "lastCheckedAt": "2027-01-02T12:50:53.239Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2188,10 +1842,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 270,
+      "latencyMs": 291,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.150Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.193Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2207,10 +1861,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 273,
+      "latencyMs": 445,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2027-01-02T12:03:33.151Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.194Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2225,12 +1879,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 289,
+      "latencyMs": 381,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.151Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.194Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2245,10 +1899,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 334,
+      "latencyMs": 517,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.152Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.195Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2264,10 +1918,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 367,
+      "latencyMs": 568,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.152Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.195Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2283,10 +1937,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 313,
+      "latencyMs": 526,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.153Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.195Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2303,10 +1957,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 316,
+      "latencyMs": 637,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.153Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.196Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2345,37 +1999,14 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 263,
+      "latencyMs": 613,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.153Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.196Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-cursor-1798737608448",
-        "entityId": "cursor",
-        "entityName": "Cursor AI IDE",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "partially",
-          "degraded",
-          "service",
-          "sign-in",
-          "failing",
-          "paid",
-          "users",
-          "grok"
-        ],
-        "detectedAt": "2026-12-31T17:20:08.448Z",
-        "sourceUrl": "https://status.cursor.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "perplexity",
@@ -2387,10 +2018,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 390,
+      "latencyMs": 591,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.154Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.197Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2406,10 +2037,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 357,
+      "latencyMs": 671,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2027-01-02T12:03:33.154Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.197Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2425,10 +2056,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 355,
+      "latencyMs": 663,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.154Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.197Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2445,10 +2076,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 390,
+      "latencyMs": 783,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2027-01-02T12:03:33.154Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.198Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2463,10 +2094,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 253,
+      "latencyMs": 262,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.545Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.982Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2483,10 +2114,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 34,
+      "latencyMs": 145,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2027-01-02T12:03:33.545Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.982Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2501,10 +2132,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 199,
+      "latencyMs": 85,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2027-01-02T12:03:33.546Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.983Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2519,10 +2150,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 49,
+      "latencyMs": 178,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.546Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.983Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2538,10 +2169,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 331,
+      "latencyMs": 333,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.547Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.983Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2557,10 +2188,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 372,
+      "latencyMs": 427,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.547Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.984Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2576,10 +2207,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 340,
+      "latencyMs": 521,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.547Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.984Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2594,10 +2225,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 576,
+      "latencyMs": 743,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2027-01-02T12:03:33.548Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.984Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2613,10 +2244,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 343,
+      "latencyMs": 645,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.548Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.984Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2632,10 +2263,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 385,
+      "latencyMs": 559,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.548Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.985Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2651,10 +2282,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 345,
+      "latencyMs": 615,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2027-01-02T12:03:33.549Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.985Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2669,10 +2300,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 241,
+      "latencyMs": 637,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2027-01-02T12:03:33.549Z",
+      "lastCheckedAt": "2027-01-02T12:50:54.985Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2688,10 +2319,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 241,
+      "latencyMs": 252,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2027-01-02T12:03:34.125Z",
+      "lastCheckedAt": "2027-01-02T12:50:55.727Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2729,10 +2360,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 291,
+      "latencyMs": 304,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2027-01-02T12:03:34.125Z",
+      "lastCheckedAt": "2027-01-02T12:50:55.728Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2749,10 +2380,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 260,
+      "latencyMs": 305,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2027-01-02T12:03:34.125Z",
+      "lastCheckedAt": "2027-01-02T12:50:55.728Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2768,10 +2399,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 308,
+      "latencyMs": 519,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2027-01-02T12:03:34.126Z",
+      "lastCheckedAt": "2027-01-02T12:50:55.728Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2787,10 +2418,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 288,
+      "latencyMs": 429,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2027-01-02T12:03:34.126Z",
+      "lastCheckedAt": "2027-01-02T12:50:55.729Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2871,31 +2502,15 @@
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2928,7 +2543,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3171,7 +2786,7 @@
       "firstDetectedAt": "2026-12-31T21:58:35.921-08:00",
       "acknowledgedAt": "2026-12-31T21:58:35.921-08:00",
       "resolvedAt": "2027-01-01T22:38:16.460Z",
-      "blastRadius": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+      "blastRadius": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
       "statedRootCause": "Undisclosed",
       "upstreamProviders": [
         "AWS"
@@ -3188,35 +2803,19 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3252,31 +2851,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3364,7 +2947,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3427,31 +3010,15 @@
       "severityScore": 46,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3487,31 +3054,15 @@
       "severityScore": 46,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3649,30 +3200,7 @@
       "updatedAt": "2026-12-31T17:20:08.448Z",
       "severityScore": 41,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-cursor-1798737608448",
-        "entityId": "cursor",
-        "entityName": "Cursor AI IDE",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "partially",
-          "degraded",
-          "service",
-          "sign-in",
-          "failing",
-          "paid",
-          "users",
-          "grok"
-        ],
-        "detectedAt": "2026-12-31T17:20:08.448Z",
-        "sourceUrl": "https://status.cursor.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-bandwidth-2d8j4wwwywp9",
@@ -3759,31 +3287,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3819,31 +3331,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3874,31 +3370,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4025,7 +3505,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -4095,30 +3575,7 @@
       "updatedAt": "2026-12-30T19:30:14.986Z",
       "severityScore": 41,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-cursor-1798737608448",
-        "entityId": "cursor",
-        "entityName": "Cursor AI IDE",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "partially",
-          "degraded",
-          "service",
-          "sign-in",
-          "failing",
-          "paid",
-          "users",
-          "grok"
-        ],
-        "detectedAt": "2026-12-31T17:20:08.448Z",
-        "sourceUrl": "https://status.cursor.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-akamai-flyzbt0hwzjd",
@@ -4532,31 +3989,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4592,31 +4033,15 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4718,31 +4143,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4868,31 +4277,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5059,7 +4452,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -5319,30 +4712,7 @@
       "updatedAt": "2026-12-28T19:25:42.013Z",
       "severityScore": 41,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-cursor-1798737608448",
-        "entityId": "cursor",
-        "entityName": "Cursor AI IDE",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "partially",
-          "degraded",
-          "service",
-          "sign-in",
-          "failing",
-          "paid",
-          "users",
-          "grok"
-        ],
-        "detectedAt": "2026-12-31T17:20:08.448Z",
-        "sourceUrl": "https://status.cursor.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-twilio-cj0gzcqn86qh",
@@ -5376,31 +4746,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5548,31 +4902,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5608,31 +4946,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6093,31 +5415,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6153,31 +5459,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6213,31 +5503,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6270,7 +5544,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6385,31 +5659,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6445,31 +5703,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6505,31 +5747,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6615,31 +5841,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6837,31 +6047,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7007,31 +6201,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7199,31 +6377,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7357,7 +6519,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -7394,31 +6556,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7454,31 +6600,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7511,7 +6641,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8092,7 +7222,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -8143,7 +7273,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -8333,31 +7463,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8447,31 +7561,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8507,31 +7605,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8631,31 +7713,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8688,7 +7754,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8750,30 +7816,7 @@
       "updatedAt": "2026-12-21T08:11:16.025Z",
       "severityScore": 38,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-cursor-1798737608448",
-        "entityId": "cursor",
-        "entityName": "Cursor AI IDE",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "partially",
-          "degraded",
-          "service",
-          "sign-in",
-          "failing",
-          "paid",
-          "users",
-          "grok"
-        ],
-        "detectedAt": "2026-12-31T17:20:08.448Z",
-        "sourceUrl": "https://status.cursor.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-zoom-2tv1xzmbqn1k",
@@ -8920,31 +7963,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9044,7 +8071,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9109,31 +8136,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9363,31 +8374,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9565,31 +8560,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9658,31 +8637,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9718,31 +8681,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9832,31 +8779,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9889,7 +8820,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -10300,31 +9231,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10360,31 +9275,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10416,7 +9315,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -10474,31 +9373,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10562,31 +9445,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10758,31 +9625,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10862,30 +9713,7 @@
       "updatedAt": "2026-12-17T22:36:45.484Z",
       "severityScore": 38,
       "severityTier": "elevated",
-      "latestWordingDiff": {
-        "id": "diff-svc-note-cursor-1798737608448",
-        "entityId": "cursor",
-        "entityName": "Cursor AI IDE",
-        "field": "statusNote",
-        "previousText": "Partially Degraded Service — Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
-        "currentText": "All Systems Operational",
-        "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
-          "partially",
-          "degraded",
-          "service",
-          "sign-in",
-          "failing",
-          "paid",
-          "users",
-          "grok"
-        ],
-        "detectedAt": "2026-12-31T17:20:08.448Z",
-        "sourceUrl": "https://status.cursor.com/"
-      }
+      "latestWordingDiff": null
     },
     {
       "id": "auto-square-01MA30Q0QPAB62RBEJ5ARVTPD1",
@@ -10943,7 +9771,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -11013,31 +9841,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11536,31 +10348,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11596,31 +10392,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11656,31 +10436,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12360,31 +11124,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12420,31 +11168,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12563,31 +11295,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12719,31 +11435,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12775,7 +11475,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12812,31 +11512,15 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798889332163",
+        "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
-        "field": "statusNote",
-        "previousText": "All Systems Operational — Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "addedTerms": [
-          "mms",
-          "delivery",
-          "receipt",
-          "delays",
-          "t-mobile",
-          "united",
-          "states"
-        ],
-        "removedTerms": [
-          "voice",
-          "call",
-          "failures",
-          "germany",
-          "subset",
-          "phone",
-          "numbers"
-        ],
-        "detectedAt": "2027-01-02T11:28:52.163Z",
+        "field": "blastRadius",
+        "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+        "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+        "addedTerms": [],
+        "removedTerms": [],
+        "detectedAt": "2027-01-02T12:50:50.137Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12896,7 +11580,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12924,7 +11608,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -12952,7 +11636,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13077,7 +11761,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13214,7 +11898,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 44,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13242,7 +11926,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13270,7 +11954,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13298,7 +11982,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13326,7 +12010,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13354,7 +12038,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13387,7 +12071,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 53,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13420,7 +12104,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13448,7 +12132,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13483,7 +12167,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13511,7 +12195,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13539,7 +12223,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13567,7 +12251,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13595,7 +12279,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13623,7 +12307,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13657,7 +12341,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T12:03:30.738Z",
+      "updatedAt": "2027-01-02T12:50:50.137Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -13689,6 +12373,18 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-inc-blast-auto-twilio-lvw3hcv9t918-1798894250137",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "blastRadius",
+      "previousText": "MMS Long Code, North America, MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America, MMS Toll-Free, North America",
+      "currentText": "MMS Long Code, North America, MMS Short Code, North America, MMS Toll-Free, North America",
+      "addedTerms": [],
+      "removedTerms": [],
+      "detectedAt": "2027-01-02T12:50:50.137Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
     {
       "id": "diff-svc-note-twilio-1798889332163",
       "entityId": "twilio",
@@ -14998,30 +13694,6 @@
       ],
       "detectedAt": "2026-12-31T17:20:08.448Z",
       "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-cursor-1798737608448",
-      "entityId": "cursor",
-      "entityName": "Cursor AI IDE",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
-      "currentText": "All Systems Operational",
-      "addedTerms": [
-        "systems",
-        "operational"
-      ],
-      "removedTerms": [
-        "partially",
-        "degraded",
-        "service",
-        "sign-in",
-        "failing",
-        "paid",
-        "users",
-        "grok"
-      ],
-      "detectedAt": "2026-12-31T17:20:08.448Z",
-      "sourceUrl": "https://status.cursor.com/"
     }
   ],
   "secFilings": [
@@ -15431,11 +14103,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 44300,
-      "capacityMw": 69472,
+      "demandMw": 44880,
+      "capacityMw": 69709,
       "forecastMw": null,
-      "reserveMarginPct": 36.2,
-      "observedAt": "2027-01-02 06:00:00-0600"
+      "reserveMarginPct": 35.6,
+      "observedAt": "2027-01-02 06:45:00-0600"
     },
     {
       "id": "caiso",
@@ -15451,11 +14123,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 19353,
+      "demandMw": 19499,
       "capacityMw": null,
-      "forecastMw": 19243,
+      "forecastMw": 19485,
       "reserveMarginPct": null,
-      "observedAt": "Today 03:45 PT"
+      "observedAt": "Today 04:35 PT"
     },
     {
       "id": "nyiso",
@@ -15470,11 +14142,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 15764,
+      "demandMw": 16254,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "01/02/2027 06:45:00 ET"
+      "observedAt": "01/02/2027 07:35:00 ET"
     },
     {
       "id": "spp",
@@ -15498,12 +14170,12 @@
       "lat": 38.2,
       "lng": -98.4,
       "reachable": true,
-      "demandMw": 29397,
+      "demandMw": 30092,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 11,973 MW · Gas 10,357 MW · Coal 5,050 MW · Nuclear 2,034 MW",
-      "observedAt": "2027-01-02T12:00:00Z"
+      "fuelSummary": "Wind 12,866 MW · Gas 10,130 MW · Coal 5,002 MW · Nuclear 2,041 MW",
+      "observedAt": "2027-01-02T12:50:00Z"
     },
     {
       "id": "pjm",
@@ -15641,9 +14313,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 5290,
-      "gageHeightFt": 7.11,
-      "observedAt": "2027-01-02T11:00:00+00:00",
+      "dischargeCfs": 5340,
+      "gageHeightFt": 7.13,
+      "observedAt": "2027-01-02T12:00:00+00:00",
       "reachable": true
     },
     {
@@ -15655,9 +14327,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 51200,
-      "gageHeightFt": 110.9,
-      "observedAt": "2027-01-02T11:15:00+00:00",
+      "dischargeCfs": 51600,
+      "gageHeightFt": 110.95,
+      "observedAt": "2027-01-02T12:15:00+00:00",
       "reachable": true
     },
     {
@@ -15697,9 +14369,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 104000,
-      "gageHeightFt": 75.4,
-      "observedAt": "2027-01-02T11:15:00+00:00",
+      "dischargeCfs": 103000,
+      "gageHeightFt": 75.39,
+      "observedAt": "2027-01-02T12:15:00+00:00",
       "reachable": true
     },
     {
@@ -15712,8 +14384,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 125000,
-      "gageHeightFt": 2.68,
-      "observedAt": "2027-01-02T11:30:00+00:00",
+      "gageHeightFt": 2.67,
+      "observedAt": "2027-01-02T12:30:00+00:00",
       "reachable": true
     },
     {
@@ -15725,9 +14397,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 23300,
-      "gageHeightFt": 17.77,
-      "observedAt": "2027-01-02T11:15:00+00:00",
+      "dischargeCfs": 22300,
+      "gageHeightFt": 17.76,
+      "observedAt": "2027-01-02T12:15:00+00:00",
       "reachable": true
     },
     {
@@ -15740,8 +14412,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.58,
-      "observedAt": "2027-01-02T11:45:00+00:00",
+      "gageHeightFt": 14.64,
+      "observedAt": "2027-01-02T12:30:00+00:00",
       "reachable": true
     }
   ],
@@ -15758,7 +14430,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "DFW",
@@ -15772,7 +14444,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "DEN",
@@ -15786,7 +14458,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "ORD",
@@ -15800,7 +14472,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "LAX",
@@ -15814,7 +14486,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "JFK",
@@ -15828,7 +14500,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "EWR",
@@ -15842,7 +14514,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "LGA",
@@ -15856,7 +14528,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "SFO",
@@ -15870,7 +14542,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "SEA",
@@ -15884,7 +14556,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "MIA",
@@ -15898,7 +14570,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "PHX",
@@ -15912,7 +14584,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "BOS",
@@ -15926,7 +14598,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "DCA",
@@ -15940,7 +14612,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "IAH",
@@ -15954,7 +14626,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "LAS",
@@ -15968,7 +14640,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "MSP",
@@ -15982,7 +14654,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     },
     {
       "code": "DTW",
@@ -15996,7 +14668,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T12:03:30.822Z"
+      "updatedAt": "2027-01-02T12:50:50.171Z"
     }
   ],
   "easBroadcasts": [
@@ -16085,20 +14757,6 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-42369611b2092aaf9299ff450021",
-      "eventCode": "SVR",
-      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation.",
-      "originator": "NWS El Paso Tx/Santa Teresa NM",
-      "severity": "high",
-      "stateCode": "NM",
-      "areaDesc": "East Slopes Sacramento Mountains Below 7500 Feet",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T12:07:00-07:00",
-      "expiresAt": "2027-01-01T12:23:09-07:00",
-      "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
       "id": "eas-nws-nws-42369611b2092aaf9299ff450011",
       "eventCode": "SVR",
       "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation.",
@@ -16106,6 +14764,20 @@
       "severity": "high",
       "stateCode": "NM",
       "areaDesc": "Sacramento Mountains Above 7500 Feet",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-01T12:07:00-07:00",
+      "expiresAt": "2027-01-01T12:23:09-07:00",
+      "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-42369611b2092aaf9299ff450021",
+      "eventCode": "SVR",
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation.",
+      "originator": "NWS El Paso Tx/Santa Teresa NM",
+      "severity": "high",
+      "stateCode": "NM",
+      "areaDesc": "East Slopes Sacramento Mountains Below 7500 Feet",
       "channel": "NOAA NWS / IPAWS CAP",
       "issuedAt": "2027-01-01T12:07:00-07:00",
       "expiresAt": "2027-01-01T12:23:09-07:00",
@@ -16198,7 +14870,7 @@
     }
   ],
   "spaceWeather": {
-    "observedAt": "2027-01-02 12:02:00 UTC",
+    "observedAt": "2027-01-02 12:48:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
