@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T09:04:24.293Z",
+  "timestamp": "2027-01-02T09:43:05.851Z",
   "generatedBy": "scripts/fetch_outages.js",
   "hydrated": true,
   "liveSources": {
@@ -11,7 +11,7 @@
     "ioda": true,
     "swpc": true,
     "secEdgar": true,
-    "liveGridsReachable": 4,
+    "liveGridsReachable": 3,
     "liveGridsTotal": 4,
     "servicesReachable": 77,
     "servicesTotal": 77
@@ -32,8 +32,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Los Angeles Intl (LAX): FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2027-01-02T09:04:24.333Z",
-      "startedAt": "2027-01-02T09:04:24.333Z",
+      "updatedAt": "2027-01-02T09:43:05.890Z",
+      "startedAt": "2027-01-02T09:43:05.890Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAX",
@@ -56,8 +56,8 @@
       "details": "Verified live FAA National Airspace System (NAS) advisory for Harry Reid Intl (LAS): FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300.",
       "source": "FAA NAS Status",
       "sourceUrl": "https://nasstatus.faa.gov/",
-      "updatedAt": "2027-01-02T09:04:24.333Z",
-      "startedAt": "2027-01-02T09:04:24.333Z",
+      "updatedAt": "2027-01-02T09:43:05.890Z",
+      "startedAt": "2027-01-02T09:43:05.890Z",
       "advisoryAction": "Verify flight departure/arrival times directly with your airline.",
       "metrics": {
         "Airport": "LAS",
@@ -90,26 +90,50 @@
       }
     },
     {
-      "id": "nws-ade78660d933736ad301ace20011",
+      "id": "nws-f5ce031a1a5861903cde43450011",
       "title": "Special Marine Warning — CA",
       "category": "weather",
       "severity": "high",
       "status": "active",
       "stateCode": "CA",
       "stateName": "California",
-      "location": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
-      "lat": 33.37428571428571,
-      "lng": -117.83714285714287,
-      "summary": "Special Marine Warning issued January 2 at 12:58AM PST until January 2 at 1:45AM PST by NWS Los Angeles/Oxnard CA",
-      "details": "SMWLOX\n\nThe National Weather Service in OXNARD has issued a\n\n* Special Marine Warning for...\nInner waters from Point Mugu to San Mateo Pt. CA including Santa\nCatalina and Anacapa Islands...\n\n* Until 145 AM PST.\n\n* At 1258 AM PST, a shower was located 11 nm southwest of Newport\nHarbor, or 13 nm southwest of Newport Beach, moving southeast at 25\nknots.\n\nHAZARD...Wind gusts to 40 knots and small hail.\n\nSOURCE...Radar.\n\nIMPACT...Small craft could be damaged in briefly higher winds and\nsuddenly higher waves.\n\n* The shower will remain over mainly open waters.",
-      "source": "NWS Los Angeles/Oxnard CA",
+      "location": "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm,  Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island",
+      "lat": 32.797999999999995,
+      "lng": -117.75600000000001,
+      "summary": "Special Marine Warning issued January 2 at 1:38AM PST until January 2 at 2:15AM PST by NWS San Diego CA",
+      "details": "SMWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Special Marine Warning for...\nCoastal Waters from San Mateo Point to the Mexican Border and out\nto 10 nm...\nWaters from San Mateo Point to the Mexican Border Extending 10 to\n60 nm out including San Clemente Island...\n\n* Until 215 AM PST.\n\n* At 138 AM PST, a thunderstorm capable of producing waterspouts was\nlocated 27 NM west of La Jolla, moving east at 40 knots.\n\nHAZARD...Waterspouts.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous se",
+      "source": "NWS San Diego CA",
       "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2027-01-02T00:58:00-08:00",
-      "startedAt": "2027-01-02T00:58:00-08:00",
-      "advisoryAction": "Move to safe harbor until hazardous weather passes.",
+      "updatedAt": "2027-01-02T01:38:00-08:00",
+      "startedAt": "2027-01-02T01:38:00-08:00",
+      "advisoryAction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
       "metrics": {
         "Certainty": "Likely",
         "Urgency": "Immediate",
+        "Severity": "Severe"
+      }
+    },
+    {
+      "id": "nws-041bec42731966703582aa160011",
+      "title": "Flood Warning — AZ",
+      "category": "weather",
+      "severity": "high",
+      "status": "active",
+      "stateCode": "AZ",
+      "stateName": "Arizona",
+      "location": "Maricopa, AZ",
+      "lat": 33.47611111111111,
+      "lng": -111.80388888888888,
+      "summary": "Flood Warning issued January 2 at 2:21AM MST until January 3 at 12:00PM MST by NWS Phoenix AZ",
+      "details": "* WHAT...Flooding caused by an upstream dam release is expected.\n\n* WHERE...Maricopa County in south central Arizona...\n\n* WHEN...Until noon MST Sunday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Low-water\ncrossings are expected to be inundated with water and may not be\npassable.\n\n* ADDITIONAL DETAILS...\n- At 216 AM MST, an upstream floodgate release, at Granite Reef\nDam, is expected to cause flooding in the warned area.\n- Flooding is imminent or occurring along the Salt River",
+      "source": "NWS Phoenix AZ",
+      "sourceUrl": "http://www.weather.gov",
+      "updatedAt": "2027-01-02T02:21:00-07:00",
+      "startedAt": "2027-01-02T02:21:00-07:00",
+      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nFlooding is occurring or is imminent. It is impor",
+      "metrics": {
+        "Certainty": "Likely",
+        "Urgency": "Expected",
         "Severity": "Severe"
       }
     },
@@ -234,30 +258,6 @@
       }
     },
     {
-      "id": "nws-c707ad626dede14e576e529e0011",
-      "title": "Flood Warning — CA",
-      "category": "weather",
-      "severity": "high",
-      "status": "active",
-      "stateCode": "CA",
-      "stateName": "California",
-      "location": "Inyo, CA",
-      "lat": 36.033,
-      "lng": -116.45,
-      "summary": "Flood Warning issued January 1 at 8:19PM PST until January 2 at 2:15AM PST by NWS Las Vegas NV",
-      "details": "* WHAT...Flooding continues with standing watter and additional\nrunoff, the heavy rain has exited the area.\n\n* WHERE...Southeastern Inyo County in south central California...\n\n* WHEN...Until 215 AM PST.\n\n* IMPACTS...Expect many areas of slow moving or standing water. It\nwill take several hours for all the water from these storms to work\nthrough local drainage systems in urban areas.\n\n* ADDITIONAL DETAILS...\n- At 818 PM PST, Doppler radar and automated rain gauges indicated\nheavy rain. Flooding is ongoing or expected to begin shortly in\nthe warned area.\n-",
-      "source": "NWS Las Vegas NV",
-      "sourceUrl": "http://www.weather.gov",
-      "updatedAt": "2027-01-01T20:19:00-08:00",
-      "startedAt": "2027-01-01T20:19:00-08:00",
-      "advisoryAction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergenc",
-      "metrics": {
-        "Certainty": "Likely",
-        "Urgency": "Expected",
-        "Severity": "Severe"
-      }
-    },
-    {
       "id": "nws-0f5b16298bd897958572e5070011",
       "title": "Flood Warning — CA",
       "category": "weather",
@@ -330,17 +330,17 @@
       }
     },
     {
-      "id": "nws-89bb9c8687283715726ce3880071",
-      "title": "Flood Warning — RI",
+      "id": "nws-89bb9c8687283715726ce3880011",
+      "title": "Flood Warning — MA",
       "category": "weather",
       "severity": "high",
       "status": "active",
-      "stateCode": "RI",
-      "stateName": "Rhode Island",
-      "location": "Washington, RI",
-      "lat": 41.428,
-      "lng": -71.70599999999999,
-      "summary": "Flood Warning issued January 1 at 2:25PM EST by NWS Boston/Norton MA",
+      "stateCode": "MA",
+      "stateName": "Massachusetts",
+      "location": "Middlesex, MA",
+      "lat": 42.53,
+      "lng": -71.34200000000001,
+      "summary": "Flood Warning issued January 1 at 2:25PM EST until January 4 at 7:00AM EST by NWS Boston/Norton MA",
       "details": "...The Flood Warning is extended for the following rivers in\nMassachusetts...\n\nAssabet River At Maynard affecting Middlesex and Worcester\nCounties.\n\n...The Flood Warning continues for the following rivers in\nMassachusetts...Rhode Island...Connecticut...\n\nConcord River At Lowell affecting Middlesex County.\n\nPawtuxet River At Cranston affecting Kent and Providence Counties.\n\nSudbury River At Saxonville affecting Middlesex County.\n\nCharles River At Dover affecting Middlesex and Norfolk Counties.\n\nPawcatuck River At Wood River Junction affecting Washington C",
       "source": "NWS Boston/Norton MA",
       "sourceUrl": "http://www.weather.gov",
@@ -378,16 +378,16 @@
       }
     },
     {
-      "id": "nws-89bb9c8687283715726ce3880081",
-      "title": "Flood Warning — CT",
+      "id": "nws-89bb9c8687283715726ce3880071",
+      "title": "Flood Warning — RI",
       "category": "weather",
       "severity": "high",
       "status": "active",
-      "stateCode": "CT",
-      "stateName": "Connecticut",
-      "location": "New London, CT,  Washington, RI",
-      "lat": 41.406,
-      "lng": -71.832,
+      "stateCode": "RI",
+      "stateName": "Rhode Island",
+      "location": "Washington, RI",
+      "lat": 41.428,
+      "lng": -71.70599999999999,
       "summary": "Flood Warning issued January 1 at 2:25PM EST by NWS Boston/Norton MA",
       "details": "...The Flood Warning is extended for the following rivers in\nMassachusetts...\n\nAssabet River At Maynard affecting Middlesex and Worcester\nCounties.\n\n...The Flood Warning continues for the following rivers in\nMassachusetts...Rhode Island...Connecticut...\n\nConcord River At Lowell affecting Middlesex County.\n\nPawtuxet River At Cranston affecting Kent and Providence Counties.\n\nSudbury River At Saxonville affecting Middlesex County.\n\nCharles River At Dover affecting Middlesex and Norfolk Counties.\n\nPawcatuck River At Wood River Junction affecting Washington C",
       "source": "NWS Boston/Norton MA",
@@ -402,17 +402,17 @@
       }
     },
     {
-      "id": "nws-89bb9c8687283715726ce3880011",
-      "title": "Flood Warning — MA",
+      "id": "nws-89bb9c8687283715726ce3880081",
+      "title": "Flood Warning — CT",
       "category": "weather",
       "severity": "high",
       "status": "active",
-      "stateCode": "MA",
-      "stateName": "Massachusetts",
-      "location": "Middlesex, MA",
-      "lat": 42.53,
-      "lng": -71.34200000000001,
-      "summary": "Flood Warning issued January 1 at 2:25PM EST until January 4 at 7:00AM EST by NWS Boston/Norton MA",
+      "stateCode": "CT",
+      "stateName": "Connecticut",
+      "location": "New London, CT,  Washington, RI",
+      "lat": 41.406,
+      "lng": -71.832,
+      "summary": "Flood Warning issued January 1 at 2:25PM EST by NWS Boston/Norton MA",
       "details": "...The Flood Warning is extended for the following rivers in\nMassachusetts...\n\nAssabet River At Maynard affecting Middlesex and Worcester\nCounties.\n\n...The Flood Warning continues for the following rivers in\nMassachusetts...Rhode Island...Connecticut...\n\nConcord River At Lowell affecting Middlesex County.\n\nPawtuxet River At Cranston affecting Kent and Providence Counties.\n\nSudbury River At Saxonville affecting Middlesex County.\n\nCharles River At Dover affecting Middlesex and Norfolk Counties.\n\nPawcatuck River At Wood River Junction affecting Washington C",
       "source": "NWS Boston/Norton MA",
       "sourceUrl": "http://www.weather.gov",
@@ -1066,6 +1066,29 @@
       }
     },
     {
+      "id": "usgs-eq-nc75487036",
+      "title": "M2.6 Earthquake — 11 km N of Bay Point, CA",
+      "category": "seismic",
+      "severity": "advisory",
+      "status": "active",
+      "stateCode": "CA",
+      "stateName": "California",
+      "location": "11 km N of Bay Point, CA",
+      "lat": 38.128833770752,
+      "lng": -121.960502624512,
+      "summary": "Magnitude 2.6 earthquake detected at 22.9 km depth.",
+      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
+      "source": "USGS Earthquake Hazards",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75487036",
+      "updatedAt": "2027-01-02T09:37:17.362Z",
+      "startedAt": "2027-01-02T09:25:34.640Z",
+      "metrics": {
+        "Magnitude": "M2.6",
+        "Depth": "22.9 km",
+        "Status": "automatic"
+      }
+    },
+    {
       "id": "usgs-eq-aka2027acntvc",
       "title": "M2.7 Earthquake — 58 km E of Chenega, Alaska",
       "category": "seismic",
@@ -1080,7 +1103,7 @@
       "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
       "source": "USGS Earthquake Hazards",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acntvc",
-      "updatedAt": "2027-01-02T08:55:43.740Z",
+      "updatedAt": "2027-01-02T09:34:59.040Z",
       "startedAt": "2027-01-02T08:51:57.542Z",
       "metrics": {
         "Magnitude": "M2.7",
@@ -1273,29 +1296,6 @@
       }
     },
     {
-      "id": "usgs-eq-aka2027abcrej",
-      "title": "M3.1 Earthquake — 58 km SSE of King Salmon, Alaska",
-      "category": "seismic",
-      "severity": "advisory",
-      "status": "active",
-      "stateCode": "AK",
-      "stateName": "Alaska",
-      "location": "58 km SSE of King Salmon, Alaska",
-      "lat": 58.204,
-      "lng": -156.273,
-      "summary": "Magnitude 3.1 earthquake detected at 164.3 km depth.",
-      "details": "Verified USGS Earthquake Hazards Program seismic event (automatic).",
-      "source": "USGS Earthquake Hazards",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abcrej",
-      "updatedAt": "2027-01-01T16:40:05.040Z",
-      "startedAt": "2027-01-01T14:19:26.333Z",
-      "metrics": {
-        "Magnitude": "M3.1",
-        "Depth": "164.3 km",
-        "Status": "automatic"
-      }
-    },
-    {
       "id": "usgs-eq-tx2027abczxs",
       "title": "M2.8 Earthquake — 58 km S of Whites City, New Mexico",
       "category": "seismic",
@@ -1352,10 +1352,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 577,
+      "latencyMs": 1125,
       "statusNote": "All monitored Amazon Web Services (AWS) services operating normally (latest RSS notice resolved)",
       "statusUrl": "https://health.aws.amazon.com/health/status",
-      "lastCheckedAt": "2027-01-02T09:04:24.384Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.923Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1370,10 +1370,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 590,
+      "latencyMs": 1073,
       "statusNote": "No active disruptions reported in official Microsoft Azure RSS feed",
       "statusUrl": "https://azure.status.microsoft/en-us/status",
-      "lastCheckedAt": "2027-01-02T09:04:24.385Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.923Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1388,10 +1388,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 581,
+      "latencyMs": 1037,
       "statusNote": "All Google Cloud Platform (GCP) services operational",
       "statusUrl": "https://status.cloud.google.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.385Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.924Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1406,12 +1406,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 615,
+      "latencyMs": 1121,
       "activeIncidentTitle": "Incorrect geo location for some Cloudflare WARP users",
       "activeIncidentStartedAt": "2026-12-18T07:25:49.797Z",
       "statusNote": "Partially Degraded Service — Incorrect geo location for some Cloudflare WARP users",
       "statusUrl": "https://www.cloudflarestatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.387Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.925Z",
       "reachable": true,
       "severityScore": 78,
       "severityTier": "high",
@@ -1447,12 +1447,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 847,
+      "latencyMs": 1285,
       "activeIncidentTitle": "Guardicore Service Update",
       "activeIncidentStartedAt": "2026-12-20T14:16:26.547Z",
       "statusNote": "All Systems Operational — Guardicore Service Update",
       "statusUrl": "https://www.akamaistatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.387Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.926Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1467,12 +1467,12 @@
       "upstreamProviders": [
         "Akamai"
       ],
-      "latencyMs": 842,
+      "latencyMs": 1427,
       "activeIncidentTitle": "Service Issue - Block Storage (BR-GRU)",
       "activeIncidentStartedAt": "2026-10-28T20:17:01.527Z",
       "statusNote": "All Systems Operational — Service Issue - Block Storage (BR-GRU)",
       "statusUrl": "https://status.linode.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.387Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.926Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1487,10 +1487,10 @@
       "upstreamProviders": [
         "Azure"
       ],
-      "latencyMs": 832,
+      "latencyMs": 1370,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.githubstatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.388Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.926Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1506,10 +1506,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 956,
+      "latencyMs": 1507,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vercel-status.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.388Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.927Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1524,10 +1524,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 939,
+      "latencyMs": 1290,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.digitalocean.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.389Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.927Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1543,10 +1543,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 1036,
+      "latencyMs": 1446,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.netlifystatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.389Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1562,10 +1562,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 1088,
+      "latencyMs": 1515,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.supabase.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.389Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1597,12 +1597,12 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 1088,
+      "latencyMs": 1466,
       "activeIncidentTitle": "Postgres PITR restores and logical backups not working in all regions",
       "activeIncidentStartedAt": "2026-12-31T19:06:31.065Z",
       "statusNote": "All Systems Operational — Postgres PITR restores and logical backups not working in all regions",
       "statusUrl": "https://status.render.com/",
-      "lastCheckedAt": "2027-01-02T09:04:24.390Z",
+      "lastCheckedAt": "2027-01-02T09:43:05.928Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1643,10 +1643,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 357,
+      "latencyMs": 347,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.flyio.net/",
-      "lastCheckedAt": "2027-01-02T09:04:25.479Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.444Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1663,12 +1663,12 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 759,
+      "latencyMs": 576,
       "activeIncidentTitle": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "activeIncidentStartedAt": "2026-09-03T16:44:43.835Z",
       "statusNote": "All Systems Operational — Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
       "statusUrl": "https://status.cloud.mongodb.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.480Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.445Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1685,10 +1685,10 @@
         "Azure",
         "GCP"
       ],
-      "latencyMs": 464,
+      "latencyMs": 462,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.snowflake.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.480Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.445Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1704,10 +1704,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 460,
+      "latencyMs": 388,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.dockerstatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.480Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.446Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1723,10 +1723,10 @@
         "Cloudflare",
         "Azure"
       ],
-      "latencyMs": 537,
+      "latencyMs": 403,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.npmjs.org/",
-      "lastCheckedAt": "2027-01-02T09:04:25.481Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.446Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1742,10 +1742,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 675,
+      "latencyMs": 393,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.sentry.io/",
-      "lastCheckedAt": "2027-01-02T09:04:25.481Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.447Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1761,10 +1761,10 @@
         "AWS",
         "Azure"
       ],
-      "latencyMs": 556,
+      "latencyMs": 446,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.newrelic.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.482Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.447Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1780,10 +1780,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 514,
+      "latencyMs": 441,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.shopifystatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.482Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.447Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1798,10 +1798,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 462,
+      "latencyMs": 261,
       "statusNote": "All services are online.",
       "statusUrl": "https://status.stripe.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.482Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.448Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1816,10 +1816,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 677,
+      "latencyMs": 531,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.plaid.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.483Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.448Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1835,10 +1835,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 652,
+      "latencyMs": 518,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.mercury.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.483Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.449Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1853,12 +1853,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 857,
+      "latencyMs": 634,
       "activeIncidentTitle": "Treasury Prime Sandbox Unavailable",
       "activeIncidentStartedAt": "2026-12-21T16:58:24.836Z",
       "statusNote": "All Systems Operational — Treasury Prime Sandbox Unavailable",
       "statusUrl": "https://status.treasuryprime.com/",
-      "lastCheckedAt": "2027-01-02T09:04:25.484Z",
+      "lastCheckedAt": "2027-01-02T09:43:07.449Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1891,10 +1891,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 284,
+      "latencyMs": 278,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.unit.co/",
-      "lastCheckedAt": "2027-01-02T09:04:26.341Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.083Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1909,10 +1909,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 219,
+      "latencyMs": 336,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dwolla.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.342Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.084Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1927,10 +1927,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 322,
+      "latencyMs": 333,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.marqeta.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.343Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.085Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1945,10 +1945,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 410,
+      "latencyMs": 412,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cash.app/",
-      "lastCheckedAt": "2027-01-02T09:04:26.343Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.085Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -1963,12 +1963,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 362,
+      "latencyMs": 431,
       "activeIncidentTitle": "Account Manager and Sales Calls Disruption",
       "activeIncidentStartedAt": "2026-12-23T20:02:36Z",
       "statusNote": "Partial System Degradation — Account Manager and Sales Calls Disruption",
       "statusUrl": "https://www.issquareup.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.344Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.086Z",
       "reachable": true,
       "severityScore": 70,
       "severityTier": "high",
@@ -1984,10 +1984,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 497,
+      "latencyMs": 495,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gusto.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.344Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.086Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2003,12 +2003,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 592,
+      "latencyMs": 628,
       "activeIncidentTitle": "Outage on US device orders",
       "activeIncidentStartedAt": "2026-12-30T22:15:26.258Z",
       "statusNote": "All Systems Operational — Outage on US device orders",
       "statusUrl": "https://status.rippling.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.345Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.087Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2023,10 +2023,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 684,
+      "latencyMs": 676,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.checkhq.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.345Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.087Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2042,10 +2042,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 644,
+      "latencyMs": 555,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.carta.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.345Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.087Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2060,10 +2060,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 739,
+      "latencyMs": 630,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.developer.intuit.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.346Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.088Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2079,10 +2079,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 755,
+      "latencyMs": 680,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.brex.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.346Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.088Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2097,10 +2097,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 820,
+      "latencyMs": 631,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.robinhood.com/",
-      "lastCheckedAt": "2027-01-02T09:04:26.347Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.088Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2116,12 +2116,12 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 160,
+      "latencyMs": 94,
       "activeIncidentTitle": "Delayed Sends & Receives - VARA",
       "activeIncidentStartedAt": "2027-01-01T21:44:50.022-08:00",
       "statusNote": "All Systems Operational — Delayed Sends & Receives - VARA",
       "statusUrl": "https://status.coinbase.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.167Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.768Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2153,12 +2153,12 @@
         "Cloudflare",
         "AWS"
       ],
-      "latencyMs": 225,
+      "latencyMs": 315,
       "activeIncidentTitle": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "activeIncidentStartedAt": "2026-12-23T11:39:39.892Z",
       "statusNote": "Partially Degraded Service — Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
       "statusUrl": "https://status.kraken.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.168Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.769Z",
       "reachable": true,
       "severityScore": 76,
       "severityTier": "high",
@@ -2193,37 +2193,48 @@
       "id": "twilio",
       "name": "Twilio SMS & Voice Carrier",
       "category": "telecom",
-      "status": "operational",
+      "status": "degraded",
       "feedFormat": "statuspage",
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 204,
-      "activeIncidentTitle": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-      "activeIncidentStartedAt": "2026-12-31T21:58:35.921-08:00",
-      "statusNote": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+      "latencyMs": 239,
+      "activeIncidentTitle": "Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+      "activeIncidentStartedAt": "2027-01-02T01:26:53.207-08:00",
+      "statusNote": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
       "statusUrl": "https://status.twilio.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.169Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.769Z",
       "reachable": true,
-      "severityScore": 0,
-      "severityTier": "normal",
+      "severityScore": 58,
+      "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -2237,10 +2248,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 329,
+      "latencyMs": 400,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.bandwidth.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.169Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.770Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2274,12 +2285,12 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 364,
+      "latencyMs": 412,
       "activeIncidentTitle": "December 27: API errors and portal sign-in disruption",
       "activeIncidentStartedAt": "2026-12-28T18:25:44Z",
       "statusNote": "All Systems Operational — December 27: API errors and portal sign-in disruption",
       "statusUrl": "https://status.telnyx.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.169Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.770Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2294,10 +2305,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 458,
+      "latencyMs": 460,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dialpad.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.170Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.770Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2313,10 +2324,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 373,
+      "latencyMs": 425,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.nextiva.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.170Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.771Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2332,10 +2343,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 638,
+      "latencyMs": 656,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openphone.co/",
-      "lastCheckedAt": "2027-01-02T09:04:27.170Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.771Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2351,10 +2362,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 762,
+      "latencyMs": 751,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.zoom.us/",
-      "lastCheckedAt": "2027-01-02T09:04:27.171Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.772Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2389,10 +2400,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 500,
+      "latencyMs": 527,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.login.gov/",
-      "lastCheckedAt": "2027-01-02T09:04:27.171Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.772Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2407,10 +2418,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 443,
+      "latencyMs": 533,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://cloudgov.statuspage.io/",
-      "lastCheckedAt": "2027-01-02T09:04:27.171Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.772Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2425,10 +2436,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 624,
+      "latencyMs": 555,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://valighthouse.statuspage.io/",
-      "lastCheckedAt": "2027-01-02T09:04:27.172Z",
+      "lastCheckedAt": "2027-01-02T09:43:08.773Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2443,10 +2454,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 402,
+      "latencyMs": 299,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.drchrono.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.934Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.524Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2462,10 +2473,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 332,
+      "latencyMs": 274,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.doxy.me/",
-      "lastCheckedAt": "2027-01-02T09:04:27.935Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.525Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2480,12 +2491,12 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 301,
+      "latencyMs": 428,
       "activeIncidentTitle": "AdvancedMD investigating security concern - connections disabled",
       "activeIncidentStartedAt": "2026-12-17T16:00:03.923-06:00",
       "statusNote": "All Systems Operational — AdvancedMD investigating security concern - connections disabled",
       "statusUrl": "https://status.redoxengine.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.936Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.525Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2500,10 +2511,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 485,
+      "latencyMs": 354,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.particlehealth.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.936Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.526Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2519,10 +2530,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 547,
+      "latencyMs": 480,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.gethealthie.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.937Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.526Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2538,10 +2549,10 @@
         "Azure",
         "Cloudflare"
       ],
-      "latencyMs": 538,
+      "latencyMs": 398,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.openai.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.937Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.527Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2558,10 +2569,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 905,
+      "latencyMs": 630,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.anthropic.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.938Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.527Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2600,10 +2611,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 698,
+      "latencyMs": 444,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cursor.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.938Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.527Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2642,10 +2653,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 650,
+      "latencyMs": 489,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.perplexity.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.938Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.528Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2661,10 +2672,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 627,
+      "latencyMs": 482,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.elevenlabs.io/",
-      "lastCheckedAt": "2027-01-02T09:04:27.939Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.528Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2680,10 +2691,10 @@
         "GCP",
         "AWS"
       ],
-      "latencyMs": 738,
+      "latencyMs": 651,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.cohere.com/",
-      "lastCheckedAt": "2027-01-02T09:04:27.939Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.528Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2700,10 +2711,10 @@
         "GCP",
         "Azure"
       ],
-      "latencyMs": 788,
+      "latencyMs": 714,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.pinecone.io/",
-      "lastCheckedAt": "2027-01-02T09:04:27.939Z",
+      "lastCheckedAt": "2027-01-02T09:43:09.529Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2718,10 +2729,10 @@
       "upstreamProviders": [
         "Cloudflare"
       ],
-      "latencyMs": 165,
+      "latencyMs": 362,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://groqstatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.843Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.244Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2738,10 +2749,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 69,
+      "latencyMs": 91,
       "statusNote": "All 78 Apple services operational",
       "statusUrl": "https://www.apple.com/support/systemstatus/",
-      "lastCheckedAt": "2027-01-02T09:04:28.844Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.244Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2756,10 +2767,10 @@
       "upstreamProviders": [
         "GCP"
       ],
-      "latencyMs": 42,
+      "latencyMs": 81,
       "statusNote": "All Google Workspace (Gmail, Drive & Docs) services operational",
       "statusUrl": "https://www.google.com/appsstatus/dashboard/",
-      "lastCheckedAt": "2027-01-02T09:04:28.844Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.245Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2774,10 +2785,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 86,
+      "latencyMs": 116,
       "statusNote": "Slack messaging, huddles, and APIs operational",
       "statusUrl": "https://slack-status.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.845Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.245Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2793,10 +2804,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 224,
+      "latencyMs": 446,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.atlassian.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.845Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.246Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2812,10 +2823,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 339,
+      "latencyMs": 467,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://discordstatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.845Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.246Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2831,10 +2842,10 @@
         "AWS",
         "GCP"
       ],
-      "latencyMs": 342,
+      "latencyMs": 445,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.redditstatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.846Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.246Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2849,10 +2860,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 766,
+      "latencyMs": 737,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.twitch.tv/",
-      "lastCheckedAt": "2027-01-02T09:04:28.846Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.247Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2868,10 +2879,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 441,
+      "latencyMs": 551,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.pintereststatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.846Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.247Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2887,10 +2898,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 666,
+      "latencyMs": 472,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.vimeostatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.847Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.247Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2906,10 +2917,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 514,
+      "latencyMs": 492,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://medium.statuspage.io/",
-      "lastCheckedAt": "2027-01-02T09:04:28.847Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.248Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2924,10 +2935,10 @@
       "upstreamProviders": [
         "AWS"
       ],
-      "latencyMs": 569,
+      "latencyMs": 491,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.dropbox.com/",
-      "lastCheckedAt": "2027-01-02T09:04:28.847Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.248Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2943,10 +2954,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 193,
+      "latencyMs": 299,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.notion-status.com/",
-      "lastCheckedAt": "2027-01-02T09:04:29.613Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.985Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -2984,10 +2995,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 289,
+      "latencyMs": 229,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.figma.com/",
-      "lastCheckedAt": "2027-01-02T09:04:29.613Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.985Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3004,10 +3015,10 @@
         "GCP",
         "Cloudflare"
       ],
-      "latencyMs": 253,
+      "latencyMs": 287,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.hubspot.com/",
-      "lastCheckedAt": "2027-01-02T09:04:29.614Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.986Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3023,10 +3034,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 414,
+      "latencyMs": 459,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://www.canvastatus.com/",
-      "lastCheckedAt": "2027-01-02T09:04:29.614Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.986Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3042,10 +3053,10 @@
         "AWS",
         "Cloudflare"
       ],
-      "latencyMs": 447,
+      "latencyMs": 315,
       "statusNote": "All Systems Operational",
       "statusUrl": "https://status.epicgames.com/",
-      "lastCheckedAt": "2027-01-02T09:04:29.615Z",
+      "lastCheckedAt": "2027-01-02T09:43:10.987Z",
       "reachable": true,
       "severityScore": 0,
       "severityTier": "normal",
@@ -3088,12 +3099,80 @@
           "name": "Kraken Exchange",
           "status": "degraded",
           "category": "banking"
+        },
+        {
+          "id": "twilio",
+          "name": "Twilio SMS & Voice Carrier",
+          "status": "degraded",
+          "category": "telecom"
         }
       ],
-      "summary": "2 currently disrupted services share AWS as a documented upstream provider (Square POS & Payments, Kraken Exchange). Verify AWS status before attributing cause."
+      "summary": "3 currently disrupted services share AWS as a documented upstream provider (Square POS & Payments, Kraken Exchange, Twilio SMS & Voice Carrier). Verify AWS status before attributing cause."
     }
   ],
   "newsroomIncidents": [
+    {
+      "id": "auto-twilio-vd57jmt56bcw",
+      "serviceId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "title": "Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+      "category": "telecom",
+      "verificationStatus": "acknowledged",
+      "origin": "status-feed",
+      "firstDetectedAt": "2027-01-02T01:26:53.207-08:00",
+      "acknowledgedAt": "2027-01-02T01:26:53.207-08:00",
+      "resolvedAt": null,
+      "blastRadius": "Voice, Europe",
+      "statedRootCause": "Undisclosed",
+      "upstreamProviders": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Twilio SMS & Voice Carrier Status Page",
+          "url": "https://status.twilio.com/",
+          "type": "status-page"
+        },
+        {
+          "label": "Twilio SMS & Voice Carrier Incident Notice",
+          "url": "https://stspg.io/lvxp7vylxflw",
+          "type": "official-statement"
+        }
+      ],
+      "updatedAt": "2027-01-02T09:43:05.851Z",
+      "severityScore": 74,
+      "severityTier": "high",
+      "latestWordingDiff": {
+        "id": "diff-svc-note-twilio-1798882985851",
+        "entityId": "twilio",
+        "entityName": "Twilio SMS & Voice Carrier",
+        "field": "statusNote",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+        "addedTerms": [
+          "partially",
+          "degraded",
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
+        ],
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
+        "sourceUrl": "https://status.twilio.com/"
+      }
+    },
     {
       "id": "auto-coinbase-p2x3qnpfzz7p",
       "serviceId": "coinbase",
@@ -3123,7 +3202,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3383,26 +3462,37 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3438,22 +3528,33 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3541,7 +3642,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": {
@@ -3604,22 +3705,33 @@
       "severityScore": 46,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3655,22 +3767,33 @@
       "severityScore": 46,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3918,22 +4041,33 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -3969,22 +4103,33 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4015,22 +4160,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4157,7 +4313,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 58,
       "severityTier": "high",
       "latestWordingDiff": null
@@ -4664,22 +4820,33 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4715,22 +4882,33 @@
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4832,22 +5010,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -4973,22 +5162,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5155,7 +5355,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 50,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -5472,22 +5672,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5635,22 +5846,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -5686,22 +5908,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6162,22 +6395,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6213,22 +6457,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6264,22 +6519,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6312,7 +6578,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -6427,22 +6693,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6478,22 +6755,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6529,22 +6817,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6630,22 +6929,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -6843,22 +7153,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7004,22 +7325,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7187,22 +7519,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7336,7 +7679,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -7373,22 +7716,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7424,22 +7778,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -7472,7 +7837,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8053,7 +8418,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -8104,7 +8469,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 63,
       "severityTier": "high",
       "latestWordingDiff": {
@@ -8294,22 +8659,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8399,22 +8775,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8450,22 +8837,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8565,22 +8963,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8613,7 +9022,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -8845,22 +9254,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -8960,7 +9380,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 35,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -9025,22 +9445,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9270,22 +9701,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9463,22 +9905,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9547,22 +10000,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9598,22 +10062,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9703,22 +10178,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -9751,7 +10237,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -10162,22 +10648,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10213,22 +10710,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10260,7 +10768,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 86,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -10318,22 +10826,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10397,22 +10916,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10584,22 +11114,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -10760,7 +11301,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -10830,22 +11371,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11344,22 +11896,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11395,22 +11958,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -11446,22 +12020,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12141,22 +12726,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12192,22 +12788,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12326,22 +12933,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12473,22 +13091,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12520,7 +13149,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12557,22 +13186,33 @@
       "severityScore": 55,
       "severityTier": "high",
       "latestWordingDiff": {
-        "id": "diff-svc-note-twilio-1798843096460",
+        "id": "diff-svc-note-twilio-1798882985851",
         "entityId": "twilio",
         "entityName": "Twilio SMS & Voice Carrier",
         "field": "statusNote",
-        "previousText": "Partially Degraded Service — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
-        "currentText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+        "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
         "addedTerms": [
-          "systems",
-          "operational"
-        ],
-        "removedTerms": [
           "partially",
           "degraded",
-          "service"
+          "service",
+          "voice",
+          "call",
+          "failures",
+          "network",
+          "subscribers"
         ],
-        "detectedAt": "2027-01-01T22:38:16.460Z",
+        "removedTerms": [
+          "systems",
+          "operational",
+          "mms",
+          "delivery",
+          "receipt",
+          "delays",
+          "t-mobile",
+          "united"
+        ],
+        "detectedAt": "2027-01-02T09:43:05.851Z",
         "sourceUrl": "https://status.twilio.com/"
       }
     },
@@ -12632,7 +13272,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12660,7 +13300,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 100,
       "severityTier": "critical",
       "latestWordingDiff": null
@@ -12688,7 +13328,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12813,7 +13453,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12950,7 +13590,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 44,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -12978,7 +13618,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13006,7 +13646,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 47,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13034,7 +13674,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13062,7 +13702,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 42,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13090,7 +13730,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 30,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13123,7 +13763,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 53,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13156,7 +13796,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13184,7 +13824,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 37,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13219,7 +13859,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 49,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13247,7 +13887,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13275,7 +13915,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 43,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13303,7 +13943,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 38,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13331,7 +13971,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13359,7 +13999,7 @@
           "type": "status-page"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 52,
       "severityTier": "elevated",
       "latestWordingDiff": null
@@ -13393,7 +14033,7 @@
           "type": "official-statement"
         }
       ],
-      "updatedAt": "2027-01-02T09:04:24.293Z",
+      "updatedAt": "2027-01-02T09:43:05.851Z",
       "severityScore": 84,
       "severityTier": "critical",
       "latestWordingDiff": {
@@ -13425,6 +14065,65 @@
     }
   ],
   "wordingDiffs": [
+    {
+      "id": "diff-svc-note-twilio-1798882985851",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "statusNote",
+      "previousText": "All Systems Operational — MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+      "currentText": "Partially Degraded Service — Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+      "addedTerms": [
+        "partially",
+        "degraded",
+        "service",
+        "voice",
+        "call",
+        "failures",
+        "network",
+        "subscribers"
+      ],
+      "removedTerms": [
+        "systems",
+        "operational",
+        "mms",
+        "delivery",
+        "receipt",
+        "delays",
+        "t-mobile",
+        "united"
+      ],
+      "detectedAt": "2027-01-02T09:43:05.851Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
+    {
+      "id": "diff-svc-title-twilio-1798882985851",
+      "entityId": "twilio",
+      "entityName": "Twilio SMS & Voice Carrier",
+      "field": "incidentTitle",
+      "previousText": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+      "currentText": "Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+      "addedTerms": [
+        "voice",
+        "call",
+        "failures",
+        "network",
+        "subscribers",
+        "germany",
+        "phone",
+        "numbers"
+      ],
+      "removedTerms": [
+        "mms",
+        "delivery",
+        "receipt",
+        "delays",
+        "t-mobile",
+        "united",
+        "states"
+      ],
+      "detectedAt": "2027-01-02T09:43:05.851Z",
+      "sourceUrl": "https://status.twilio.com/"
+    },
     {
       "id": "diff-svc-note-bandwidth-1798880664293",
       "entityId": "bandwidth",
@@ -14710,51 +15409,6 @@
       ],
       "detectedAt": "2026-12-31T15:34:15.590Z",
       "sourceUrl": "https://status.bandwidth.com/"
-    },
-    {
-      "id": "diff-inc-title-auto-twilio-f5jm7zs90s6j-1798731255590",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "incidentTitle",
-      "previousText": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
-      "currentText": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
-      "addedTerms": [
-        "sender",
-        "ids"
-      ],
-      "removedTerms": [],
-      "detectedAt": "2026-12-31T15:34:15.590Z",
-      "sourceUrl": "https://status.twilio.com/"
-    },
-    {
-      "id": "diff-svc-note-twilio-1798728436300",
-      "entityId": "twilio",
-      "entityName": "Twilio SMS & Voice Carrier",
-      "field": "statusNote",
-      "previousText": "Partially Degraded Service — Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
-      "currentText": "Partially Degraded Service — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
-      "addedTerms": [
-        "sms",
-        "delivery",
-        "delays",
-        "alphanumeric",
-        "long",
-        "codes",
-        "multiple",
-        "networks"
-      ],
-      "removedTerms": [
-        "voice",
-        "call",
-        "post",
-        "dial",
-        "delay",
-        "phone",
-        "numbers",
-        "t-mobile"
-      ],
-      "detectedAt": "2026-12-31T14:47:16.300Z",
-      "sourceUrl": "https://status.twilio.com/"
     }
   ],
   "secFilings": [
@@ -15164,11 +15818,11 @@
       "lat": 31.1,
       "lng": -98.2,
       "reachable": true,
-      "demandMw": 43890,
-      "capacityMw": 69051,
+      "demandMw": 43468,
+      "capacityMw": 68726,
       "forecastMw": null,
-      "reserveMarginPct": 36.4,
-      "observedAt": "2027-01-02 03:00:00-0600"
+      "reserveMarginPct": 36.8,
+      "observedAt": "2027-01-02 03:40:00-0600"
     },
     {
       "id": "caiso",
@@ -15184,11 +15838,11 @@
       "lat": 36.8,
       "lng": -119.5,
       "reachable": true,
-      "demandMw": 20956,
+      "demandMw": 20323,
       "capacityMw": null,
-      "forecastMw": 20838,
+      "forecastMw": 20320,
       "reserveMarginPct": null,
-      "observedAt": "Today 00:45 PT"
+      "observedAt": "Today 01:25 PT"
     },
     {
       "id": "nyiso",
@@ -15203,11 +15857,11 @@
       "lat": 42.7,
       "lng": -75.4,
       "reachable": true,
-      "demandMw": 14791,
+      "demandMw": 14811,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "observedAt": "01/02/2027 03:50:00 ET"
+      "observedAt": "01/02/2027 04:30:00 ET"
     },
     {
       "id": "spp",
@@ -15230,13 +15884,12 @@
       "sourceUrl": "https://www.spp.org/markets-operations/current-grid-conditions/",
       "lat": 38.2,
       "lng": -98.4,
-      "reachable": true,
-      "demandMw": 28441,
+      "reachable": false,
+      "demandMw": null,
       "capacityMw": null,
       "forecastMw": null,
       "reserveMarginPct": null,
-      "fuelSummary": "Wind 10,180 MW · Gas 11,037 MW · Coal 5,724 MW · Nuclear 2,038 MW",
-      "observedAt": "2027-01-02T09:00:00Z"
+      "observedAt": null
     },
     {
       "id": "pjm",
@@ -15374,9 +16027,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/09380000/",
       "lat": 36.864,
       "lng": -111.588,
-      "dischargeCfs": 5920,
-      "gageHeightFt": 7.34,
-      "observedAt": "2027-01-02T08:00:00+00:00",
+      "dischargeCfs": 5500,
+      "gageHeightFt": 7.19,
+      "observedAt": "2027-01-02T09:00:00+00:00",
       "reachable": true
     },
     {
@@ -15388,9 +16041,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/11447650/",
       "lat": 38.456,
       "lng": -121.5,
-      "dischargeCfs": 50700,
-      "gageHeightFt": 110.72,
-      "observedAt": "2027-01-02T08:15:00+00:00",
+      "dischargeCfs": 50600,
+      "gageHeightFt": 110.78,
+      "observedAt": "2027-01-02T09:15:00+00:00",
       "reachable": true
     },
     {
@@ -15430,9 +16083,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/14105700/",
       "lat": 45.608,
       "lng": -121.19,
-      "dischargeCfs": 104000,
-      "gageHeightFt": 75.71,
-      "observedAt": "2027-01-02T08:15:00+00:00",
+      "dischargeCfs": 105000,
+      "gageHeightFt": 75.55,
+      "observedAt": "2027-01-02T09:15:00+00:00",
       "reachable": true
     },
     {
@@ -15445,8 +16098,8 @@
       "lat": 38.629,
       "lng": -90.18,
       "dischargeCfs": 126000,
-      "gageHeightFt": 2.75,
-      "observedAt": "2027-01-02T09:00:00+00:00",
+      "gageHeightFt": 2.73,
+      "observedAt": "2027-01-02T09:30:00+00:00",
       "reachable": true
     },
     {
@@ -15458,9 +16111,9 @@
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01358000/",
       "lat": 42.752,
       "lng": -73.689,
-      "dischargeCfs": 22900,
-      "gageHeightFt": 17.84,
-      "observedAt": "2027-01-02T08:15:00+00:00",
+      "dischargeCfs": 22300,
+      "gageHeightFt": 17.81,
+      "observedAt": "2027-01-02T09:15:00+00:00",
       "reachable": true
     },
     {
@@ -15473,8 +16126,8 @@
       "lat": 40.391,
       "lng": -79.86,
       "dischargeCfs": 12800,
-      "gageHeightFt": 14.76,
-      "observedAt": "2027-01-02T08:45:00+00:00",
+      "gageHeightFt": 14.64,
+      "observedAt": "2027-01-02T09:30:00+00:00",
       "reachable": true
     }
   ],
@@ -15491,7 +16144,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "DFW",
@@ -15505,7 +16158,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "DEN",
@@ -15519,7 +16172,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "ORD",
@@ -15533,7 +16186,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "LAX",
@@ -15547,7 +16200,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "runwayNotes": "FAA NOTAM closure active · !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "JFK",
@@ -15561,7 +16214,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "EWR",
@@ -15575,7 +16228,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "LGA",
@@ -15589,7 +16242,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "SFO",
@@ -15603,7 +16256,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "SEA",
@@ -15617,7 +16270,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "MIA",
@@ -15631,7 +16284,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "PHX",
@@ -15645,7 +16298,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "BOS",
@@ -15659,7 +16312,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "DCA",
@@ -15673,7 +16326,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "IAH",
@@ -15687,7 +16340,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "LAS",
@@ -15701,7 +16354,7 @@
       "avgDelayMinutes": 0,
       "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
       "runwayNotes": "FAA NOTAM closure active · !LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "MSP",
@@ -15715,7 +16368,7 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     },
     {
       "code": "DTW",
@@ -15729,22 +16382,36 @@
       "avgDelayMinutes": 0,
       "reason": "Normal NAS operations",
       "runwayNotes": "Primary runways open · Normal arrival/departure spacing",
-      "updatedAt": "2027-01-02T09:04:24.333Z"
+      "updatedAt": "2027-01-02T09:43:05.890Z"
     }
   ],
   "easBroadcasts": [
     {
-      "id": "eas-nws-nws-ade78660d933736ad301ace20011",
+      "id": "eas-nws-nws-f5ce031a1a5861903cde43450011",
       "eventCode": "SVR",
-      "headline": "Special Marine Warning issued January 2 at 12:58AM PST until January 2 at 1:45AM PST by NWS Los Angeles/Oxnard CA",
-      "originator": "NWS Los Angeles/Oxnard CA",
+      "headline": "Special Marine Warning issued January 2 at 1:38AM PST until January 2 at 2:15AM PST by NWS San Diego CA",
+      "originator": "NWS San Diego CA",
       "severity": "high",
       "stateCode": "CA",
-      "areaDesc": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
+      "areaDesc": "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm,  Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island",
       "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-02T00:58:00-08:00",
-      "expiresAt": "2027-01-02T01:45:00-08:00",
-      "instruction": "Move to safe harbor until hazardous weather passes.",
+      "issuedAt": "2027-01-02T01:38:00-08:00",
+      "expiresAt": "2027-01-02T02:15:00-08:00",
+      "instruction": "Move to safe harbor until hazardous weather passes.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+      "sourceUrl": "http://www.weather.gov"
+    },
+    {
+      "id": "eas-nws-nws-041bec42731966703582aa160011",
+      "eventCode": "FFW",
+      "headline": "Flood Warning issued January 2 at 2:21AM MST until January 3 at 12:00PM MST by NWS Phoenix AZ",
+      "originator": "NWS Phoenix AZ",
+      "severity": "high",
+      "stateCode": "AZ",
+      "areaDesc": "Maricopa, AZ",
+      "channel": "NOAA NWS / IPAWS CAP",
+      "issuedAt": "2027-01-02T02:21:00-07:00",
+      "expiresAt": "2027-01-03T12:00:00-07:00",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nFlooding ",
       "sourceUrl": "http://www.weather.gov"
     },
     {
@@ -15818,20 +16485,6 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-c707ad626dede14e576e529e0011",
-      "eventCode": "FFW",
-      "headline": "Flood Warning issued January 1 at 8:19PM PST until January 2 at 2:15AM PST by NWS Las Vegas NV",
-      "originator": "NWS Las Vegas NV",
-      "severity": "high",
-      "stateCode": "CA",
-      "areaDesc": "Inyo, CA",
-      "channel": "NOAA NWS / IPAWS CAP",
-      "issuedAt": "2027-01-01T20:19:00-08:00",
-      "expiresAt": "2027-01-02T02:15:00-08:00",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease re",
-      "sourceUrl": "http://www.weather.gov"
-    },
-    {
       "id": "eas-nws-nws-0f5b16298bd897958572e5070011",
       "eventCode": "FFW",
       "headline": "Flood Warning issued January 1 at 7:21PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
@@ -15888,13 +16541,13 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-89bb9c8687283715726ce3880071",
+      "id": "eas-nws-nws-89bb9c8687283715726ce3880011",
       "eventCode": "FFW",
-      "headline": "Flood Warning issued January 1 at 2:25PM EST by NWS Boston/Norton MA",
+      "headline": "Flood Warning issued January 1 at 2:25PM EST until January 4 at 7:00AM EST by NWS Boston/Norton MA",
       "originator": "NWS Boston/Norton MA",
       "severity": "high",
-      "stateCode": "RI",
-      "areaDesc": "Washington, RI",
+      "stateCode": "MA",
+      "areaDesc": "Middlesex, MA",
       "channel": "NOAA NWS / IPAWS CAP",
       "issuedAt": "2027-01-01T14:25:00-05:00",
       "expiresAt": "2027-01-02T06:00:00-05:00",
@@ -15916,13 +16569,13 @@
       "sourceUrl": "http://www.weather.gov"
     },
     {
-      "id": "eas-nws-nws-89bb9c8687283715726ce3880081",
+      "id": "eas-nws-nws-89bb9c8687283715726ce3880071",
       "eventCode": "FFW",
       "headline": "Flood Warning issued January 1 at 2:25PM EST by NWS Boston/Norton MA",
       "originator": "NWS Boston/Norton MA",
       "severity": "high",
-      "stateCode": "CT",
-      "areaDesc": "New London, CT,  Washington, RI",
+      "stateCode": "RI",
+      "areaDesc": "Washington, RI",
       "channel": "NOAA NWS / IPAWS CAP",
       "issuedAt": "2027-01-01T14:25:00-05:00",
       "expiresAt": "2027-01-02T06:00:00-05:00",
@@ -15931,7 +16584,7 @@
     }
   ],
   "spaceWeather": {
-    "observedAt": "2027-01-02 09:00:00 UTC",
+    "observedAt": "2027-01-02 09:39:00 UTC",
     "reachable": true,
     "radioBlackout": {
       "scale": 0,
